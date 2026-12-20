@@ -32,22 +32,22 @@ Maintained by **LunaGame (LUNA0)**, bringing free electronic games to every corn
 | **Turbo** | 5 | 95.4% | 10,000x | [Turbo Free Demos](https://c.luna0.com/en/provider/turbo) / [中文大厅](https://c.luna0.com/provider/turbo) |
 | **Betsoft** | 3 | 95.86% | 2,520x | [Betsoft Free Demos](https://c.luna0.com/en/provider/betsoft) / [中文大厅](https://c.luna0.com/provider/betsoft) |
 
-## 2. Featured 7-Language High-Search Simulators (Daily Rotation · 2026-12-20)
+## 2. Featured 7-Language High-Search Simulators (Daily Rotation · 2026-12-21)
 
 | ID | Studio | English Free Demo | 简体中文免费试玩 | PT / ES Localized Name | RTP | Max Multiplier | Volatility |
 | :-: | :-: | :--- | :--- | :--- | :---: | :---: | :---: |
-| `5870` | PG | [Mahjong Ways 2](https://c.luna0.com/game/5870-mahjong-ways-2?lang=en) | [麻将胡了2](https://c.luna0.com/game/5870-mahjong-ways-2) | Mahjong Ways 2 / Mahjong Ways 2 | 96.95% | 100,000x | Medium |
-| `5910` | PG | [Fortune Tiger](https://c.luna0.com/game/5910-fortune-tiger?lang=en) | [虎虎生财](https://c.luna0.com/game/5910-fortune-tiger) | Tigrinho · Fortune Tiger / Tigre de la Fortuna | 96.71% | 2,500x | Medium |
-| `7401` | Relax | [Money Train 3](https://c.luna0.com/game/7401-money-train-3?lang=en) | [运钞列车3 Money Train 3](https://c.luna0.com/game/7401-money-train-3) | Trem do Dinheiro 3 / Tren del Dinero 3 | 96.1% | 100,000x | High |
-| `5859` | PG | [Captain's Bounty](https://c.luna0.com/game/5859-captain-s-bounty?lang=en) | [赏金船长](https://c.luna0.com/game/5859-captain-s-bounty) | Recompensa do Capitão / Botín del Capitán | 96.15% | 30,000x | Medium |
-| `7202` | Hacksaw | [Le Bandit](https://c.luna0.com/game/7202-le-bandit?lang=en) | [法国大盗浣熊 Le Bandit](https://c.luna0.com/game/7202-le-bandit) | O Bandido / El Bandido | 96.34% | 10,000x | Medium |
-| `5880` | PG | [Wild Fireworks](https://c.luna0.com/game/5880-wild-fireworks?lang=en) | [冰火双娇](https://c.luna0.com/game/5880-wild-fireworks) | Fogos de Artifício Selvagens / Fuegos Artificiales Salvajes | 96.75% | 20,000x | Medium |
-| `3132` | PP | [Gates of Gatot Kaca 1000](https://c.luna0.com/game/3132-gates-of-gatot-kaca-1000?lang=en) | [印尼传奇迦多铎卡 1000](https://c.luna0.com/game/3132-gates-of-gatot-kaca-1000) | Portões de Gatot Kaca 1000 / Puertas de Gatot Kaca 1000 | 96.5% | 15,000x | High |
-| `7206` | Hacksaw | [Dork Unit](https://c.luna0.com/game/7206-dork-unit?lang=en) | [小丑剧团 Dork Unit](https://c.luna0.com/game/7206-dork-unit) | Unidade Idiota / Unidad Idiota | 96.24% | 10,000x | Medium |
-| `3375` | PP | [Starlight Princess](https://c.luna0.com/game/3375-starlight-princess?lang=en) | [星光公主](https://c.luna0.com/game/3375-starlight-princess) | Princesa Estelar / Princesa Luz Estelar | 96.5% | 5,000x | High |
-| `3267` | PP | [Gates of Gatot Kaca](https://c.luna0.com/game/3267-gates-of-gatot-kaca?lang=en) | [印尼传奇迦多铎卡](https://c.luna0.com/game/3267-gates-of-gatot-kaca) | Portões de Gatot Kaca / Puertas de Gatot Kaca | 96.5% | 5,000x | High |
-| `7205` | Hacksaw | [RIP City](https://c.luna0.com/game/7205-rip-city?lang=en) | [猫鼠安魂城 RIP City](https://c.luna0.com/game/7205-rip-city) | Cidade Em Paz / QEPD Ciudad | 96.22% | 12,500x | Medium |
-| `7203` | Hacksaw | [Chaos Crew](https://c.luna0.com/game/7203-chaos-crew?lang=en) | [混乱小队 Chaos Crew](https://c.luna0.com/game/7203-chaos-crew) | Tripulação do Caos / Tripulación del Caos | 96.3% | 10,000x | High |
+| `5870` | PG | [Mahjong Ways 2](https://c.luna0.com/en/game/5870-mahjong-ways-2) | [麻将胡了2](https://c.luna0.com/game/5870-mahjong-ways-2) | Mahjong Ways 2 / Mahjong Ways 2 | 96.95% | 100,000x | Medium |
+| `5910` | PG | [Fortune Tiger](https://c.luna0.com/en/game/5910-fortune-tiger) | [虎虎生财](https://c.luna0.com/game/5910-fortune-tiger) | Tigrinho · Fortune Tiger / Tigre de la Fortuna | 96.71% | 2,500x | Medium |
+| `7401` | Relax | [Money Train 3](https://c.luna0.com/en/game/7401-money-train-3) | [运钞列车3 Money Train 3](https://c.luna0.com/game/7401-money-train-3) | Trem do Dinheiro 3 / Tren del Dinero 3 | 96.1% | 100,000x | High |
+| `5859` | PG | [Captain's Bounty](https://c.luna0.com/en/game/5859-captain-s-bounty) | [赏金船长](https://c.luna0.com/game/5859-captain-s-bounty) | Recompensa do Capitão / Botín del Capitán | 96.15% | 30,000x | Medium |
+| `7202` | Hacksaw | [Le Bandit](https://c.luna0.com/en/game/7202-le-bandit) | [法国大盗浣熊 Le Bandit](https://c.luna0.com/game/7202-le-bandit) | O Bandido / El Bandido | 96.34% | 10,000x | Medium |
+| `5880` | PG | [Wild Fireworks](https://c.luna0.com/en/game/5880-wild-fireworks) | [冰火双娇](https://c.luna0.com/game/5880-wild-fireworks) | Fogos de Artifício Selvagens / Fuegos Artificiales Salvajes | 96.75% | 20,000x | Medium |
+| `3132` | PP | [Gates of Gatot Kaca 1000](https://c.luna0.com/en/game/3132-gates-of-gatot-kaca-1000) | [印尼传奇迦多铎卡 1000](https://c.luna0.com/game/3132-gates-of-gatot-kaca-1000) | Portões de Gatot Kaca 1000 / Puertas de Gatot Kaca 1000 | 96.5% | 15,000x | High |
+| `7206` | Hacksaw | [Dork Unit](https://c.luna0.com/en/game/7206-dork-unit) | [小丑剧团 Dork Unit](https://c.luna0.com/game/7206-dork-unit) | Unidade Idiota / Unidad Idiota | 96.24% | 10,000x | Medium |
+| `3375` | PP | [Starlight Princess](https://c.luna0.com/en/game/3375-starlight-princess) | [星光公主](https://c.luna0.com/game/3375-starlight-princess) | Princesa Estelar / Princesa Luz Estelar | 96.5% | 5,000x | High |
+| `3267` | PP | [Gates of Gatot Kaca](https://c.luna0.com/en/game/3267-gates-of-gatot-kaca) | [印尼传奇迦多铎卡](https://c.luna0.com/game/3267-gates-of-gatot-kaca) | Portões de Gatot Kaca / Puertas de Gatot Kaca | 96.5% | 5,000x | High |
+| `7205` | Hacksaw | [RIP City](https://c.luna0.com/en/game/7205-rip-city) | [猫鼠安魂城 RIP City](https://c.luna0.com/game/7205-rip-city) | Cidade Em Paz / QEPD Ciudad | 96.22% | 12,500x | Medium |
+| `7203` | Hacksaw | [Chaos Crew](https://c.luna0.com/en/game/7203-chaos-crew) | [混乱小队 Chaos Crew](https://c.luna0.com/game/7203-chaos-crew) | Tripulação do Caos / Tripulación del Caos | 96.3% | 10,000x | High |
 
 ## 3. Multilingual Search Hubs (7 Languages)
 
