@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:06:11+08:00",
+  "updated_at": "2026-12-21T00:49:27+08:00",
   "total_games": 2501,
   "total_studios": 18,
   "license": "CC-BY-4.0",
@@ -184,7 +184,7 @@
       "rtp_pct": 96.95,
       "max_win_x": 100000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5870-mahjong-ways-2?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5870-mahjong-ways-2",
       "demo_url_zh": "https://c.luna0.com/game/5870-mahjong-ways-2",
       "short_url": "https://0.luna0.com/5870"
     },
@@ -203,7 +203,7 @@
       "rtp_pct": 96.71,
       "max_win_x": 2500,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5910-fortune-tiger?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5910-fortune-tiger",
       "demo_url_zh": "https://c.luna0.com/game/5910-fortune-tiger",
       "short_url": "https://0.luna0.com/5910"
     },
@@ -222,7 +222,7 @@
       "rtp_pct": 96.1,
       "max_win_x": 100000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/7401-money-train-3?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7401-money-train-3",
       "demo_url_zh": "https://c.luna0.com/game/7401-money-train-3",
       "short_url": "https://0.luna0.com/7401"
     },
@@ -241,7 +241,7 @@
       "rtp_pct": 96.15,
       "max_win_x": 30000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5859-captain-s-bounty?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5859-captain-s-bounty",
       "demo_url_zh": "https://c.luna0.com/game/5859-captain-s-bounty",
       "short_url": "https://0.luna0.com/5859"
     },
@@ -260,7 +260,7 @@
       "rtp_pct": 96.34,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7202-le-bandit?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7202-le-bandit",
       "demo_url_zh": "https://c.luna0.com/game/7202-le-bandit",
       "short_url": "https://0.luna0.com/7202"
     },
@@ -279,7 +279,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 20000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5880-wild-fireworks?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5880-wild-fireworks",
       "demo_url_zh": "https://c.luna0.com/game/5880-wild-fireworks",
       "short_url": "https://0.luna0.com/5880"
     },
@@ -298,7 +298,7 @@
       "rtp_pct": 96.5,
       "max_win_x": 15000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/3132-gates-of-gatot-kaca-1000?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/3132-gates-of-gatot-kaca-1000",
       "demo_url_zh": "https://c.luna0.com/game/3132-gates-of-gatot-kaca-1000",
       "short_url": "https://0.luna0.com/3132"
     },
@@ -317,7 +317,7 @@
       "rtp_pct": 96.24,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7206-dork-unit?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7206-dork-unit",
       "demo_url_zh": "https://c.luna0.com/game/7206-dork-unit",
       "short_url": "https://0.luna0.com/7206"
     },
@@ -336,7 +336,7 @@
       "rtp_pct": 96.5,
       "max_win_x": 5000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/3375-starlight-princess?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/3375-starlight-princess",
       "demo_url_zh": "https://c.luna0.com/game/3375-starlight-princess",
       "short_url": "https://0.luna0.com/3375"
     },
@@ -355,7 +355,7 @@
       "rtp_pct": 96.5,
       "max_win_x": 5000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/3267-gates-of-gatot-kaca?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/3267-gates-of-gatot-kaca",
       "demo_url_zh": "https://c.luna0.com/game/3267-gates-of-gatot-kaca",
       "short_url": "https://0.luna0.com/3267"
     },
@@ -374,7 +374,7 @@
       "rtp_pct": 96.22,
       "max_win_x": 12500,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7205-rip-city?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7205-rip-city",
       "demo_url_zh": "https://c.luna0.com/game/7205-rip-city",
       "short_url": "https://0.luna0.com/7205"
     },
@@ -393,7 +393,7 @@
       "rtp_pct": 96.3,
       "max_win_x": 10000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/7203-chaos-crew?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7203-chaos-crew",
       "demo_url_zh": "https://c.luna0.com/game/7203-chaos-crew",
       "short_url": "https://0.luna0.com/7203"
     },
@@ -412,7 +412,7 @@
       "rtp_pct": 99.0,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7902-luna-mines?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7902-luna-mines",
       "demo_url_zh": "https://c.luna0.com/game/7902-luna-mines",
       "short_url": "https://0.luna0.com/7902"
     },
@@ -431,7 +431,7 @@
       "rtp_pct": 99.0,
       "max_win_x": 10000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/7905-luna-limbo?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7905-luna-limbo",
       "demo_url_zh": "https://c.luna0.com/game/7905-luna-limbo",
       "short_url": "https://0.luna0.com/7905"
     },
@@ -450,7 +450,7 @@
       "rtp_pct": 99.0,
       "max_win_x": 1000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7903-luna-plinko?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7903-luna-plinko",
       "demo_url_zh": "https://c.luna0.com/game/7903-luna-plinko",
       "short_url": "https://0.luna0.com/7903"
     },
@@ -469,7 +469,7 @@
       "rtp_pct": 99.0,
       "max_win_x": 500,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7901-luna-crash?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7901-luna-crash",
       "demo_url_zh": "https://c.luna0.com/game/7901-luna-crash",
       "short_url": "https://0.luna0.com/7901"
     },
@@ -488,7 +488,7 @@
       "rtp_pct": 99.0,
       "max_win_x": 49,
       "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/game/7904-luna-dice?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7904-luna-dice",
       "demo_url_zh": "https://c.luna0.com/game/7904-luna-dice",
       "short_url": "https://0.luna0.com/7904"
     },
@@ -507,7 +507,7 @@
       "rtp_pct": 98.5,
       "max_win_x": 100,
       "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/game/7906-little-mario-fruit?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7906-little-mario-fruit",
       "demo_url_zh": "https://c.luna0.com/game/7906-little-mario-fruit",
       "short_url": "https://0.luna0.com/7906"
     },
@@ -526,7 +526,7 @@
       "rtp_pct": 98.0,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7213-speed-crash?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7213-speed-crash",
       "demo_url_zh": "https://c.luna0.com/game/7213-speed-crash",
       "short_url": "https://0.luna0.com/7213"
     },
@@ -545,7 +545,7 @@
       "rtp_pct": 97.38,
       "max_win_x": 15000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5865-muay-thai-champion?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5865-muay-thai-champion",
       "demo_url_zh": "https://c.luna0.com/game/5865-muay-thai-champion",
       "short_url": "https://0.luna0.com/5865"
     },
@@ -564,7 +564,7 @@
       "rtp_pct": 97.35,
       "max_win_x": 100000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5862-leprechaun-riches?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5862-leprechaun-riches",
       "demo_url_zh": "https://c.luna0.com/game/5862-leprechaun-riches",
       "short_url": "https://0.luna0.com/5862"
     },
@@ -583,7 +583,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 1000000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7003-high-flyer?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7003-high-flyer",
       "demo_url_zh": "https://c.luna0.com/game/7003-high-flyer",
       "short_url": "https://0.luna0.com/7003"
     },
@@ -602,7 +602,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7101-aviator?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7101-aviator",
       "demo_url_zh": "https://c.luna0.com/game/7101-aviator",
       "short_url": "https://0.luna0.com/7101"
     },
@@ -621,7 +621,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7102-mines?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7102-mines",
       "demo_url_zh": "https://c.luna0.com/game/7102-mines",
       "short_url": "https://0.luna0.com/7102"
     },
@@ -640,7 +640,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 1056,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7108-hotline?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7108-hotline",
       "demo_url_zh": "https://c.luna0.com/game/7108-hotline",
       "short_url": "https://0.luna0.com/7108"
     },
@@ -659,7 +659,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 1000,
       "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/game/7106-hi-lo?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7106-hi-lo",
       "demo_url_zh": "https://c.luna0.com/game/7106-hi-lo",
       "short_url": "https://0.luna0.com/7106"
     },
@@ -678,7 +678,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 1000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7107-keno?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7107-keno",
       "demo_url_zh": "https://c.luna0.com/game/7107-keno",
       "short_url": "https://0.luna0.com/7107"
     },
@@ -697,7 +697,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 970,
       "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/game/7104-dice?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7104-dice",
       "demo_url_zh": "https://c.luna0.com/game/7104-dice",
       "short_url": "https://0.luna0.com/7104"
     },
@@ -716,7 +716,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 903,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7105-goal?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7105-goal",
       "demo_url_zh": "https://c.luna0.com/game/7105-goal",
       "short_url": "https://0.luna0.com/7105"
     },
@@ -735,7 +735,7 @@
       "rtp_pct": 97.0,
       "max_win_x": 555,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/7103-plinko?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/7103-plinko",
       "demo_url_zh": "https://c.luna0.com/game/7103-plinko",
       "short_url": "https://0.luna0.com/7103"
     },
@@ -754,7 +754,7 @@
       "rtp_pct": 96.96,
       "max_win_x": 1000,
       "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/game/5867-fortune-mouse?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5867-fortune-mouse",
       "demo_url_zh": "https://c.luna0.com/game/5867-fortune-mouse",
       "short_url": "https://0.luna0.com/5867"
     },
@@ -773,7 +773,7 @@
       "rtp_pct": 96.95,
       "max_win_x": 100000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5868-bikini-paradise?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5868-bikini-paradise",
       "demo_url_zh": "https://c.luna0.com/game/5868-bikini-paradise",
       "short_url": "https://0.luna0.com/5868"
     },
@@ -792,7 +792,7 @@
       "rtp_pct": 96.95,
       "max_win_x": 15000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5869-candy-burst?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5869-candy-burst",
       "demo_url_zh": "https://c.luna0.com/game/5869-candy-burst",
       "short_url": "https://0.luna0.com/5869"
     },
@@ -811,7 +811,7 @@
       "rtp_pct": 96.92,
       "max_win_x": 100000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5875-caishen-wins?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5875-caishen-wins",
       "demo_url_zh": "https://c.luna0.com/game/5875-caishen-wins",
       "short_url": "https://0.luna0.com/5875"
     },
@@ -830,7 +830,7 @@
       "rtp_pct": 96.92,
       "max_win_x": 25000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5866-mahjong-ways?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5866-mahjong-ways",
       "demo_url_zh": "https://c.luna0.com/game/5866-mahjong-ways",
       "short_url": "https://0.luna0.com/5866"
     },
@@ -849,7 +849,7 @@
       "rtp_pct": 96.89,
       "max_win_x": 11363,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5125-break-away-lucky-wilds?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5125-break-away-lucky-wilds",
       "demo_url_zh": "https://c.luna0.com/game/5125-break-away-lucky-wilds",
       "short_url": "https://0.luna0.com/5125"
     },
@@ -868,7 +868,7 @@
       "rtp_pct": 96.83,
       "max_win_x": 15000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5948-dragon-hatch?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5948-dragon-hatch",
       "demo_url_zh": "https://c.luna0.com/game/5948-dragon-hatch",
       "short_url": "https://0.luna0.com/5948"
     },
@@ -887,7 +887,7 @@
       "rtp_pct": 96.82,
       "max_win_x": 2500,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5967-ninja-raccoon-frenzy?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5967-ninja-raccoon-frenzy",
       "demo_url_zh": "https://c.luna0.com/game/5967-ninja-raccoon-frenzy",
       "short_url": "https://0.luna0.com/5967"
     },
@@ -906,7 +906,7 @@
       "rtp_pct": 96.81,
       "max_win_x": 5000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5957-geisha-s-revenge?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5957-geisha-s-revenge",
       "demo_url_zh": "https://c.luna0.com/game/5957-geisha-s-revenge",
       "short_url": "https://0.luna0.com/5957"
     },
@@ -925,7 +925,7 @@
       "rtp_pct": 96.79,
       "max_win_x": 20000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5914-lucky-piggy?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5914-lucky-piggy",
       "demo_url_zh": "https://c.luna0.com/game/5914-lucky-piggy",
       "short_url": "https://0.luna0.com/5914"
     },
@@ -944,7 +944,7 @@
       "rtp_pct": 96.78,
       "max_win_x": 5000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5919-alchemy-gold?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5919-alchemy-gold",
       "demo_url_zh": "https://c.luna0.com/game/5919-alchemy-gold",
       "short_url": "https://0.luna0.com/5919"
     },
@@ -963,7 +963,7 @@
       "rtp_pct": 96.77,
       "max_win_x": 50000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5912-legend-of-perseus?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5912-legend-of-perseus",
       "demo_url_zh": "https://c.luna0.com/game/5912-legend-of-perseus",
       "short_url": "https://0.luna0.com/5912"
     },
@@ -982,7 +982,7 @@
       "rtp_pct": 96.77,
       "max_win_x": 20000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5917-prosperity-fortune-tree?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5917-prosperity-fortune-tree",
       "demo_url_zh": "https://c.luna0.com/game/5917-prosperity-fortune-tree",
       "short_url": "https://0.luna0.com/5917"
     },
@@ -1001,7 +1001,7 @@
       "rtp_pct": 96.76,
       "max_win_x": 25000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5918-asgardian-rising?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5918-asgardian-rising",
       "demo_url_zh": "https://c.luna0.com/game/5918-asgardian-rising",
       "short_url": "https://0.luna0.com/5918"
     },
@@ -1020,7 +1020,7 @@
       "rtp_pct": 96.76,
       "max_win_x": 10000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5963-mafia-mayhem?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5963-mafia-mayhem",
       "demo_url_zh": "https://c.luna0.com/game/5963-mafia-mayhem",
       "short_url": "https://0.luna0.com/5963"
     },
@@ -1039,7 +1039,7 @@
       "rtp_pct": 96.76,
       "max_win_x": 2500,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5940-dragon-hatch-2?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5940-dragon-hatch-2",
       "demo_url_zh": "https://c.luna0.com/game/5940-dragon-hatch-2",
       "short_url": "https://0.luna0.com/5940"
     },
@@ -1058,7 +1058,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 100000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5888-egypt-s-book-of-mystery?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5888-egypt-s-book-of-mystery",
       "demo_url_zh": "https://c.luna0.com/game/5888-egypt-s-book-of-mystery",
       "short_url": "https://0.luna0.com/5888"
     },
@@ -1077,7 +1077,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 100000,
       "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/game/5901-cocktail-nights?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5901-cocktail-nights",
       "demo_url_zh": "https://c.luna0.com/game/5901-cocktail-nights",
       "short_url": "https://0.luna0.com/5901"
     },
@@ -1096,7 +1096,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 20000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5908-battleground-royale?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5908-battleground-royale",
       "demo_url_zh": "https://c.luna0.com/game/5908-battleground-royale",
       "short_url": "https://0.luna0.com/5908"
     },
@@ -1115,7 +1115,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 10000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5953-anubis-wrath?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5953-anubis-wrath",
       "demo_url_zh": "https://c.luna0.com/game/5953-anubis-wrath",
       "short_url": "https://0.luna0.com/5953"
     },
@@ -1134,7 +1134,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 10000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5984-werewolf-s-hunt?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5984-werewolf-s-hunt",
       "demo_url_zh": "https://c.luna0.com/game/5984-werewolf-s-hunt",
       "short_url": "https://0.luna0.com/5984"
     },
@@ -1153,7 +1153,7 @@
       "rtp_pct": 96.75,
       "max_win_x": 5000,
       "volatility": "High",
-      "demo_url_en": "https://c.luna0.com/game/5916-wild-bounty-showdown?lang=en",
+      "demo_url_en": "https://c.luna0.com/en/game/5916-wild-bounty-showdown",
       "demo_url_zh": "https://c.luna0.com/game/5916-wild-bounty-showdown",
       "short_url": "https://0.luna0.com/5916"
     }
