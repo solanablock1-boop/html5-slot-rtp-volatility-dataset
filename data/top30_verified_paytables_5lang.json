@@ -1,0 +1,4276 @@
+{
+  "schemaVersion": "1.0.0",
+  "ruleVersion": "v2026.12.21-0845",
+  "generatedAt": "2026-12-21T10:36:43+08:00",
+  "maintainer": "LUNA0 Demo Lab",
+  "license": "CC-BY-4.0",
+  "complianceNote": "100% free virtual-credit HTML5 simulator specifications. Zero real-money wagering, deposits, or estimated/hash RTPs. Games without studio-published RTP are marked null (unpublished_by_studio).",
+  "totalGames": 30,
+  "targetLanguages": [
+    "pt",
+    "id",
+    "vi",
+    "es",
+    "en"
+  ],
+  "totalCanonicalPages": 150,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": "5870",
+      "provider": "PG",
+      "nameEn": "Mahjong Ways 2",
+      "grid": "5x(4-5-5-5-4) · 2,000 Ways",
+      "verifiedRtpPct": 96.95,
+      "rtpDisplay": "96.95%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 100000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5870-mahjong-ways-2",
+        "id": "https://c.luna0.com/id/game/5870-mahjong-ways-2",
+        "vi": "https://c.luna0.com/vi/game/5870-mahjong-ways-2",
+        "es": "https://c.luna0.com/es/game/5870-mahjong-ways-2",
+        "en": "https://c.luna0.com/en/game/5870-mahjong-ways-2"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_PT_001",
+        "VF_TOP30_REVIEW_VI_001"
+      ],
+      "summary": {
+        "en": "Mahjong Ways 2 runs on a 4-5-5-5-4 grid with 2,000 ways. Gold-plated tiles on reels 2 to 4 transform into Wilds after winning tumbles, driving a progressive top multiplier bar (1x-5x base; 2x-10x in Free Spins with reel 3 fully gold-plated).",
+        "pt": "Mahjong Ways 2 usa grade 4-5-5-5-4 com 2.000 caminhos. Peças douradas nos rolos 2 a 4 viram Wilds após cada cascata, elevando o multiplicador de 1x a 5x no jogo base e de 2x a 10x nos giros grátis (rolo 3 todo dourado).",
+        "es": "Mahjong Ways 2 emplea una cuadrícula 4-5-5-5-4 con 2.000 formas. Las fichas doradas en los rodillos 2 a 4 se convierten en Wilds tras cada cascada, subiendo el multiplicador 1x-5x en base y 2x-10x en giros gratis.",
+        "id": "Mahjong Ways 2 hadir dengan grid 4-5-5-5-4 (2.000 cara). Simbol berlapis emas di gulungan 2 sampai 4 berubah menjadi Wild usai runtuhan, menaikkan pengali 1x-5x di game dasar dan 2x-10x di putaran gratis.",
+        "vi": "Đường Mạt Chược 2 dùng lưới 4-5-5-5-4 với 2.000 cách. Quân mạ vàng ở cột 2 đến 4 hóa Wild sau mỗi lần nổ, đẩy hệ số từ 1x-5x (cơ bản) lên 2x-10x (miễn phí với cột 3 toàn vàng).",
+        "zh-cn": "《麻将胡了2》采用 4-5-5-5-4 共 2,000 路消除结构。第 2 至 4 轴镀金麻将中奖后转为百搭，顶部递进乘数常规回合为 1x-5x，免费回合翻倍至 2x-10x 且第 3 轴全金。",
+        "zh-tw": "《麻將胡了2》採 4-5-5-5-4 共 2,000 路消除架構，第 2 至 4 軸鍍金麻將轉百搭，一般回合乘數 1x-5x，免費回合翻倍至 2x-10x 且第 3 軸全金。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Gold Tile to Wild",
+            "Reels 2-4",
+            "Turns into Wild on the next tumble after a win"
+          ],
+          [
+            "Base Multiplier Bar",
+            "1x / 2x / 3x / 5x",
+            "Steps up with each consecutive winning cascade"
+          ],
+          [
+            "Free Spins (3+ Scatter)",
+            "2x / 4x / 6x / 10x",
+            "10+ spins with reel 3 completely gold-plated"
+          ],
+          [
+            "Top Regular Symbol",
+            "Green Dragon (Fa)",
+            "Highest standard tile prior to cascade multiplier"
+          ]
+        ],
+        "pt": [
+          [
+            "Peça dourada para Wild",
+            "Rolos 2-4",
+            "Vira Wild na cascata seguinte após combinação"
+          ],
+          [
+            "Barra base de multiplicador",
+            "1x / 2x / 3x / 5x",
+            "Avança a cada cascata consecutiva"
+          ],
+          [
+            "Giros grátis (3+ Scatter)",
+            "2x / 4x / 6x / 10x",
+            "10+ giros com o rolo 3 totalmente dourado"
+          ],
+          [
+            "Símbolo regular mais alto",
+            "Dragão Verde (Fa)",
+            "Maior valor base antes do multiplicador"
+          ]
+        ],
+        "es": [
+          [
+            "Ficha dorada a Wild",
+            "Rodillos 2-4",
+            "Se transforma en Wild en la siguiente cascada"
+          ],
+          [
+            "Barra base de multiplicador",
+            "1x / 2x / 3x / 5x",
+            "Aumenta con cada cascada consecutiva"
+          ],
+          [
+            "Giros gratis (3+ Scatter)",
+            "2x / 4x / 6x / 10x",
+            "10+ giros con rodillo 3 completamente dorado"
+          ],
+          [
+            "Símbolo regular superior",
+            "Dragón Verde (Fa)",
+            "Valor base más alto antes del multiplicador"
+          ]
+        ],
+        "id": [
+          [
+            "Simbol emas ke Wild",
+            "Gulungan 2-4",
+            "Berubah menjadi Wild pada runtuhan berikutnya"
+          ],
+          [
+            "Bar pengali dasar",
+            "1x / 2x / 3x / 5x",
+            "Naik di setiap runtuhan beruntun"
+          ],
+          [
+            "Putaran gratis (3+ Scatter)",
+            "2x / 4x / 6x / 10x",
+            "10+ putaran dengan gulungan 3 penuh emas"
+          ],
+          [
+            "Simbol reguler tertinggi",
+            "Naga Hijau (Fa)",
+            "Nilai dasar tertinggi sebelum pengali"
+          ]
+        ],
+        "vi": [
+          [
+            "Quân vàng hóa Wild",
+            "Cột 2-4",
+            "Biến thành Wild ở lượt nổ tiếp theo sau khi trúng"
+          ],
+          [
+            "Thanh hệ số cơ bản",
+            "1x / 2x / 3x / 5x",
+            "Tăng dần qua từng chuỗi nổ liên tiếp"
+          ],
+          [
+            "Vòng miễn phí (3+ Scatter)",
+            "2x / 4x / 6x / 10x",
+            "10+ lượt với cột 3 mạ vàng hoàn toàn"
+          ],
+          [
+            "Biểu tượng thường cao nhất",
+            "Rồng Xanh (Phát)",
+            "Giá trị cơ bản cao nhất trước khi nhân hệ số"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "gameId": "5910",
+      "provider": "PG",
+      "nameEn": "Fortune Tiger",
+      "grid": "3x3 · 5 Paylines",
+      "verifiedRtpPct": 96.71,
+      "rtpDisplay": "96.71%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 2500,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5910-fortune-tiger",
+        "id": "https://c.luna0.com/id/game/5910-fortune-tiger",
+        "vi": "https://c.luna0.com/vi/game/5910-fortune-tiger",
+        "es": "https://c.luna0.com/es/game/5910-fortune-tiger",
+        "en": "https://c.luna0.com/en/game/5910-fortune-tiger"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ID_001"
+      ],
+      "summary": {
+        "en": "Fortune Tiger uses a fast 3x3 matrix with 5 fixed paylines. Any spin may randomly trigger the Fortune Tiger Feature, locking one target symbol and Wilds in respins until the board stops expanding; filling all 9 cells triggers a 10x total multiplier.",
+        "pt": "Fortune Tiger traz grade 3x3 e 5 linhas fixas. O recurso aleatório fixa um símbolo escolhido e Wilds em respins até parar; completar as 9 posições aplica multiplicador total de 10x.",
+        "es": "Fortune Tiger opera en cuadrícula 3x3 de 5 líneas fijas. La función aleatoria bloquea un símbolo y Wilds en respins; llenar las 9 casillas multiplica el total por 10x.",
+        "id": "Fortune Tiger memakai grid 3x3 dengan 5 garis tetap. Fitur acak mengunci satu simbol dan Wild dalam respin hingga berhenti; mengisi 9 kotak memberi pengali total 10x.",
+        "vi": "Fortune Tiger dùng lưới 3x3 với 5 đường cố định. Tính năng ngẫu nhiên khóa một biểu tượng và Wild qua các lượt respin; lấp đầy 9 ô áp dụng hệ số tổng 10x.",
+        "zh-cn": "《虎虎生财》采用 3x3 五线极简布局。随机触发福虎重转锁定单一符号与百搭，铺满全部 9 格触发整盘 10x 倍率。",
+        "zh-tw": "《虎虎生財》採 3x3 五線極簡布局，隨機觸發福虎重轉鎖定單一符號與百搭，集滿 9 格觸發整盤 10x 倍率。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Tiger Wild (3-of-a-kind)",
+            "250x line base",
+            "Substitutes all regular symbols on 5 lines"
+          ],
+          [
+            "Golden Ingot (High Tier)",
+            "100x line base",
+            "Highest non-Wild regular symbol"
+          ],
+          [
+            "Fortune Tiger Respin",
+            "Random trigger",
+            "Locks 1 symbol plus Wilds until board stalls"
+          ],
+          [
+            "Full 9-Cell Board",
+            "10x total multiplier",
+            "Applied across all 5 payline matches"
+          ]
+        ],
+        "pt": [
+          [
+            "Wild Tigre (3 iguais)",
+            "250x linha base",
+            "Substitui todos os símbolos regulares nas 5 linhas"
+          ],
+          [
+            "Lingote Dourado",
+            "100x linha base",
+            "Maior símbolo regular sem ser Wild"
+          ],
+          [
+            "Respin do Tigre",
+            "Gatilho aleatório",
+            "Trava 1 símbolo e Wilds até estabilizar"
+          ],
+          [
+            "Tabuleiro cheio (9 células)",
+            "10x multiplicador total",
+            "Aplicado sobre todas as 5 linhas"
+          ]
+        ],
+        "es": [
+          [
+            "Wild Tigre (3 iguales)",
+            "250x línea base",
+            "Sustituye símbolos regulares en las 5 líneas"
+          ],
+          [
+            "Lingote Dorado",
+            "100x línea base",
+            "Mayor símbolo regular no Wild"
+          ],
+          [
+            "Respin del Tigre",
+            "Activación aleatoria",
+            "Fija 1 símbolo y Wilds hasta detenerse"
+          ],
+          [
+            "Tablero completo (9 celdas)",
+            "10x multiplicador total",
+            "Se aplica sobre las 5 líneas activas"
+          ]
+        ],
+        "id": [
+          [
+            "Wild Harimau (3 simbol)",
+            "250x garis dasar",
+            "Menggantikan semua simbol reguler di 5 garis"
+          ],
+          [
+            "Batangan Emas",
+            "100x garis dasar",
+            "Simbol reguler tertinggi non-Wild"
+          ],
+          [
+            "Respin Harimau",
+            "Picu acak",
+            "Mengunci 1 simbol dan Wild hingga papan berhenti"
+          ],
+          [
+            "Papan penuh 9 kotak",
+            "10x pengali total",
+            "Diterapkan ke seluruh 5 garis bayar"
+          ]
+        ],
+        "vi": [
+          [
+            "Wild Hổ (3 biểu tượng)",
+            "250x đường cơ bản",
+            "Thay thế mọi biểu tượng thường trên 5 đường"
+          ],
+          [
+            "Thỏi Vàng",
+            "100x đường cơ bản",
+            "Biểu tượng thường cao nhất không phải Wild"
+          ],
+          [
+            "Respin Hổ Tài Lộc",
+            "Kích hoạt ngẫu nhiên",
+            "Khóa 1 biểu tượng và Wild tới khi dừng"
+          ],
+          [
+            "Đầy bảng 9 ô",
+            "10x hệ số tổng",
+            "Áp dụng cho toàn bộ 5 đường trả thưởng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "gameId": "5852",
+      "provider": "PG",
+      "nameEn": "Piggy Gold",
+      "grid": "3x3 · 1 Payline",
+      "verifiedRtpPct": 95.86,
+      "rtpDisplay": "95.86%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5852-piggy-gold",
+        "id": "https://c.luna0.com/id/game/5852-piggy-gold",
+        "vi": "https://c.luna0.com/vi/game/5852-piggy-gold",
+        "es": "https://c.luna0.com/es/game/5852-piggy-gold",
+        "en": "https://c.luna0.com/en/game/5852-piggy-gold"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_VI_001"
+      ],
+      "summary": {
+        "en": "Piggy Gold is a classic single-line 3x3 arcade slot built around Wild Multiplier symbols on the center reel. Landing a 2x, 5x, or 10x Wild boosts the single payline directly, and two side reels can trigger a Double Symbols feature for guaranteed matching visuals.",
+        "pt": "Piggy Gold é um slot clássico 3x3 de 1 linha centrado em Wilds multiplicadores no rolo central (2x, 5x ou 10x), além do recurso de Símbolos Duplos nos rolos laterais.",
+        "es": "Piggy Gold es una tragaperras clásica 3x3 de 1 línea enfocada en Wilds multiplicadores en el rodillo central (2x, 5x o 10x) y la función de Símbolos Dobles laterales.",
+        "id": "Piggy Gold adalah slot klasik 3x3 satu garis dengan simbol Wild pengali di gulungan tengah (2x, 5x, atau 10x) serta fitur Simbol Ganda di sisi luar.",
+        "vi": "Heo Vàng Báo Tài dùng lưới 3x3 một đường đơn giản, tâm điểm là Wild nhân hệ số (2x, 5x, 10x) ở cột giữa kết hợp tính năng Đồng Bộ Hai Cột Biên.",
+        "zh-cn": "《金猪报财》为经典 3x3 单线布局，核心亮点是中轴 2x/5x/10x 百搭倍率以及左右双轴同步出现相同符号的特色机制。",
+        "zh-tw": "《金豬報財》採經典 3x3 單線架構，核心為中軸 2x/5x/10x 百搭倍率與左右雙軸同步符號機制。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Single-Line Matrix",
+            "3x3 · 1 center line",
+            "Fast one-hand portrait pace with instant reads"
+          ],
+          [
+            "Center-Reel Wilds",
+            "2x / 5x / 10x",
+            "Multiplies matching side symbols automatically"
+          ],
+          [
+            "Double Symbols Feature",
+            "Reels 1 & 3 sync",
+            "Randomly mirrors matching outer icons"
+          ],
+          [
+            "Triple Piggy Wild",
+            "Up to 5,000x cap",
+            "Top theoretical multiplier when board aligns"
+          ]
+        ],
+        "pt": [
+          [
+            "Matriz de linha única",
+            "3x3 · 1 linha central",
+            "Ritmo ágil em tela vertical com leitura imediata"
+          ],
+          [
+            "Wilds no rolo central",
+            "2x / 5x / 10x",
+            "Multiplica automaticamente combinações laterais"
+          ],
+          [
+            "Recurso Símbolos Duplos",
+            "Rolos 1 e 3 iguais",
+            "Espelha ícones externos aleatoriamente"
+          ],
+          [
+            "Teto de multiplicador",
+            "Até 5.000x",
+            "Limite teórico máximo no alinhamento completo"
+          ]
+        ],
+        "es": [
+          [
+            "Matriz de una línea",
+            "3x3 · 1 línea central",
+            "Ritmo ágil en vertical con lectura directa"
+          ],
+          [
+            "Wilds en rodillo central",
+            "2x / 5x / 10x",
+            "Multiplica combinaciones de los rodillos laterales"
+          ],
+          [
+            "Función Símbolos Dobles",
+            "Rodillos 1 y 3 iguales",
+            "Alinea iconos exteriores de forma aleatoria"
+          ],
+          [
+            "Límite máximo",
+            "Hasta 5.000x",
+            "Tope teórico en alineación completa"
+          ]
+        ],
+        "id": [
+          [
+            "Matriks satu garis",
+            "3x3 · 1 garis tengah",
+            "Tempo cepat potret satu tangan mudah dibaca"
+          ],
+          [
+            "Wild gulungan tengah",
+            "2x / 5x / 10x",
+            "Mengalikan kombinasi simbol samping otomatis"
+          ],
+          [
+            "Fitur Simbol Ganda",
+            "Gulungan 1 & 3 sinkron",
+            "Menyelaraskan simbol luar secara acak"
+          ],
+          [
+            "Batas pengali maks",
+            "Hingga 5.000x",
+            "Plafon teoritis saat kombinasi sejajar"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới một đường duy nhất",
+            "3x3 · 1 đường giữa",
+            "Nhịp nhanh màn hình dọc dễ quan sát"
+          ],
+          [
+            "Wild ở cột giữa",
+            "2x / 5x / 10x",
+            "Tự động nhân giá trị khi hai biên khớp"
+          ],
+          [
+            "Tính năng Đồng Bộ Biên",
+            "Cột 1 & 3 giống nhau",
+            "Sao chép ngẫu nhiên biểu tượng hai bên"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Tới 5.000x",
+            "Mức trần lý thuyết khi thẳng hàng tối ưu"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "gameId": "3405",
+      "provider": "PP",
+      "nameEn": "Gates of Olympus",
+      "grid": "6x5 · Pay Anywhere (8+)",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/3405-gates-of-olympus",
+        "id": "https://c.luna0.com/id/game/3405-gates-of-olympus",
+        "vi": "https://c.luna0.com/vi/game/3405-gates-of-olympus",
+        "es": "https://c.luna0.com/es/game/3405-gates-of-olympus",
+        "en": "https://c.luna0.com/en/game/3405-gates-of-olympus"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ES_001"
+      ],
+      "summary": {
+        "en": "Gates of Olympus pioneered the 6x5 Pay-Anywhere tumble formula with random 2x-500x multiplier orbs. Orbs add together at the end of a tumble chain, and persist in a global meter during 15 Free Spins.",
+        "pt": "Gates of Olympus consagrou a grade 6x5 Pague em Qualquer Lugar (8+) com orbes de 2x a 500x somados a cada cascata e acumulados durante 15 giros grátis.",
+        "es": "Gates of Olympus popularizó la fórmula 6x5 de pago libre (8+) con orbes de 2x a 500x que se suman y acumulan en 15 giros gratis.",
+        "id": "Gates of Olympus mempopulerkan rumus 6x5 Pay Anywhere (8+) dengan bola pengali 2x-500x yang terakumulasi di 15 putaran gratis.",
+        "vi": "Gates of Olympus khai sinh công thức 6x5 trả thưởng mọi vị trí (8+) cùng quả cầu 2x-500x cộng dồn suốt 15 vòng miễn phí.",
+        "zh-cn": "《奥林匹斯之门》开创 6x5 任意 8+ 消除与 2x-500x 闪电乘数球机制，免费 15 轮总乘数全程累加不清零。",
+        "zh-tw": "《奧林匹斯之門》開創 6x5 任意 8+ 消除與 2x-500x 閃電乘數球機制，免費 15 輪總乘數全程不歸零。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Golden Crown (Top Tile)",
+            "12+ = 50x base",
+            "Highest regular symbol before orb multipliers"
+          ],
+          [
+            "Multiplier Orbs",
+            "2x - 500x",
+            "Summed before multiplying full tumble chain"
+          ],
+          [
+            "Free Spins (4+ Scatters)",
+            "15 Free Spins",
+            "Global meter retains all winning orb values"
+          ],
+          [
+            "Max Win Ceiling",
+            "5,000x cap",
+            "High-variance tumble profile"
+          ]
+        ],
+        "pt": [
+          [
+            "Coroa Dourada (Topo)",
+            "12+ = 50x base",
+            "Maior símbolo regular antes dos orbes"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x - 500x",
+            "Somam-se ao final de toda a cascata"
+          ],
+          [
+            "Giros grátis (4+ Scatter)",
+            "15 giros grátis",
+            "Medidor global guarda todos os orbes premiados"
+          ],
+          [
+            "Teto máximo",
+            "Limite 5.000x",
+            "Perfil de alta variância em cascata"
+          ]
+        ],
+        "es": [
+          [
+            "Corona Dorada (Superior)",
+            "12+ = 50x base",
+            "Símbolo regular más alto antes de los orbes"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x - 500x",
+            "Se suman al cierre de cada cadena de cascada"
+          ],
+          [
+            "Giros gratis (4+ Scatter)",
+            "15 giros gratis",
+            "Contador global conserva orbes ganadores"
+          ],
+          [
+            "Tope máximo",
+            "Límite 5.000x",
+            "Perfil de alta volatilidad en cascada"
+          ]
+        ],
+        "id": [
+          [
+            "Mahkota Emas (Tertinggi)",
+            "12+ = 50x dasar",
+            "Simbol reguler teratas sebelum bola pengali"
+          ],
+          [
+            "Bola pengali",
+            "2x - 500x",
+            "Dijumlahkan di akhir rangkaian runtuhan"
+          ],
+          [
+            "Putaran gratis (4+ Scatter)",
+            "15 putaran gratis",
+            "Pengali global menyimpan seluruh bola aktif"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 5.000x",
+            "Profil variansi tinggi beruntun"
+          ]
+        ],
+        "vi": [
+          [
+            "Vương Miện Vàng",
+            "12+ = 50x cơ bản",
+            "Biểu tượng thường cao nhất trước quả cầu"
+          ],
+          [
+            "Quả cầu hệ số",
+            "2x - 500x",
+            "Cộng dồn vào cuối chuỗi nổ liên hoàn"
+          ],
+          [
+            "Vòng miễn phí (4+ Scatter)",
+            "15 lượt miễn phí",
+            "Thanh tổng lưu lại toàn bộ hệ số đã kích hoạt"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 5.000x",
+            "Hồ sơ biến động cao dạng nổ liên hoàn"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 5,
+      "gameId": "5879",
+      "provider": "PG",
+      "nameEn": "Lucky Neko",
+      "grid": "6x5 + Top Reel · 32,400 Ways",
+      "verifiedRtpPct": 96.73,
+      "rtpDisplay": "96.73%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 100000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5879-lucky-neko",
+        "id": "https://c.luna0.com/id/game/5879-lucky-neko",
+        "vi": "https://c.luna0.com/vi/game/5879-lucky-neko",
+        "es": "https://c.luna0.com/es/game/5879-lucky-neko",
+        "en": "https://c.luna0.com/en/game/5879-lucky-neko"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_EN_001"
+      ],
+      "summary": {
+        "en": "Lucky Neko builds on a 32,400-way cascading grid with its signature Cat Multiplier: every Golden Cat landing anywhere adds +2x to the active multiplier, persisting throughout Free Spins.",
+        "pt": "Lucky Neko usa 32.400 caminhos com o Multiplicador Gato: cada Gato Dourado soma +2x ao multiplicador ativo, persistindo nos giros grátis.",
+        "es": "Lucky Neko combina 32.400 formas con el Multiplicador Gato: cada Gato Dorado suma +2x al multiplicador total durante los giros gratis.",
+        "id": "Lucky Neko mengandalkan 32.400 cara dengan Pengali Kucing: setiap Kucing Emas menambah +2x dan bertahan sepanjang putaran gratis.",
+        "vi": "Lucky Neko nổi bật với Hệ Số Mèo trên 32.400 cách: mỗi Mèo Vàng cộng +2x vào hệ số tổng xuyên suốt vòng quay miễn phí.",
+        "zh-cn": "《招财喵》在 32,400 路盘面加入招财猫符号累加器，盘面每出现 1 只猫即永久 +2x（当前轮或免费回合全程累计）。",
+        "zh-tw": "《招財喵》於 32,400 路盤面加入招財貓乘數累加器，每出現 1 隻貓咪即 +2x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Golden Cat Multiplier",
+            "+2x per symbol",
+            "Stacks persistently inside Free Spins"
+          ],
+          [
+            "Grid Layout",
+            "6x5 + top tracker",
+            "Up to 32,400 dynamic ways"
+          ],
+          [
+            "Free Spins (4 Scatters)",
+            "10+ Free Spins",
+            "+2 extra spins per additional Scatter"
+          ],
+          [
+            "Max Win Ceiling",
+            "100,000x cap",
+            "Driven by stacked cat multipliers & Wild frames"
+          ]
+        ],
+        "pt": [
+          [
+            "Multiplicador Gato Dourado",
+            "+2x por símbolo",
+            "Acumula de forma persistente nos giros grátis"
+          ],
+          [
+            "Estrutura da grade",
+            "6x5 + trilho topo",
+            "Até 32.400 caminhos dinâmicos"
+          ],
+          [
+            "Giros grátis (4 Scatters)",
+            "10+ giros grátis",
+            "+2 giros extras por Scatter adicional"
+          ],
+          [
+            "Teto máximo",
+            "Limite 100.000x",
+            "Impulsionado por gatos e molduras Wild"
+          ]
+        ],
+        "es": [
+          [
+            "Multiplicador Gato Dorado",
+            "+2x por símbolo",
+            "Se acumula de forma fija en giros gratis"
+          ],
+          [
+            "Estructura",
+            "6x5 + fila superior",
+            "Hasta 32.400 formas dinámicas"
+          ],
+          [
+            "Giros gratis (4 Scatters)",
+            "10+ giros gratis",
+            "+2 giros extra por cada Scatter adicional"
+          ],
+          [
+            "Tope máximo",
+            "Límite 100.000x",
+            "Impulsado por gatos acumulados y Wilds"
+          ]
+        ],
+        "id": [
+          [
+            "Pengali Kucing Emas",
+            "+2x per simbol",
+            "Bertumpuk permanen selama putaran gratis"
+          ],
+          [
+            "Susunan grid",
+            "6x5 + baris atas",
+            "Hingga 32.400 cara dinamis"
+          ],
+          [
+            "Putaran gratis (4 Scatter)",
+            "10+ putaran gratis",
+            "+2 putaran ekstra tiap Scatter tambahan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 100.000x",
+            "Didorong akumulasi kucing & bingkai Wild"
+          ]
+        ],
+        "vi": [
+          [
+            "Hệ số Mèo Vàng",
+            "+2x mỗi biểu tượng",
+            "Cộng dồn xuyên suốt vòng quay miễn phí"
+          ],
+          [
+            "Cấu trúc lưới",
+            "6x5 + hàng trên",
+            "Lên tới 32.400 cách thắng linh hoạt"
+          ],
+          [
+            "Vòng miễn phí (4 Scatter)",
+            "10+ lượt miễn phí",
+            "+2 lượt cho mỗi Scatter xuất hiện thêm"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 100.000x",
+            "Tăng mạnh nhờ cộng dồn mèo và khung Wild"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "gameId": "7201",
+      "provider": "Hacksaw",
+      "nameEn": "Wanted Dead or a Wild",
+      "grid": "5x5 · 15 Paylines",
+      "verifiedRtpPct": 96.38,
+      "rtpDisplay": "96.38%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 12500,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7201-wanted-dead-or-a-wild",
+        "id": "https://c.luna0.com/id/game/7201-wanted-dead-or-a-wild",
+        "vi": "https://c.luna0.com/vi/game/7201-wanted-dead-or-a-wild",
+        "es": "https://c.luna0.com/es/game/7201-wanted-dead-or-a-wild",
+        "en": "https://c.luna0.com/en/game/7201-wanted-dead-or-a-wild"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_PT_001",
+        "VF_TOP30_REVIEW_EN_001"
+      ],
+      "summary": {
+        "en": "Wanted Dead or a Wild (Hacksaw Gaming) is a high-variance 5x5, 15-line showdown featuring expanding VS DuelReels Wilds (2x-100x) that add together across connected lines, across three distinct feature modes.",
+        "pt": "Wanted Dead or a Wild (Hacksaw) traz grade 5x5 (15 linhas) com símbolos VS expansíveis de 2x a 100x que se somam em linha e três modos especiais.",
+        "es": "Wanted Dead or a Wild (Hacksaw) presenta 5x5 (15 líneas) con símbolos VS expansibles de 2x a 100x sumables y tres modos especiales distintos.",
+        "id": "Wanted Dead or a Wild (Hacksaw) menghadirkan grid 5x5 (15 garis) dengan simbol VS meluas 2x-100x dan tiga mode fitur terpisah.",
+        "vi": "Wanted Dead or a Wild (Hacksaw) có lưới 5x5 (15 đường) với biểu tượng VS mở rộng cả cột mang hệ số 2x-100x và ba chế độ đặc biệt.",
+        "zh-cn": "《荒野通缉令》为 Hacksaw 5x5 / 15 线高方差代表作，VS 符号展开整列触发 2x-100x 对决倍率，并提供三种独立特色模式。",
+        "zh-tw": "《荒野通緝令》為 Hacksaw 5x5 / 15 線高波動作品，VS 展開整列觸發 2x-100x 對決乘數與三種特色模式。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "VS DuelReels Wild",
+            "2x - 100x per reel",
+            "Expands full reel; multiple VS sum on line"
+          ],
+          [
+            "Great Train Robbery",
+            "Sticky Wilds mode",
+            "10 spins keeping landed Wilds locked"
+          ],
+          [
+            "Duel at Dawn",
+            "High VS density",
+            "10 spins tuned for expanded multiplier duels"
+          ],
+          [
+            "Dead Man's Hand",
+            "Collect + Showdown",
+            "Collect Wilds/Multipliers before 3 final spins"
+          ]
+        ],
+        "pt": [
+          [
+            "Wild DuelReels VS",
+            "2x - 100x por rolo",
+            "Expande no rolo inteiro e soma na mesma linha"
+          ],
+          [
+            "Great Train Robbery",
+            "Modo Wilds fixos",
+            "10 giros mantendo todos os Wilds travados"
+          ],
+          [
+            "Duel at Dawn",
+            "Alta densidade VS",
+            "10 giros focados em duelos multiplicadores"
+          ],
+          [
+            "Dead Man's Hand",
+            "Coleta + Duelo",
+            "Acumula Wilds e multiplicadores antes de 3 giros"
+          ]
+        ],
+        "es": [
+          [
+            "Wild DuelReels VS",
+            "2x - 100x por rodillo",
+            "Se expande completo y suma en la línea"
+          ],
+          [
+            "Great Train Robbery",
+            "Modo Wilds fijos",
+            "10 giros manteniendo los Wilds bloqueados"
+          ],
+          [
+            "Duel at Dawn",
+            "Alta densidad VS",
+            "10 giros orientados a duelos multiplicadores"
+          ],
+          [
+            "Dead Man's Hand",
+            "Colección + Duelo",
+            "Acumula Wilds y multiplicadores para 3 giros finales"
+          ]
+        ],
+        "id": [
+          [
+            "Wild DuelReels VS",
+            "2x - 100x per gulungan",
+            "Meluas penuh dan dijumlahkan pada garis sama"
+          ],
+          [
+            "Great Train Robbery",
+            "Mode Wild lengket",
+            "10 putaran mengunci seluruh Wild yang mendarat"
+          ],
+          [
+            "Duel at Dawn",
+            "Kepadatan VS tinggi",
+            "10 putaran khusus duel pengali"
+          ],
+          [
+            "Dead Man's Hand",
+            "Kumpul + Duel",
+            "Kumpulkan Wild/Pengali sebelum 3 putaran akhir"
+          ]
+        ],
+        "vi": [
+          [
+            "Wild DuelReels VS",
+            "2x - 100x mỗi cột",
+            "Mở rộng cả cột và cộng dồn trên đường thắng"
+          ],
+          [
+            "Great Train Robbery",
+            "Chế độ Wild dính",
+            "10 lượt giữ cố định toàn bộ Wild xuất hiện"
+          ],
+          [
+            "Duel at Dawn",
+            "Mật độ VS cao",
+            "10 lượt tối ưu cho đối đầu hệ số lớn"
+          ],
+          [
+            "Dead Man's Hand",
+            "Thu thập + Quyết đấu",
+            "Gom Wild/Hệ số trước 3 lượt cuối cùng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 7,
+      "gameId": "3476",
+      "provider": "PP",
+      "nameEn": "Sweet Bonanza",
+      "grid": "6x5 · Pay Anywhere (8+)",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 21175,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/3476-sweet-bonanza",
+        "id": "https://c.luna0.com/id/game/3476-sweet-bonanza",
+        "vi": "https://c.luna0.com/vi/game/3476-sweet-bonanza",
+        "es": "https://c.luna0.com/es/game/3476-sweet-bonanza",
+        "en": "https://c.luna0.com/en/game/3476-sweet-bonanza"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ID_001"
+      ],
+      "summary": {
+        "en": "Sweet Bonanza delivers upbeat 6x5 Pay-Anywhere (8+) tumbles where colorful 2x-100x multiplier bombs appear only inside Free Spins, summing per tumble sequence up to a 21,175x cap.",
+        "pt": "Sweet Bonanza é o clássico 6x5 Pague em Qualquer Lugar (8+) com bombas multiplicadoras de 2x a 100x exclusivas dos giros grátis (teto 21.175x).",
+        "es": "Sweet Bonanza ofrece 6x5 de pago libre (8+) con bombas multiplicadoras de 2x a 100x solo en giros gratis (tope 21.175x).",
+        "id": "Sweet Bonanza menghadirkan 6x5 Pay Anywhere (8+) dengan bom pengali 2x-100x khusus putaran gratis (maks 21.175x).",
+        "vi": "Sweet Bonanza dùng lưới 6x5 trả thưởng mọi vị trí (8+) kèm bom hệ số 2x-100x riêng trong vòng miễn phí (tối đa 21.175x).",
+        "zh-cn": "《甜入心扉》采用 6x5 任意 8+ 消除，2x-100x 糖果炸弹乘数仅在免费回合出现，理论上限 21,175x。",
+        "zh-tw": "《甜入心扉》採 6x5 任意 8+ 消除，免費回合出現 2x-100x 炸彈乘數，上限 21,175x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Tumble Requirement",
+            "8+ matching candies",
+            "Pays anywhere on 6x5 board"
+          ],
+          [
+            "Bomb Multipliers (FS)",
+            "2x - 100x",
+            "Multiple bombs sum per tumble chain"
+          ],
+          [
+            "Lollipop Scatter (4+)",
+            "10 Free Spins",
+            "3+ Scatters inside feature add +5 spins"
+          ],
+          [
+            "Max Win Ceiling",
+            "21,175x cap",
+            "Balanced medium-high tumble variance"
+          ]
+        ],
+        "pt": [
+          [
+            "Regra de cascata",
+            "8+ doces iguais",
+            "Paga em qualquer posição na grade 6x5"
+          ],
+          [
+            "Bombas multiplicadoras",
+            "2x - 100x",
+            "Somam-se por sequência nos giros grátis"
+          ],
+          [
+            "Scatter Pirulito (4+)",
+            "10 giros grátis",
+            "3+ Scatters no recurso somam +5 giros"
+          ],
+          [
+            "Teto máximo",
+            "Limite 21.175x",
+            "Variância média-alta equilibrada"
+          ]
+        ],
+        "es": [
+          [
+            "Regla de cascada",
+            "8+ dulces iguales",
+            "Paga en cualquier posición del tablero 6x5"
+          ],
+          [
+            "Bombas multiplicadoras",
+            "2x - 100x",
+            "Se suman por secuencia en giros gratis"
+          ],
+          [
+            "Scatter Piruleta (4+)",
+            "10 giros gratis",
+            "3+ Scatters internos añaden +5 giros"
+          ],
+          [
+            "Tope máximo",
+            "Límite 21.175x",
+            "Volatilidad media-alta equilibrada"
+          ]
+        ],
+        "id": [
+          [
+            "Syarat runtuhan",
+            "8+ permen sama",
+            "Membayar di posisi mana pun pada 6x5"
+          ],
+          [
+            "Bom pengali (FS)",
+            "2x - 100x",
+            "Beberapa bom dijumlahkan per runtuhan"
+          ],
+          [
+            "Scatter Lolipop (4+)",
+            "10 putaran gratis",
+            "3+ Scatter di dalam fitur menambah +5 spin"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 21.175x",
+            "Variansi menengah-tinggi seimbang"
+          ]
+        ],
+        "vi": [
+          [
+            "Điều kiện nổ",
+            "8+ kẹo giống nhau",
+            "Trả thưởng mọi vị trí trên lưới 6x5"
+          ],
+          [
+            "Bom hệ số (miễn phí)",
+            "2x - 100x",
+            "Nhiều bom cộng dồn cho mỗi chuỗi nổ"
+          ],
+          [
+            "Scatter Kẹo Mút (4+)",
+            "10 lượt miễn phí",
+            "3+ Scatter trong vòng cộng thêm +5 lượt"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 21.175x",
+            "Biến động trung bình-cao cân bằng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 8,
+      "gameId": "5876",
+      "provider": "PG",
+      "nameEn": "Queen of Bounty",
+      "grid": "5x3 · 20 Paylines",
+      "verifiedRtpPct": 96.74,
+      "rtpDisplay": "96.74%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 50000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5876-queen-of-bounty",
+        "id": "https://c.luna0.com/id/game/5876-queen-of-bounty",
+        "vi": "https://c.luna0.com/vi/game/5876-queen-of-bounty",
+        "es": "https://c.luna0.com/es/game/5876-queen-of-bounty",
+        "en": "https://c.luna0.com/en/game/5876-queen-of-bounty"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_VI_001"
+      ],
+      "summary": {
+        "en": "Queen of Bounty blends a 5x3, 20-line cascading grid with three selectable Free Spin volatility profiles: 20 spins (1x-5x), 10 spins (3x-12x), or 5 spins (6x-40x).",
+        "pt": "Queen of Bounty combina 5x3 (20 linhas) em cascata com três modos de giros grátis: 20 giros (1x-5x), 10 (3x-12x) ou 5 (6x-40x).",
+        "es": "Queen of Bounty une 5x3 (20 líneas) en cascada con tres modos de giros gratis: 20 (1x-5x), 10 (3x-12x) o 5 (6x-40x).",
+        "id": "Queen of Bounty memadukan grid 5x3 (20 garis) dengan tiga pilihan putaran gratis: 20 spin (1x-5x), 10 (3x-12x), atau 5 (6x-40x).",
+        "vi": "Queen of Bounty dùng lưới 5x3 (20 đường) kèm 3 chế độ miễn phí: 20 lượt (1x-5x), 10 lượt (3x-12x) hoặc 5 lượt (6x-40x).",
+        "zh-cn": "《赏金女王》为 5x3 / 20 线消除结构，免费回合支持 20 轮 (1x-5x)、10 轮 (3x-12x)、5 轮 (6x-40x) 三档波动自选。",
+        "zh-tw": "《賞金女王》採 5x3 / 20 線消除結構，免費回合提供 20 輪、10 輪、5 輪三種波動選項。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Base Cascade Multiplier",
+            "1x / 2x / 3x / 5x",
+            "Escalates per consecutive winning tumble"
+          ],
+          [
+            "Option A (Steady)",
+            "20 spins · 1x-5x",
+            "Lower swing dispersion across longer round"
+          ],
+          [
+            "Option B (Balanced)",
+            "10 spins · 3x-12x",
+            "Balanced spin count and multiplier range"
+          ],
+          [
+            "Option C (High Peak)",
+            "5 spins · 6x-40x",
+            "Highest multiplier ceiling in feature"
+          ]
+        ],
+        "pt": [
+          [
+            "Multiplicador base",
+            "1x / 2x / 3x / 5x",
+            "Cresce a cada cascata vencedora seguida"
+          ],
+          [
+            "Opção A (Estável)",
+            "20 giros · 1x-5x",
+            "Menor dispersão em rodada mais longa"
+          ],
+          [
+            "Opção B (Equilibrada)",
+            "10 giros · 3x-12x",
+            "Equilíbrio entre giros e multiplicadores"
+          ],
+          [
+            "Opção C (Pico Alto)",
+            "5 giros · 6x-40x",
+            "Maior teto multiplicador do recurso"
+          ]
+        ],
+        "es": [
+          [
+            "Multiplicador base",
+            "1x / 2x / 3x / 5x",
+            "Escala en cada cascada consecutiva"
+          ],
+          [
+            "Opción A (Estable)",
+            "20 giros · 1x-5x",
+            "Menor dispersión en ronda más extensa"
+          ],
+          [
+            "Opción B (Equilibrada)",
+            "10 giros · 3x-12x",
+            "Balance entre giros y multiplicadores"
+          ],
+          [
+            "Opción C (Pico Alto)",
+            "5 giros · 6x-40x",
+            "Techo multiplicador más alto del modo"
+          ]
+        ],
+        "id": [
+          [
+            "Pengali dasar",
+            "1x / 2x / 3x / 5x",
+            "Naik di setiap runtuhan beruntun"
+          ],
+          [
+            "Opsi A (Stabil)",
+            "20 spin · 1x-5x",
+            "Fluktuasi lebih rendah di ronde panjang"
+          ],
+          [
+            "Opsi B (Seimbang)",
+            "10 spin · 3x-12x",
+            "Keseimbangan jumlah putaran & pengali"
+          ],
+          [
+            "Opsi C (Puncak Tinggi)",
+            "5 spin · 6x-40x",
+            "Plafon pengali tertinggi dalam fitur"
+          ]
+        ],
+        "vi": [
+          [
+            "Hệ số cơ bản",
+            "1x / 2x / 3x / 5x",
+            "Tăng dần qua mỗi lượt nổ liên tiếp"
+          ],
+          [
+            "Tùy chọn A (Ổn định)",
+            "20 lượt · 1x-5x",
+            "Độ dao động thấp hơn với vòng dài"
+          ],
+          [
+            "Tùy chọn B (Cân bằng)",
+            "10 lượt · 3x-12x",
+            "Cân đối giữa số lượt và biên hệ số"
+          ],
+          [
+            "Tùy chọn C (Đỉnh cao)",
+            "5 lượt · 6x-40x",
+            "Mức trần hệ số cao nhất trong tính năng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 9,
+      "gameId": "5891",
+      "provider": "PG",
+      "nameEn": "Wild Bandito",
+      "grid": "5x4 · 1,024 Ways",
+      "verifiedRtpPct": 96.73,
+      "rtpDisplay": "96.73%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 25000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5891-wild-bandito",
+        "id": "https://c.luna0.com/id/game/5891-wild-bandito",
+        "vi": "https://c.luna0.com/vi/game/5891-wild-bandito",
+        "es": "https://c.luna0.com/es/game/5891-wild-bandito",
+        "en": "https://c.luna0.com/en/game/5891-wild-bandito"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ES_001"
+      ],
+      "summary": {
+        "en": "Wild Bandito runs on a 5x4, 1,024-way grid with cascading wins. Gold-framed symbols on reels 2 to 4 transform into Wilds after winning, and each cascade increases the multiplier bar (+1x without cap during Free Spins).",
+        "pt": "Wild Bandito tem grade 5x4 (1.024 caminhos) em cascata. Símbolos dourados nos rolos 2 a 4 viram Wilds e o multiplicador sobe +1x sem limite nos giros grátis.",
+        "es": "Wild Bandito usa 5x4 (1.024 formas) en cascada. Los símbolos dorados en rodillos 2 a 4 se vuelven Wilds y el multiplicador sube +1x continuo en giros gratis.",
+        "id": "Wild Bandito memakai 5x4 (1.024 cara) beruntun. Simbol berbingkai emas di gulungan 2-4 berubah menjadi Wild dan pengali naik +1x tanpa batas di putaran gratis.",
+        "vi": "Bandido Salvaje chạy lưới 5x4 (1.024 cách) dạng nổ liên hoàn. Biểu tượng khung vàng cột 2-4 hóa Wild và hệ số tăng +1x liên tục trong vòng miễn phí.",
+        "zh-cn": "《亡灵大盗》采用 5x4 共 1,024 路消除机制，第 2-4 轴金框符号中奖转百搭，免费回合每次连消永久 +1x 不设上限。",
+        "zh-tw": "《亡靈大盜》採 5x4 共 1,024 路消除架構，2-4 軸金框符號轉百搭，免費回合每次連消永久 +1x 不封頂。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Grid & Ways",
+            "5x4 · 1,024 Ways",
+            "Left-to-right cascading symbol matches"
+          ],
+          [
+            "Gold-Framed Symbols",
+            "Reels 2-4 to Wild",
+            "Transforms on next tumble after winning"
+          ],
+          [
+            "Free Spins (3 Scatters)",
+            "12 Free Spins",
+            "Multiplier starts 1x and adds +1x per cascade"
+          ],
+          [
+            "Max Win Ceiling",
+            "25,000x cap",
+            "Strong synergy between Wild chains & meter"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade e caminhos",
+            "5x4 · 1.024 caminhos",
+            "Combinações da esquerda para direita em cascata"
+          ],
+          [
+            "Símbolos dourados",
+            "Rolos 2-4 para Wild",
+            "Transformam-se após participar de combinação"
+          ],
+          [
+            "Giros grátis (3 Scatters)",
+            "12 giros grátis",
+            "Multiplicador soma +1x por cascata sem zerar"
+          ],
+          [
+            "Teto máximo",
+            "Limite 25.000x",
+            "Sinergia direta entre Wilds e contador"
+          ]
+        ],
+        "es": [
+          [
+            "Cuadrícula y formas",
+            "5x4 · 1.024 formas",
+            "Alineaciones de izquierda a derecha en cascada"
+          ],
+          [
+            "Símbolos dorados",
+            "Rodillos 2-4 a Wild",
+            "Se convierten tras formar parte de un acierto"
+          ],
+          [
+            "Giros gratis (3 Scatters)",
+            "12 giros gratis",
+            "Multiplicador suma +1x por cascada sin reinicio"
+          ],
+          [
+            "Tope máximo",
+            "Límite 25.000x",
+            "Fuerte sinergia entre Wilds y medidor"
+          ]
+        ],
+        "id": [
+          [
+            "Grid dan cara",
+            "5x4 · 1.024 cara",
+            "Kombinasi kiri ke kanan dengan runtuhan"
+          ],
+          [
+            "Simbol bingkai emas",
+            "Gulungan 2-4 ke Wild",
+            "Berubah menjadi Wild usai runtuhan aktif"
+          ],
+          [
+            "Putaran gratis (3 Scatter)",
+            "12 putaran gratis",
+            "Pengali +1x tiap runtuhan tanpa reset"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 25.000x",
+            "Sinergi kuat rantai Wild dan pengali"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới và cách thắng",
+            "5x4 · 1.024 cách",
+            "Khớp từ trái sang phải theo chuỗi nổ"
+          ],
+          [
+            "Khung vàng hóa Wild",
+            "Cột 2-4 hóa Wild",
+            "Chuyển đổi sau khi tham gia tổ hợp trúng"
+          ],
+          [
+            "Vòng miễn phí (3 Scatter)",
+            "12 lượt miễn phí",
+            "Hệ số +1x sau mỗi nổ và không đặt lại"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 25.000x",
+            "Kết hợp mạnh giữa chuỗi Wild và bộ đếm"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 10,
+      "gameId": "5877",
+      "provider": "PG",
+      "nameEn": "Treasures of Aztec",
+      "grid": "6x5 + Top Reel · 32,400 Ways",
+      "verifiedRtpPct": 96.71,
+      "rtpDisplay": "96.71%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 100000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5877-treasures-of-aztec",
+        "id": "https://c.luna0.com/id/game/5877-treasures-of-aztec",
+        "vi": "https://c.luna0.com/vi/game/5877-treasures-of-aztec",
+        "es": "https://c.luna0.com/es/game/5877-treasures-of-aztec",
+        "en": "https://c.luna0.com/en/game/5877-treasures-of-aztec"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ES_001",
+        "VF_TOP30_REVIEW_EN_001"
+      ],
+      "summary": {
+        "en": "Treasures of Aztec spans up to 32,400 ways across 6 reels plus a horizontal top tracker. Every tumble adds +1x (base) or persistent +2x (Free Spins), paired with Silver/Gold Wild frames.",
+        "pt": "Treasures of Aztec traz até 32.400 caminhos em 6 rolos + topo. Cada cascata soma +1x no base e +2x persistente nos giros grátis.",
+        "es": "Treasures of Aztec ofrece hasta 32.400 formas en 6 rodillos + fila superior. Cada cascada suma +1x (base) y +2x persistente (giros gratis).",
+        "id": "Treasures of Aztec menyediakan hingga 32.400 cara di 6 gulungan + baris atas. Setiap runtuhan menambah +1x (dasar) dan +2x permanen (gratis).",
+        "vi": "Treasures of Aztec mở rộng tới 32.400 cách trên 6 cột + hàng trên. Mỗi lần nổ cộng +1x (cơ bản) và +2x cộng dồn (miễn phí).",
+        "zh-cn": "《寻宝黄金城》6 轴加顶部 4 格横轴最多 32,400 路，免费回合 2x 起跳每次连消永久 +2x，搭配银金框转百搭。",
+        "zh-tw": "《尋寶黃金城》6 軸加頂軸最多 32,400 路，免費回合由 2x 起跳每次連消 +2x 且不歸零。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Winning Ways",
+            "2,025 - 32,400 ways",
+            "Includes 4-cell horizontal top tracker"
+          ],
+          [
+            "Wilds-on-the-Way",
+            "Reels 2-5",
+            "Silver to Gold to Wild transformation chain"
+          ],
+          [
+            "Free Spins Multiplier",
+            "Starts 2x · +2x/hit",
+            "Persists without resetting between spins"
+          ],
+          [
+            "Max Win Ceiling",
+            "100,000x cap",
+            "High-energy tumble progression"
+          ]
+        ],
+        "pt": [
+          [
+            "Caminhos possíveis",
+            "2.025 - 32.400",
+            "Inclui trilho horizontal superior de 4 células"
+          ],
+          [
+            "Wilds em evolução",
+            "Rolos 2-5",
+            "Transformação de prata para ouro e Wild"
+          ],
+          [
+            "Multiplicador grátis",
+            "Inicia 2x · +2x/acerto",
+            "Não zera entre os giros grátis"
+          ],
+          [
+            "Teto máximo",
+            "Limite 100.000x",
+            "Progressão intensa de cascatas"
+          ]
+        ],
+        "es": [
+          [
+            "Formas ganadoras",
+            "2.025 - 32.400",
+            "Incluye fila horizontal superior de 4 casillas"
+          ],
+          [
+            "Wilds en evolución",
+            "Rodillos 2-5",
+            "Cadena de plata a oro y finalmente Wild"
+          ],
+          [
+            "Multiplicador gratis",
+            "Inicia 2x · +2x/acierto",
+            "Se mantiene fijo entre giros gratis"
+          ],
+          [
+            "Tope máximo",
+            "Límite 100.000x",
+            "Progresión continua de cascadas"
+          ]
+        ],
+        "id": [
+          [
+            "Cara menang",
+            "2.025 - 32.400",
+            "Termasuk baris atas horizontal 4 kotak"
+          ],
+          [
+            "Wild bertransformasi",
+            "Gulungan 2-5",
+            "Rantai ubah perak ke emas ke Wild"
+          ],
+          [
+            "Pengali gratis",
+            "Mulai 2x · +2x/kena",
+            "Tidak direset antar putaran gratis"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 100.000x",
+            "Progresi runtuhan berkecepatan tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "Số cách thắng",
+            "2.025 - 32.400",
+            "Bao gồm hàng ngang 4 ô phía trên"
+          ],
+          [
+            "Wild tiến hóa",
+            "Cột 2-5",
+            "Chuỗi chuyển khung bạc sang vàng sang Wild"
+          ],
+          [
+            "Hệ số miễn phí",
+            "Từ 2x · +2x/lượt nổ",
+            "Không đặt lại giữa các lượt miễn phí"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 100.000x",
+            "Chuỗi nổ tích lũy biên độ cao"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 11,
+      "gameId": "5866",
+      "provider": "PG",
+      "nameEn": "Mahjong Ways",
+      "grid": "5x4 · 1,024 Ways",
+      "verifiedRtpPct": 96.92,
+      "rtpDisplay": "96.92%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 25000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5866-mahjong-ways",
+        "id": "https://c.luna0.com/id/game/5866-mahjong-ways",
+        "vi": "https://c.luna0.com/vi/game/5866-mahjong-ways",
+        "es": "https://c.luna0.com/es/game/5866-mahjong-ways",
+        "en": "https://c.luna0.com/en/game/5866-mahjong-ways"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_PT_001"
+      ],
+      "summary": {
+        "en": "The original Mahjong Ways uses a 5x4, 1,024-way grid with cascading tiles, gold-to-Wild transformations on reels 2 to 4, and a progressive multiplier bar (1x-5x base; 2x-10x in Free Spins).",
+        "pt": "O original Mahjong Ways usa grade 5x4 com 1.024 caminhos, peças douradas nos rolos 2 a 4 que viram Wilds e multiplicador 1x-5x (base) ou 2x-10x (grátis).",
+        "es": "El clásico Mahjong Ways emplea 5x4 con 1.024 formas, fichas doradas a Wild en rodillos 2 a 4 y multiplicador 1x-5x (base) o 2x-10x (gratis).",
+        "id": "Mahjong Ways orisinal memakai grid 5x4 (1.024 cara), ubin emas ke Wild di gulungan 2-4, dan pengali 1x-5x (dasar) atau 2x-10x (gratis).",
+        "vi": "Mahjong Ways bản gốc dùng lưới 5x4 (1.024 cách), quân vàng hóa Wild ở cột 2-4 và thanh hệ số 1x-5x (cơ bản) hoặc 2x-10x (miễn phí).",
+        "zh-cn": "《麻将胡了》初代采用 5x4 共 1,024 路布局，第 2-4 轴金框转百搭，常规乘数 1x-5x，免费回合翻倍至 2x-10x。",
+        "zh-tw": "《麻將胡了》初代採 5x4 共 1,024 路架構，2-4 軸金框轉百搭，一般乘數 1x-5x，免費回合翻倍至 2x-10x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Grid & Ways",
+            "5x4 · 1,024 ways",
+            "Compact original layout vs 2,000-way sequel"
+          ],
+          [
+            "Gold Tile to Wild",
+            "Reels 2-4",
+            "Transforms after winning cascade"
+          ],
+          [
+            "Multiplier Bar",
+            "1x-5x / 2x-10x",
+            "Doubled inside 12 Free Spins"
+          ],
+          [
+            "Max Win Ceiling",
+            "25,000x cap",
+            "Balanced classic mahjong variance"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade e caminhos",
+            "5x4 · 1.024 caminhos",
+            "Formato original compacto versus a sequência"
+          ],
+          [
+            "Peça dourada para Wild",
+            "Rolos 2-4",
+            "Converte após cascata premiada"
+          ],
+          [
+            "Barra multiplicadora",
+            "1x-5x / 2x-10x",
+            "Dobrada nos 12 giros grátis"
+          ],
+          [
+            "Teto máximo",
+            "Limite 25.000x",
+            "Variância clássica equilibrada"
+          ]
+        ],
+        "es": [
+          [
+            "Cuadrícula y formas",
+            "5x4 · 1.024 formas",
+            "Diseño clásico compacto frente a la secuela"
+          ],
+          [
+            "Ficha dorada a Wild",
+            "Rodillos 2-4",
+            "Se transforma tras cascada ganadora"
+          ],
+          [
+            "Barra multiplicadora",
+            "1x-5x / 2x-10x",
+            "Se duplica en los 12 giros gratis"
+          ],
+          [
+            "Tope máximo",
+            "Límite 25.000x",
+            "Volatilidad clásica equilibrada"
+          ]
+        ],
+        "id": [
+          [
+            "Grid dan cara",
+            "5x4 · 1.024 cara",
+            "Format asli ringkas dibanding sekuel 2.000 cara"
+          ],
+          [
+            "Ubin emas ke Wild",
+            "Gulungan 2-4",
+            "Berubah setelah runtuhan berhasil"
+          ],
+          [
+            "Bar pengali",
+            "1x-5x / 2x-10x",
+            "Digandakan dalam 12 putaran gratis"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 25.000x",
+            "Variansi klasik seimbang"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới và cách thắng",
+            "5x4 · 1.024 cách",
+            "Bản gốc gọn gàng so với phần 2"
+          ],
+          [
+            "Quân vàng hóa Wild",
+            "Cột 2-4",
+            "Chuyển đổi sau mỗi lượt nổ trúng"
+          ],
+          [
+            "Thanh hệ số",
+            "1x-5x / 2x-10x",
+            "Nhân đôi trong 12 lượt miễn phí"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 25.000x",
+            "Độ biến động cổ điển cân bằng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 12,
+      "gameId": "5886",
+      "provider": "PG",
+      "nameEn": "Fortune Ox",
+      "grid": "3-4-3 · 10 Paylines",
+      "verifiedRtpPct": 96.75,
+      "rtpDisplay": "96.75%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 2000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5886-fortune-ox",
+        "id": "https://c.luna0.com/id/game/5886-fortune-ox",
+        "vi": "https://c.luna0.com/vi/game/5886-fortune-ox",
+        "es": "https://c.luna0.com/es/game/5886-fortune-ox",
+        "en": "https://c.luna0.com/en/game/5886-fortune-ox"
+      },
+      "batch16VisualIds": [
+        "VF_TOP30_REVIEW_ID_001"
+      ],
+      "summary": {
+        "en": "Fortune Ox uses a signature 3-4-3 reel matrix with 10 paylines. The random Fortune Ox Feature syncs reels 1 and 3 while the center reel respins until a win lands; filling all 10 cells adds a 10x multiplier.",
+        "pt": "Fortune Ox traz matriz 3-4-3 (10 linhas). Os rolos 1 e 3 sincronizam enquanto o centro gira até premiar; tela cheia aplica 10x.",
+        "es": "Fortune Ox emplea matriz 3-4-3 de 10 líneas. Rodillos 1 y 3 se sincronizan mientras el centro gira hasta acertar; pantalla llena paga 10x.",
+        "id": "Fortune Ox memakai format 3-4-3 dengan 10 garis. Gulungan 1 dan 3 sinkron saat respin hingga kena; layar penuh memberi 10x.",
+        "vi": "Fortune Ox có cấu trúc 3-4-3 với 10 đường. Cột 1 và 3 đồng bộ khi respin tới khi trúng; đầy bảng kích hoạt hệ số 10x.",
+        "zh-cn": "《十倍金牛》采用 3-4-3 共 10 线布局，金牛重转同步锁定左右两轴并重转中轴直至连线，满盘享 10x 总倍率。",
+        "zh-tw": "《十倍金牛》採 3-4-3 共 10 線架構，左右兩軸同步並重轉中軸直到中獎，滿盤享 10x 加成。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Ox Wild (3-of-a-kind)",
+            "200x line base",
+            "Replaces all regular paytable symbols"
+          ],
+          [
+            "Synced Outer Reels",
+            "Reels 1 & 3 match",
+            "Center 4-cell reel respins until win"
+          ],
+          [
+            "Full 10-Cell Bonus",
+            "10x total multiplier",
+            "Triggered when all 10 cells share 1 symbol"
+          ],
+          [
+            "Max Win Ceiling",
+            "2,000x cap",
+            "Compact medium-volatility pace"
+          ]
+        ],
+        "pt": [
+          [
+            "Wild Boi (3 iguais)",
+            "200x linha base",
+            "Substitui todos os símbolos regulares"
+          ],
+          [
+            "Rolos externos iguais",
+            "Rolos 1 e 3 sincronizam",
+            "Centro de 4 células gira até acertar"
+          ],
+          [
+            "Tela cheia (10 células)",
+            "10x multiplicador total",
+            "Ativa quando todos compartilham 1 símbolo"
+          ],
+          [
+            "Teto máximo",
+            "Limite 2.000x",
+            "Ritmo compacto de volatilidade média"
+          ]
+        ],
+        "es": [
+          [
+            "Wild Toro (3 iguales)",
+            "200x línea base",
+            "Sustituye símbolos regulares"
+          ],
+          [
+            "Rodillos exteriores iguales",
+            "Rodillos 1 y 3 fijos",
+            "El centro vuelve a girar hasta formar línea"
+          ],
+          [
+            "Pantalla llena (10 celdas)",
+            "10x multiplicador total",
+            "Cuando las 10 celdas coinciden"
+          ],
+          [
+            "Tope máximo",
+            "Límite 2.000x",
+            "Ritmo compacto de volatilidad media"
+          ]
+        ],
+        "id": [
+          [
+            "Wild Kerbau (3 simbol)",
+            "200x garis dasar",
+            "Menggantikan seluruh simbol reguler"
+          ],
+          [
+            "Gulungan luar sinkron",
+            "Gulungan 1 & 3 sama",
+            "Tengah 4 kotak respin hingga kena"
+          ],
+          [
+            "Layar penuh 10 kotak",
+            "10x pengali total",
+            "Aktif saat semua kotak berbagi 1 simbol"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 2.000x",
+            "Tempo ringkas variansi menengah"
+          ]
+        ],
+        "vi": [
+          [
+            "Wild Trâu (3 biểu tượng)",
+            "200x đường cơ bản",
+            "Thay thế toàn bộ biểu tượng thường"
+          ],
+          [
+            "Hai cột biên đồng bộ",
+            "Cột 1 & 3 khớp nhau",
+            "Cột giữa 4 ô respin tới khi trúng"
+          ],
+          [
+            "Đầy bảng 10 ô",
+            "10x hệ số tổng",
+            "Kích hoạt khi cả 10 ô cùng 1 biểu tượng"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 2.000x",
+            "Nhịp gọn độ biến động trung bình"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 13,
+      "gameId": "5926",
+      "provider": "PG",
+      "nameEn": "Fortune Rabbit",
+      "grid": "3-4-3 · 10 Paylines",
+      "verifiedRtpPct": 96.75,
+      "rtpDisplay": "96.75%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5926-fortune-rabbit",
+        "id": "https://c.luna0.com/id/game/5926-fortune-rabbit",
+        "vi": "https://c.luna0.com/vi/game/5926-fortune-rabbit",
+        "es": "https://c.luna0.com/es/game/5926-fortune-rabbit",
+        "en": "https://c.luna0.com/en/game/5926-fortune-rabbit"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Fortune Rabbit runs on a 3-4-3 matrix with 10 paylines and introduces Prize Symbols (0.5x to 500x) collected whenever 5 or more land simultaneously. Its random Fortune Rabbit Feature awards 8 Fortune Spins displaying only Prize Symbols.",
+        "pt": "Fortune Rabbit usa matriz 3-4-3 (10 linhas) com Símbolos de Prêmio (0,5x a 500x) coletados com 5 ou mais juntos, além de 8 Giros da Fortuna só com prêmios.",
+        "es": "Fortune Rabbit opera en 3-4-3 (10 líneas) con Símbolos de Premio (0,5x a 500x) cobrados al reunir 5 o más, y 8 Giros de la Fortuna.",
+        "id": "Fortune Rabbit memakai 3-4-3 (10 garis) dengan Simbol Hadiah (0.5x-500x) yang dikumpulkan saat 5+ muncul, plus 8 Putaran Keberuntungan.",
+        "vi": "Fortune Rabbit dùng lưới 3-4-3 (10 đường) kèm Biểu Tượng Phần Thưởng (0.5x-500x) thu khi có từ 5 trở lên cùng 8 lượt quay đặc biệt.",
+        "zh-cn": "《金钱兔》采用 3-4-3 共 10 线布局，新增 0.5x-500x 奖品符号（5 个及以上直接汇总），随机触发 8 次仅含奖品符号的特别回合。",
+        "zh-tw": "《金錢兔》採 3-4-3 共 10 線架構，內建 0.5x-500x 獎品符號與 8 次純獎品特別回合。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Prize Symbols",
+            "0.5x - 500x values",
+            "Collects sum whenever 5+ land at once"
+          ],
+          [
+            "Fortune Rabbit Feature",
+            "8 Fortune Spins",
+            "Reels show only Prize Symbols and blanks"
+          ],
+          [
+            "Rabbit Wild",
+            "Replaces regular tiles",
+            "Completes 10-line hits across 3-4-3 board"
+          ],
+          [
+            "Max Win Ceiling",
+            "5,000x cap",
+            "Stronger ceiling than classic 3x3 series"
+          ]
+        ],
+        "pt": [
+          [
+            "Símbolos de Prêmio",
+            "Valores 0,5x - 500x",
+            "Soma todos quando 5+ aparecem juntos"
+          ],
+          [
+            "Recurso Fortune Rabbit",
+            "8 Giros da Fortuna",
+            "Rolos exibem apenas prêmios e espaços"
+          ],
+          [
+            "Wild Coelho",
+            "Substitui regulares",
+            "Completa combinações nas 10 linhas"
+          ],
+          [
+            "Teto máximo",
+            "Limite 5.000x",
+            "Teto superior ao formato 3x3 clássico"
+          ]
+        ],
+        "es": [
+          [
+            "Símbolos de Premio",
+            "Valores 0,5x - 500x",
+            "Se suman al aparecer 5 o más a la vez"
+          ],
+          [
+            "Función Fortune Rabbit",
+            "8 Giros de Fortuna",
+            "Rodillos con solo premios y espacios"
+          ],
+          [
+            "Wild Conejo",
+            "Sustituye regulares",
+            "Completa aciertos en las 10 líneas"
+          ],
+          [
+            "Tope máximo",
+            "Límite 5.000x",
+            "Mayor potencial que la serie 3x3 clásica"
+          ]
+        ],
+        "id": [
+          [
+            "Simbol Hadiah",
+            "Nilai 0.5x - 500x",
+            "Dijumlahkan saat 5+ muncul bersamaan"
+          ],
+          [
+            "Fitur Fortune Rabbit",
+            "8 Putaran Spesial",
+            "Gulungan hanya berisi hadiah & kosong"
+          ],
+          [
+            "Wild Kelinci",
+            "Ganti simbol reguler",
+            "Melengkapi 10 garis bayar 3-4-3"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 5.000x",
+            "Plafon lebih tinggi dari seri 3x3 klasik"
+          ]
+        ],
+        "vi": [
+          [
+            "Biểu tượng phần thưởng",
+            "Giá trị 0.5x - 500x",
+            "Cộng tổng khi có 5+ xuất hiện cùng lúc"
+          ],
+          [
+            "Tính năng Fortune Rabbit",
+            "8 lượt đặc biệt",
+            "Chỉ xuất hiện phần thưởng và ô trống"
+          ],
+          [
+            "Wild Thỏ",
+            "Thay thế biểu tượng thường",
+            "Hoàn thiện 10 đường trên lưới 3-4-3"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 5.000x",
+            "Cao hơn dòng 3x3 truyền thống"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 14,
+      "gameId": "5916",
+      "provider": "PG",
+      "nameEn": "Wild Bounty Showdown",
+      "grid": "6x(3-4-5-5-4-3) · 3,600 Ways",
+      "verifiedRtpPct": 96.75,
+      "rtpDisplay": "96.75%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5916-wild-bounty-showdown",
+        "id": "https://c.luna0.com/id/game/5916-wild-bounty-showdown",
+        "vi": "https://c.luna0.com/vi/game/5916-wild-bounty-showdown",
+        "es": "https://c.luna0.com/es/game/5916-wild-bounty-showdown",
+        "en": "https://c.luna0.com/en/game/5916-wild-bounty-showdown"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Wild Bounty Showdown delivers extreme volatility across 3,600 ways. Every consecutive tumble doubles the multiplier (1x-2x-4x-8x up to 1,024x), and Free Spins start directly at 8x.",
+        "pt": "Wild Bounty Showdown entrega alta volatilidade em 3.600 caminhos. Cada cascata dobra o multiplicador (1x até 1.024x) e os giros grátis começam em 8x.",
+        "es": "Wild Bounty Showdown ofrece alta volatilidad en 3.600 formas. Cada cascada duplica el multiplicador (1x hasta 1.024x) y los giros gratis parten en 8x.",
+        "id": "Wild Bounty Showdown menghadirkan volatilitas tinggi di 3.600 cara. Tiap runtuhan menggandakan pengali (1x hingga 1.024x) dan putaran gratis mulai di 8x.",
+        "vi": "Wild Bounty Showdown có độ biến động cao trên 3.600 đường. Mỗi nổ nhân đôi hệ số (1x tới 1.024x) và vòng miễn phí khởi đầu ngay ở 8x.",
+        "zh-cn": "《赏金大对决》采用 3-4-5-5-4-3 共 3,600 路消除盘面，连消乘数指数翻倍（最高 1,024x），免费回合直接 8x 起跳。",
+        "zh-tw": "《賞金大對決》採 3,600 路消除盤面，連消乘數指數翻倍最高 1,024x，免費回合由 8x 起跳。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Multiplier Curve",
+            "1x to 1,024x doubling",
+            "Doubles on every consecutive cascade hit"
+          ],
+          [
+            "Free Spins Start",
+            "Starts at 8x",
+            "3+ Scatters award 10+ spins"
+          ],
+          [
+            "Gold-Framed Tiles",
+            "Reels 3 & 4",
+            "Transform into Wild on subsequent tumble"
+          ],
+          [
+            "Max Win Ceiling",
+            "5,000x cap",
+            "Extreme tail curve in short cascades"
+          ]
+        ],
+        "pt": [
+          [
+            "Curva multiplicadora",
+            "1x até 1.024x",
+            "Dobra em cada cascata consecutiva"
+          ],
+          [
+            "Início giros grátis",
+            "Começa em 8x",
+            "3+ Scatters concedem 10+ giros"
+          ],
+          [
+            "Peças douradas",
+            "Rolos 3 e 4",
+            "Viram Wild na cascata seguinte"
+          ],
+          [
+            "Teto máximo",
+            "Limite 5.000x",
+            "Curva acentuada em sequências curtas"
+          ]
+        ],
+        "es": [
+          [
+            "Curva multiplicadora",
+            "1x hasta 1.024x",
+            "Se duplica en cada cascada consecutiva"
+          ],
+          [
+            "Inicio giros gratis",
+            "Parte desde 8x",
+            "3+ Scatters otorgan 10+ giros"
+          ],
+          [
+            "Fichas doradas",
+            "Rodillos 3 y 4",
+            "Se convierten en Wild en la siguiente cascada"
+          ],
+          [
+            "Tope máximo",
+            "Límite 5.000x",
+            "Curva pronunciada en rachas cortas"
+          ]
+        ],
+        "id": [
+          [
+            "Kurva pengali",
+            "1x hingga 1.024x",
+            "Berlipat dua di tiap runtuhan beruntun"
+          ],
+          [
+            "Awal putaran gratis",
+            "Mulai di 8x",
+            "3+ Scatter memberi 10+ putaran"
+          ],
+          [
+            "Ubin bingkai emas",
+            "Gulungan 3 & 4",
+            "Berubah menjadi Wild pada runtuhan berikutnya"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 5.000x",
+            "Kurva tajam dalam rantai singkat"
+          ]
+        ],
+        "vi": [
+          [
+            "Đường cong hệ số",
+            "1x tới 1.024x",
+            "Nhân đôi sau mỗi lần nổ liên tiếp"
+          ],
+          [
+            "Khởi đầu miễn phí",
+            "Bắt đầu ở 8x",
+            "3+ Scatter mở 10+ lượt quay"
+          ],
+          [
+            "Ô khung vàng",
+            "Cột 3 & 4",
+            "Hóa Wild ở lần nổ tiếp theo"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 5.000x",
+            "Độ dốc lớn chỉ sau vài chuỗi nổ"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 15,
+      "gameId": "5859",
+      "provider": "PG",
+      "nameEn": "Captain's Bounty",
+      "grid": "5x3 · 20 Paylines",
+      "verifiedRtpPct": 96.15,
+      "rtpDisplay": "96.15%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 30000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5859-captain-s-bounty",
+        "id": "https://c.luna0.com/id/game/5859-captain-s-bounty",
+        "vi": "https://c.luna0.com/vi/game/5859-captain-s-bounty",
+        "es": "https://c.luna0.com/es/game/5859-captain-s-bounty",
+        "en": "https://c.luna0.com/en/game/5859-captain-s-bounty"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Captain's Bounty is a crisp 5x3, 20-payline cascading slot featuring a stepped top multiplier bar (1x-2x-3x-5x in base play; tripled to 3x-6x-9x-15x during 10 Free Spins).",
+        "pt": "Captain's Bounty é um slot 5x3 (20 linhas) em cascata com barra multiplicadora superior de 1x-5x no base e 3x-15x nos 10 giros grátis.",
+        "es": "Captain's Bounty es una 5x3 (20 líneas) en cascada con barra multiplicadora de 1x-5x en base y 3x-15x en 10 giros gratis.",
+        "id": "Captain's Bounty memakai grid 5x3 (20 garis) beruntun dengan bar pengali 1x-5x di dasar dan 3x-15x di 10 putaran gratis.",
+        "vi": "Captain's Bounty dùng lưới 5x3 (20 đường) nổ liên hoàn với thanh hệ số 1x-5x (cơ bản) và 3x-15x (10 lượt miễn phí).",
+        "zh-cn": "《赏金船长》为 5x3 / 20 线消除结构，顶部递进乘数条常规回合 1x-5x，10 轮免费回合三倍提升至 3x-15x。",
+        "zh-tw": "《賞金船長》採 5x3 / 20 線消除架構，一般乘數 1x-5x，免費回合三倍升至 3x-15x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Base Multiplier Bar",
+            "1x / 2x / 3x / 5x",
+            "Climbs on each consecutive winning tumble"
+          ],
+          [
+            "Free Spins Bar (3 Scatter)",
+            "3x / 6x / 9x / 15x",
+            "10 spins starting at 3x immediately"
+          ],
+          [
+            "Top Symbol (Captain)",
+            "Highest 5-of-a-kind",
+            "Strong scaling under 15x final cascade step"
+          ],
+          [
+            "Max Win Ceiling",
+            "30,000x cap",
+            "High-impact classic pirate cascade format"
+          ]
+        ],
+        "pt": [
+          [
+            "Barra base",
+            "1x / 2x / 3x / 5x",
+            "Sobe a cada cascata consecutiva"
+          ],
+          [
+            "Barra grátis (3 Scatter)",
+            "3x / 6x / 9x / 15x",
+            "10 giros iniciando direto em 3x"
+          ],
+          [
+            "Símbolo topo (Capitão)",
+            "Maior 5 iguais",
+            "Escala forte com o patamar de 15x"
+          ],
+          [
+            "Teto máximo",
+            "Limite 30.000x",
+            "Formato clássico de cascata pirata"
+          ]
+        ],
+        "es": [
+          [
+            "Barra base",
+            "1x / 2x / 3x / 5x",
+            "Sube con cada cascada consecutiva"
+          ],
+          [
+            "Barra gratis (3 Scatter)",
+            "3x / 6x / 9x / 15x",
+            "10 giros iniciando directamente en 3x"
+          ],
+          [
+            "Símbolo top (Capitán)",
+            "Mayor 5 iguales",
+            "Escala con el nivel final de 15x"
+          ],
+          [
+            "Tope máximo",
+            "Límite 30.000x",
+            "Clásico pirata de cascadas dinámicas"
+          ]
+        ],
+        "id": [
+          [
+            "Bar dasar",
+            "1x / 2x / 3x / 5x",
+            "Naik tiap runtuhan beruntun"
+          ],
+          [
+            "Bar gratis (3 Scatter)",
+            "3x / 6x / 9x / 15x",
+            "10 putaran langsung dimulai di 3x"
+          ],
+          [
+            "Simbol tertinggi (Kapten)",
+            "5 simbol teratas",
+            "Berkali lipat kuat pada level 15x"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 30.000x",
+            "Format bajak laut klasik beruntun"
+          ]
+        ],
+        "vi": [
+          [
+            "Thanh cơ bản",
+            "1x / 2x / 3x / 5x",
+            "Tăng dần qua từng chuỗi nổ"
+          ],
+          [
+            "Thanh miễn phí (3 Scatter)",
+            "3x / 6x / 9x / 15x",
+            "10 lượt khởi đầu ngay từ 3x"
+          ],
+          [
+            "Biểu tượng Thuyền Trưởng",
+            "5 giống cao nhất",
+            "Tăng mạnh ở nấc hệ số 15x"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 30.000x",
+            "Cơ chế cướp biển cổ điển bùng nổ"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 16,
+      "gameId": "5929",
+      "provider": "PG",
+      "nameEn": "Fortune Dragon",
+      "grid": "3x3 · 5 Paylines + Multiplier Reel",
+      "verifiedRtpPct": 96.74,
+      "rtpDisplay": "96.74%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 2500,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5929-fortune-dragon",
+        "id": "https://c.luna0.com/id/game/5929-fortune-dragon",
+        "vi": "https://c.luna0.com/vi/game/5929-fortune-dragon",
+        "es": "https://c.luna0.com/es/game/5929-fortune-dragon",
+        "en": "https://c.luna0.com/en/game/5929-fortune-dragon"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Fortune Dragon pairs a 3x3, 5-payline grid with a dedicated horizontal Multiplier Reel underneath (2x, 5x, or 10x). Randomly triggering Fortune Spins grants 8 spins where every spin reveals 2 or 3 multipliers that sum together.",
+        "pt": "Fortune Dragon combina 3x3 (5 linhas) com um rolo multiplicador inferior (2x, 5x ou 10x). O recurso aleatório dá 8 giros com 2 ou 3 multiplicadores somados.",
+        "es": "Fortune Dragon une 3x3 (5 líneas) con un rodillo multiplicador inferior (2x, 5x o 10x). La función da 8 giros con 2 o 3 multiplicadores sumados.",
+        "id": "Fortune Dragon memadukan 3x3 (5 garis) dengan gulungan pengali bawah (2x, 5x, 10x). Fitur acak memberi 8 putaran berisi 2-3 pengali yang dijumlahkan.",
+        "vi": "Fortune Dragon kết hợp lưới 3x3 (5 đường) cùng hàng hệ số dưới (2x, 5x, 10x). Tính năng đặc biệt mở 8 lượt với 2-3 hệ số cộng dồn mỗi vòng.",
+        "zh-cn": "《金龙送宝》在 3x3 五线盘面底部新增专属乘数卷轴（2x/5x/10x），随机触发 8 次特别回合且每轮出现 2-3 个乘数累加。",
+        "zh-tw": "《金龍送寶》於 3x3 五線盤面下方增設專屬乘數軸（2x/5x/10x），8 次特別回合每輪疊加 2-3 個乘數。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Multiplier Reel",
+            "2x / 5x / 10x tiles",
+            "Dedicated horizontal reel under the 3x3 grid"
+          ],
+          [
+            "Fortune Spins Feature",
+            "8 spins random trigger",
+            "2 or 3 multiplier tiles guaranteed per spin"
+          ],
+          [
+            "Sure Win Mode",
+            "Optional toggle",
+            "Guarantees matching symbols while active"
+          ],
+          [
+            "Max Win Ceiling",
+            "2,500x cap",
+            "Compact high-tempo portrait mechanics"
+          ]
+        ],
+        "pt": [
+          [
+            "Rolo multiplicador",
+            "2x / 5x / 10x",
+            "Rolo horizontal dedicado abaixo da grade 3x3"
+          ],
+          [
+            "Giros da Fortuna",
+            "8 giros aleatórios",
+            "2 ou 3 multiplicadores garantidos por giro"
+          ],
+          [
+            "Modo Sure Win",
+            "Chave opcional",
+            "Garante combinação em cada rodada ativa"
+          ],
+          [
+            "Teto máximo",
+            "Limite 2.500x",
+            "Mecânica vertical rápida e direta"
+          ]
+        ],
+        "es": [
+          [
+            "Rodillo multiplicador",
+            "2x / 5x / 10x",
+            "Rodillo inferior dedicado bajo la cuadrícula 3x3"
+          ],
+          [
+            "Giros de la Fortuna",
+            "8 giros aleatorios",
+            "2 o 3 multiplicadores garantizados por giro"
+          ],
+          [
+            "Modo Sure Win",
+            "Opción activable",
+            "Garantiza combinación durante el modo"
+          ],
+          [
+            "Tope máximo",
+            "Límite 2.500x",
+            "Mecánica vertical compacta y ágil"
+          ]
+        ],
+        "id": [
+          [
+            "Gulungan pengali",
+            "2x / 5x / 10x",
+            "Baris pengali khusus di bawah grid 3x3"
+          ],
+          [
+            "Putaran Keberuntungan",
+            "8 putaran acak",
+            "2 atau 3 pengali dijamin tiap putaran"
+          ],
+          [
+            "Mode Sure Win",
+            "Opsi sakelar",
+            "Menjamin kombinasi saat fitur aktif"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 2.500x",
+            "Mekanika potret cepat dan ringkas"
+          ]
+        ],
+        "vi": [
+          [
+            "Hàng hệ số dưới",
+            "2x / 5x / 10x",
+            "Cuộn ngang chuyên biệt ngay dưới lưới 3x3"
+          ],
+          [
+            "Lượt quay đặc biệt",
+            "8 lượt ngẫu nhiên",
+            "Đảm bảo 2 hoặc 3 hệ số mỗi vòng"
+          ],
+          [
+            "Chế độ Sure Win",
+            "Tùy chọn bật tắt",
+            "Đảm bảo tạo tổ hợp khi đang bật"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 2.500x",
+            "Nhịp chơi màn hình dọc nhanh gọn"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 17,
+      "gameId": "5871",
+      "provider": "PG",
+      "nameEn": "Ganesha Fortune",
+      "grid": "6x5 + Top Reel · 2,025-32,400 Ways",
+      "verifiedRtpPct": 96.72,
+      "rtpDisplay": "96.72%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 100000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5871-ganesha-fortune",
+        "id": "https://c.luna0.com/id/game/5871-ganesha-fortune",
+        "vi": "https://c.luna0.com/vi/game/5871-ganesha-fortune",
+        "es": "https://c.luna0.com/es/game/5871-ganesha-fortune",
+        "en": "https://c.luna0.com/en/game/5871-ganesha-fortune"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Ganesha Fortune runs on a 6x5 plus horizontal top reel (up to 32,400 ways) with Silver-to-Gold-to-Wild transformations. Inside Free Spins, every winning Wild symbol applies a 3x multiplier.",
+        "pt": "Ganesha Fortune traz grade 6x5 + trilho topo (até 32.400 caminhos) com transformação prata-ouro-Wild. Nos giros grátis, cada Wild premiado multiplica por 3x.",
+        "es": "Ganesha Fortune usa 6x5 + fila superior (hasta 32.400 formas) con evolución plata-oro-Wild. En giros gratis cada Wild ganador aplica 3x.",
+        "id": "Ganesha Fortune hadir dengan 6x5 + baris atas (hingga 32.400 cara) dan rantai perak-emas-Wild. Di putaran gratis tiap Wild aktif memberi 3x.",
+        "vi": "Ganesha Fortune có lưới 6x5 + hàng trên (tới 32.400 cách) cùng chuỗi bạc-vàng-Wild. Trong vòng miễn phí mỗi Wild trúng nhân 3x.",
+        "zh-cn": "《象财神》采用 6x5 加顶轴最多 32,400 路与银框→金框→百搭演化，免费回合内参与中奖的百搭图标自带 3x 倍率加成。",
+        "zh-tw": "《象財神》採 6x5 加頂軸最高 32,400 路與銀金框轉百搭，免費回合內百搭帶 3x 乘數。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Dynamic Grid",
+            "2,025 - 32,400 ways",
+            "6 reels plus 4-symbol horizontal top row"
+          ],
+          [
+            "Wilds-on-the-Way",
+            "Reels 2-5",
+            "Silver frames upgrade to Gold then Wild"
+          ],
+          [
+            "Free Spins Wild Boost",
+            "3x per winning Wild",
+            "Multiplies cascade wins where Wild participates"
+          ],
+          [
+            "Max Win Ceiling",
+            "100,000x cap",
+            "High-ceiling 32,400-way engine"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade dinâmica",
+            "2.025 - 32.400 caminhos",
+            "6 rolos mais trilho horizontal de 4 símbolos"
+          ],
+          [
+            "Wilds em evolução",
+            "Rolos 2-5",
+            "Molduras prata sobem para ouro e Wild"
+          ],
+          [
+            "Impulso Wild grátis",
+            "3x por Wild vencedor",
+            "Multiplica ganhos com participação de Wild"
+          ],
+          [
+            "Teto máximo",
+            "Limite 100.000x",
+            "Motor de 32.400 caminhos de alto teto"
+          ]
+        ],
+        "es": [
+          [
+            "Cuadrícula dinámica",
+            "2.025 - 32.400 formas",
+            "6 rodillos más fila superior de 4 casillas"
+          ],
+          [
+            "Wilds en evolución",
+            "Rodillos 2-5",
+            "Marcos plata suben a oro y Wild"
+          ],
+          [
+            "Impulso Wild gratis",
+            "3x por Wild ganador",
+            "Multiplica cascadas donde participa un Wild"
+          ],
+          [
+            "Tope máximo",
+            "Límite 100.000x",
+            "Motor de 32.400 formas de alto techo"
+          ]
+        ],
+        "id": [
+          [
+            "Grid dinamis",
+            "2.025 - 32.400 cara",
+            "6 gulungan plus baris atas 4 kotak"
+          ],
+          [
+            "Wild bertransformasi",
+            "Gulungan 2-5",
+            "Bingkai perak naik ke emas lalu Wild"
+          ],
+          [
+            "Boost Wild gratis",
+            "3x per Wild aktif",
+            "Mengalikan kombinasi yang memakai Wild"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 100.000x",
+            "Mesin 32.400 cara berplafon tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới linh hoạt",
+            "2.025 - 32.400 cách",
+            "6 cột kèm hàng ngang 4 ô phía trên"
+          ],
+          [
+            "Wild tiến hóa",
+            "Cột 2-5",
+            "Khung bạc nâng lên vàng rồi hóa Wild"
+          ],
+          [
+            "Tăng lực Wild miễn phí",
+            "3x mỗi Wild tham gia",
+            "Nhân hệ số cho các tổ hợp có Wild"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 100.000x",
+            "Động cơ 32.400 cách trần cao"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 18,
+      "gameId": "5893",
+      "provider": "PG",
+      "nameEn": "Ways of the Qilin",
+      "grid": "6x6 · Up to 46,656 Ways",
+      "verifiedRtpPct": 96.69,
+      "rtpDisplay": "96.69%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 80000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5893-ways-of-the-qilin",
+        "id": "https://c.luna0.com/id/game/5893-ways-of-the-qilin",
+        "vi": "https://c.luna0.com/vi/game/5893-ways-of-the-qilin",
+        "es": "https://c.luna0.com/es/game/5893-ways-of-the-qilin",
+        "en": "https://c.luna0.com/en/game/5893-ways-of-the-qilin"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Ways of the Qilin expands across a 6x6 grid supporting up to 46,656 ways. Silver frames upgrade to Gold and Wilds across tumbles, while Free Spins add pre-round Scatter spins and progressive multipliers.",
+        "pt": "Ways of the Qilin usa grade 6x6 com até 46.656 caminhos, molduras prata-ouro-Wild e multiplicador progressivo nos giros grátis.",
+        "es": "Ways of the Qilin ofrece 6x6 con hasta 46.656 formas, marcos plata-oro-Wild y multiplicador progresivo en giros gratis.",
+        "id": "Ways of the Qilin hadir dengan grid 6x6 hingga 46.656 cara, bingkai perak-emas-Wild, serta pengali progresif di putaran gratis.",
+        "vi": "Ways of the Qilin sở hữu lưới 6x6 tới 46.656 cách, khung bạc-vàng-Wild và hệ số tăng dần không giới hạn ở vòng miễn phí.",
+        "zh-cn": "《麒麟送宝》为 6x6 最高 46,656 路大盘面，结合银框→金框→百搭三级演化与免费回合不封顶累进乘数。",
+        "zh-tw": "《麒麟送寶》為 6x6 最高 46,656 路盤面，結合銀金框轉百搭與免費回合累積乘數。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Grid Expansion",
+            "Up to 46,656 ways",
+            "Dynamic tile heights across 6 reels"
+          ],
+          [
+            "Wilds-on-the-Way",
+            "Silver to Gold to Wild",
+            "Two-step transformation on tumbles"
+          ],
+          [
+            "Pre-Round Scatter Wheel",
+            "+Spins & +1x start",
+            "Each Scatter adds spins or start multiplier"
+          ],
+          [
+            "Max Win Ceiling",
+            "80,000x cap",
+            "High-density 6x6 cascade potential"
+          ]
+        ],
+        "pt": [
+          [
+            "Expansão da grade",
+            "Até 46.656 caminhos",
+            "Alturas dinâmicas nos 6 rolos"
+          ],
+          [
+            "Wilds em evolução",
+            "Prata para ouro e Wild",
+            "Conversão em duas etapas nas cascatas"
+          ],
+          [
+            "Roda de Scatters",
+            "+Giros e +1x inicial",
+            "Cada Scatter soma giros ou multiplicador"
+          ],
+          [
+            "Teto máximo",
+            "Limite 80.000x",
+            "Grande potencial em cascata 6x6"
+          ]
+        ],
+        "es": [
+          [
+            "Expansión de tablero",
+            "Hasta 46.656 formas",
+            "Alturas variables en los 6 rodillos"
+          ],
+          [
+            "Wilds en evolución",
+            "Plata a oro y Wild",
+            "Conversión en dos pasos en cascadas"
+          ],
+          [
+            "Rueda previa Scatter",
+            "+Giros y +1x inicial",
+            "Cada Scatter añade giros o multiplicador"
+          ],
+          [
+            "Tope máximo",
+            "Límite 80.000x",
+            "Alto potencial en cascadas 6x6"
+          ]
+        ],
+        "id": [
+          [
+            "Ekspansi grid",
+            "Hingga 46.656 cara",
+            "Tinggi simbol dinamis di 6 gulungan"
+          ],
+          [
+            "Wild bertransformasi",
+            "Perak ke emas ke Wild",
+            "Perubahan dua tahap pada runtuhan"
+          ],
+          [
+            "Roda pra-putaran",
+            "+Spin & +1x awal",
+            "Tiap Scatter menambah spin atau pengali"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 80.000x",
+            "Potensi besar runtuhan 6x6"
+          ]
+        ],
+        "vi": [
+          [
+            "Mở rộng lưới",
+            "Tới 46.656 cách",
+            "Độ cao ô thay đổi linh hoạt trên 6 cột"
+          ],
+          [
+            "Wild tiến hóa",
+            "Bạc sang vàng sang Wild",
+            "Chuyển hóa hai bước khi nổ liên hoàn"
+          ],
+          [
+            "Vòng chọn Scatter",
+            "+Lượt & +1x khởi đầu",
+            "Mỗi Scatter cộng thêm lượt hoặc hệ số"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 80.000x",
+            "Tiềm năng lớn từ lưới 6x6"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 19,
+      "gameId": "7101",
+      "provider": "Spribe",
+      "nameEn": "Aviator",
+      "grid": "Live Curve · Crash Instant",
+      "verifiedRtpPct": 97.0,
+      "rtpDisplay": "97.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 10000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7101-aviator",
+        "id": "https://c.luna0.com/id/game/7101-aviator",
+        "vi": "https://c.luna0.com/vi/game/7101-aviator",
+        "es": "https://c.luna0.com/es/game/7101-aviator",
+        "en": "https://c.luna0.com/en/game/7101-aviator"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Aviator (Spribe) defines the Crash instant-curve format with a 97.00% reference RTP. Each flight climbs from 1.00x until a random stop point; dual control panels let players test two virtual exit targets simultaneously.",
+        "pt": "Aviator (Spribe) é referência em Crash com RTP de 97,00% e painel duplo para comparar duas metas virtuais de saída em paralelo.",
+        "es": "Aviator (Spribe) lidera el formato Crash con RTP del 97,00% y doble panel para comparar objetivos virtuales en paralelo.",
+        "id": "Aviator (Spribe) mempopulerkan format Crash dengan RTP 97.00% dan panel ganda untuk menguji dua target keluar virtual bersamaan.",
+        "vi": "Aviator (Spribe) định hình dòng Crash với RTP 97.00% và bảng điều khiển đôi để thử hai mốc dừng ảo song song.",
+        "zh-cn": "《飞行员 Aviator》是 Spribe 代表性 Crash 实时曲线模拟器，双面板可同时测试低倍与高倍虚拟退出节点。",
+        "zh-tw": "《飛行員 Aviator》為 Spribe 經典 Crash 模擬器，雙面板可同步測試兩組虛擬目標。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Curve Ascent",
+            "Starts at 1.00x",
+            "Independent random stop point every round"
+          ],
+          [
+            "Dual Control Panels",
+            "2 parallel targets",
+            "Compare e.g. 1.50x and 5.00x in virtual mode"
+          ],
+          [
+            "Auto Exit Toggle",
+            "Configurable threshold",
+            "Visualizes steady vs long-tail curves"
+          ],
+          [
+            "Max Multiplier Cap",
+            "10,000x cap",
+            "Rare tail event in crash simulations"
+          ]
+        ],
+        "pt": [
+          [
+            "Subida da curva",
+            "Inicia em 1,00x",
+            "Ponto de parada aleatório por rodada"
+          ],
+          [
+            "Painel duplo",
+            "2 metas paralelas",
+            "Compare saídas como 1,50x e 5,00x virtuais"
+          ],
+          [
+            "Saída automática",
+            "Limite ajustável",
+            "Visualiza curvas estáveis vs longas"
+          ],
+          [
+            "Teto multiplicador",
+            "Limite 10.000x",
+            "Evento raro de cauda longa"
+          ]
+        ],
+        "es": [
+          [
+            "Ascenso de curva",
+            "Inicia en 1,00x",
+            "Punto de parada aleatorio en cada ronda"
+          ],
+          [
+            "Doble panel",
+            "2 objetivos paralelos",
+            "Compara 1,50x frente a 5,00x en modo virtual"
+          ],
+          [
+            "Salida automática",
+            "Umbral configurable",
+            "Visualiza curvas estables vs cola larga"
+          ],
+          [
+            "Tope multiplicador",
+            "Límite 10.000x",
+            "Evento poco frecuente de cola larga"
+          ]
+        ],
+        "id": [
+          [
+            "Kenaikan kurva",
+            "Mulai dari 1.00x",
+            "Titik henti acak independen tiap ronde"
+          ],
+          [
+            "Panel ganda",
+            "2 target paralel",
+            "Bandingkan target virtual 1.50x dan 5.00x"
+          ],
+          [
+            "Keluar otomatis",
+            "Ambang dapat diatur",
+            "Menunjukkan kurva stabil vs ekor panjang"
+          ],
+          [
+            "Batas pengali",
+            "Maks 10.000x",
+            "Kejadian langka di simulasi crash"
+          ]
+        ],
+        "vi": [
+          [
+            "Đường cong tăng",
+            "Bắt đầu từ 1.00x",
+            "Điểm dừng ngẫu nhiên độc lập mỗi vòng"
+          ],
+          [
+            "Bảng điều khiển đôi",
+            "2 mốc song song",
+            "So sánh mốc ảo 1.50x và 5.00x"
+          ],
+          [
+            "Tự động dừng",
+            "Ngưỡng tùy chỉnh",
+            "Minh họa đường ổn định và đuôi dài"
+          ],
+          [
+            "Giới hạn hệ số",
+            "Trần 10.000x",
+            "Sự kiện hiếm trong mô phỏng crash"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 20,
+      "gameId": "7901",
+      "provider": "LUNA0",
+      "nameEn": "LUNA Crash",
+      "grid": "Provably-Fair Curve · 99% RTP",
+      "verifiedRtpPct": 99.0,
+      "rtpDisplay": "99.00%",
+      "rtpVerificationStatus": "luna0_provably_fair_spec",
+      "maxWinX": 500,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7901-luna-crash",
+        "id": "https://c.luna0.com/id/game/7901-luna-crash",
+        "vi": "https://c.luna0.com/vi/game/7901-luna-crash",
+        "es": "https://c.luna0.com/es/game/7901-luna-crash",
+        "en": "https://c.luna0.com/en/game/7901-luna-crash"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "LUNA Crash is a LUNA0 Originals instant-curve simulator engineered with a 99.00% RTP (1.00% theoretical margin). Ideal for exploring random distribution and virtual auto-exit targets.",
+        "pt": "LUNA Crash (LUNA0 Originals) traz RTP de 99,00% (margem teórica de 1,00%), ideal para testar metas virtuais e variância.",
+        "es": "LUNA Crash (LUNA0 Originals) ofrece RTP del 99,00% (margen teórico del 1,00%), ideal para estudiar convergencia virtual.",
+        "id": "LUNA Crash (LUNA0 Originals) dirancang dengan RTP 99.00% (margin teoritis 1.00%), cocok untuk studi kurva virtual.",
+        "vi": "LUNA Crash (LUNA0 Originals) có RTP 99.00% (biên độ lý thuyết 1.00%), phù hợp kiểm chứng phân bố xác suất ảo.",
+        "zh-cn": "《LUNA Crash》为自研原创 99.00% RTP 曲线模拟器（理论边际仅 1.00%），适合体验虚拟自动停止节点与统计收敛。",
+        "zh-tw": "《LUNA Crash》為自研原創 99.00% RTP 曲線模擬器（理論邊際 1.00%），適合測試自動停止與統計收斂。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Studio Spec RTP",
+            "99.00% (1.00% margin)",
+            "Transparent high-return virtual simulation"
+          ],
+          [
+            "Curve Telemetry",
+            "1.00x - 500x",
+            "Real-time exponential ascent visualizer"
+          ],
+          [
+            "Auto Exit Helper",
+            "Custom target input",
+            "Test stop thresholds over sample runs"
+          ],
+          [
+            "Mode",
+            "100% virtual credits",
+            "Zero account login or download needed"
+          ]
+        ],
+        "pt": [
+          [
+            "RTP de especificação",
+            "99,00% (margem 1,00%)",
+            "Simulação virtual transparente de alto retorno"
+          ],
+          [
+            "Telemetria da curva",
+            "1,00x - 500x",
+            "Visualização exponencial em tempo real"
+          ],
+          [
+            "Saída automática",
+            "Meta personalizável",
+            "Teste limites ao longo de amostras"
+          ],
+          [
+            "Modo",
+            "100% créditos virtuais",
+            "Sem cadastro ou download"
+          ]
+        ],
+        "es": [
+          [
+            "RTP oficial interno",
+            "99,00% (margen 1,00%)",
+            "Simulación virtual transparente de alto retorno"
+          ],
+          [
+            "Telemetría de curva",
+            "1,00x - 500x",
+            "Visualizador exponencial en tiempo real"
+          ],
+          [
+            "Salida automática",
+            "Meta configurable",
+            "Prueba umbrales en múltiples muestras"
+          ],
+          [
+            "Modo",
+            "100% créditos virtuales",
+            "Sin registro ni descarga"
+          ]
+        ],
+        "id": [
+          [
+            "RTP spesifikasi",
+            "99.00% (margin 1.00%)",
+            "Simulasi virtual transparan pengembalian tinggi"
+          ],
+          [
+            "Telemetri kurva",
+            "1.00x - 500x",
+            "Visualisasi kurva eksponensial real-time"
+          ],
+          [
+            "Keluar otomatis",
+            "Target kustom",
+            "Uji ambang berhenti pada sampel"
+          ],
+          [
+            "Mode",
+            "100% kredit virtual",
+            "Tanpa daftar atau unduhan"
+          ]
+        ],
+        "vi": [
+          [
+            "RTP thiết kế",
+            "99.00% (biên 1.00%)",
+            "Mô phỏng ảo minh bạch hiệu suất cao"
+          ],
+          [
+            "Biểu đồ đường cong",
+            "1.00x - 500x",
+            "Hiển thị tăng trưởng thời gian thực"
+          ],
+          [
+            "Tự động dừng",
+            "Mốc tùy chỉnh",
+            "Kiểm thử ngưỡng qua nhiều mẫu"
+          ],
+          [
+            "Chế độ",
+            "100% xu ảo",
+            "Không cần tài khoản hay tải về"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 21,
+      "gameId": "7001",
+      "provider": "PP",
+      "nameEn": "Spaceman",
+      "grid": "Crash Curve · 1.00x-5,000x",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7001-spaceman",
+        "id": "https://c.luna0.com/id/game/7001-spaceman",
+        "vi": "https://c.luna0.com/vi/game/7001-spaceman",
+        "es": "https://c.luna0.com/es/game/7001-spaceman",
+        "en": "https://c.luna0.com/en/game/7001-spaceman"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Spaceman by Pragmatic Play is an animated Crash curve simulator scaling from 1.00x up to 5,000x. Its signature 50% Cashout button lets players lock half a virtual round early while letting the remaining half ride.",
+        "pt": "Spaceman (Pragmatic Play) é um simulador Crash animado de 1,00x até 5.000x. O botão de 50% permite garantir metade da rodada virtual e manter o restante.",
+        "es": "Spaceman (Pragmatic Play) es un simulador Crash animado de 1,00x hasta 5.000x con retiro del 50% para dividir la salida virtual.",
+        "id": "Spaceman (Pragmatic Play) adalah simulator Crash animasi 1.00x hingga 5.000x dengan fitur 50% keluar untuk membagi target virtual.",
+        "vi": "Spaceman (Pragmatic Play) là mô phỏng Crash hoạt hình từ 1.00x tới 5.000x với nút rút 50% chia đôi điểm dừng ảo.",
+        "zh-cn": "《太空人 Spaceman》是 PP 电子 1.00x-5,000x 实时曲线模拟器，特色「50% 提前锁定」支持单轮拆分两种退出策略。",
+        "zh-tw": "《太空人 Spaceman》為 PP 電子 1.00x-5,000x 曲線模擬器，特色 50% 提前鎖定可拆分兩種退出策略。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Dual Exit Control",
+            "50% + Full exit",
+            "Split virtual round across two multipliers"
+          ],
+          [
+            "Auto Exit Threshold",
+            "1.01x - 4,999x",
+            "Supports preset stop points each launch"
+          ],
+          [
+            "Round Statistics",
+            "Recent curve history",
+            "Displays prior stop points for reference"
+          ],
+          [
+            "Max Multiplier Cap",
+            "5,000x cap",
+            "Animated space flight termination curve"
+          ]
+        ],
+        "pt": [
+          [
+            "Controle duplo",
+            "50% + saída total",
+            "Divide a rodada virtual em duas metas"
+          ],
+          [
+            "Saída automática",
+            "1,01x - 4.999x",
+            "Permite configurar pontos fixos"
+          ],
+          [
+            "Histórico recente",
+            "Paradas anteriores",
+            "Exibe resultados recentes para referência"
+          ],
+          [
+            "Teto multiplicador",
+            "Limite 5.000x",
+            "Curva espacial animada"
+          ]
+        ],
+        "es": [
+          [
+            "Control dual",
+            "50% + salida total",
+            "Divide la ronda virtual en dos metas"
+          ],
+          [
+            "Salida automática",
+            "1,01x - 4.999x",
+            "Permite fijar puntos predefinidos"
+          ],
+          [
+            "Estadísticas recientes",
+            "Historial de rondas",
+            "Muestra paradas previas como referencia"
+          ],
+          [
+            "Tope multiplicador",
+            "Límite 5.000x",
+            "Curva animada de vuelo espacial"
+          ]
+        ],
+        "id": [
+          [
+            "Kontrol ganda",
+            "50% + penuh",
+            "Bagi ronde virtual ke dua target"
+          ],
+          [
+            "Keluar otomatis",
+            "1.01x - 4.999x",
+            "Mendukung batas henti prasetel"
+          ],
+          [
+            "Statistik ronde",
+            "Riwayat terbaru",
+            "Tampilkan titik henti sebelumnya"
+          ],
+          [
+            "Batas pengali",
+            "Maks 5.000x",
+            "Kurva animasi luar angkasa"
+          ]
+        ],
+        "vi": [
+          [
+            "Điều khiển kép",
+            "50% + toàn bộ",
+            "Chia đôi vòng ảo theo hai mốc"
+          ],
+          [
+            "Tự động dừng",
+            "1.01x - 4.999x",
+            "Hỗ trợ đặt mốc sẵn trước mỗi vòng"
+          ],
+          [
+            "Lịch sử gần nhất",
+            "Các điểm dừng trước",
+            "Hiển thị dữ liệu tham khảo"
+          ],
+          [
+            "Giới hạn hệ số",
+            "Trần 5.000x",
+            "Đường bay không gian hoạt hình"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 22,
+      "gameId": "7006",
+      "provider": "PP",
+      "nameEn": "Gates of Olympus Super Scatter",
+      "grid": "6x5 · Pay Anywhere + Super Scatter",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 50000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7006-gates-of-olympus-super-scatter",
+        "id": "https://c.luna0.com/id/game/7006-gates-of-olympus-super-scatter",
+        "vi": "https://c.luna0.com/vi/game/7006-gates-of-olympus-super-scatter",
+        "es": "https://c.luna0.com/es/game/7006-gates-of-olympus-super-scatter",
+        "en": "https://c.luna0.com/en/game/7006-gates-of-olympus-super-scatter"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Gates of Olympus Super Scatter expands the 6x5 Pay-Anywhere tumble formula by adding Super Scatter symbols capable of triggering instant bonus multipliers up to 50,000x alongside classic 2x-500x multiplier orbs.",
+        "pt": "Gates of Olympus Super Scatter expande a grade 6x5 com símbolos Super Scatter para bônus instantâneos de até 50.000x além dos orbes de 2x-500x.",
+        "es": "Gates of Olympus Super Scatter amplía la fórmula 6x5 con símbolos Super Scatter instantáneos hasta 50.000x junto a los orbes de 2x-500x.",
+        "id": "Gates of Olympus Super Scatter memperluas rumus 6x5 dengan simbol Super Scatter hingga 50.000x selain bola pengali 2x-500x.",
+        "vi": "Gates of Olympus Super Scatter mở rộng lưới 6x5 với biểu tượng Super Scatter tức thì tới 50.000x cùng quả cầu 2x-500x.",
+        "zh-cn": "《奥林匹斯之门超级夺宝》在 6x5 任意 8+ 消除与 2x-500x 闪电球基础上加入 Super Scatter，单次最高上限跃升至 50,000x。",
+        "zh-tw": "《奧林匹斯之門超級奪寶》於 6x5 任意消除外新增 Super Scatter，最高上限提升至 50,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Pay-Anywhere Grid",
+            "6x5 · 8+ matching",
+            "Continuous tumble cascades on matches"
+          ],
+          [
+            "Super Scatter Feature",
+            "1 to 4 Super Scatters",
+            "Unlocks instant milestone up to 50,000x"
+          ],
+          [
+            "Multiplier Orbs",
+            "2x - 500x",
+            "Persistent global sum during 15 Free Spins"
+          ],
+          [
+            "Max Win Ceiling",
+            "50,000x cap",
+            "High-volatility evolution of #3405"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade Pague Livre",
+            "6x5 · 8+ iguais",
+            "Cascatas contínuas a cada combinação"
+          ],
+          [
+            "Recurso Super Scatter",
+            "1 a 4 Super Scatters",
+            "Libera prêmios diretos até 50.000x"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x - 500x",
+            "Soma global persistente nos 15 giros grátis"
+          ],
+          [
+            "Teto máximo",
+            "Limite 50.000x",
+            "Evolução de alta variância do clássico"
+          ]
+        ],
+        "es": [
+          [
+            "Cuadrícula libre",
+            "6x5 · 8+ iguales",
+            "Cascadas continuas con cada acierto"
+          ],
+          [
+            "Función Super Scatter",
+            "1 a 4 Super Scatters",
+            "Activa hitos instantáneos hasta 50.000x"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x - 500x",
+            "Suma global fija en 15 giros gratis"
+          ],
+          [
+            "Tope máximo",
+            "Límite 50.000x",
+            "Evolución de alta volatilidad del #3405"
+          ]
+        ],
+        "id": [
+          [
+            "Grid Pay Anywhere",
+            "6x5 · 8+ sama",
+            "Runtuhan beruntun setiap kali cocok"
+          ],
+          [
+            "Fitur Super Scatter",
+            "1 hingga 4 simbol",
+            "Picu nilai instan hingga 50.000x"
+          ],
+          [
+            "Bola pengali",
+            "2x - 500x",
+            "Terakumulasi di 15 putaran gratis"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 50.000x",
+            "Evolusi variansi tinggi dari #3405"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới mọi vị trí",
+            "6x5 · 8+ giống nhau",
+            "Nổ liên hoàn sau mỗi tổ hợp"
+          ],
+          [
+            "Tính năng Super Scatter",
+            "1 đến 4 biểu tượng",
+            "Mở mốc tức thì lên tới 50.000x"
+          ],
+          [
+            "Quả cầu hệ số",
+            "2x - 500x",
+            "Cộng dồn xuyên suốt 15 lượt miễn phí"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 50.000x",
+            "Phiên bản biến động cao từ #3405"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 23,
+      "gameId": "7102",
+      "provider": "Spribe",
+      "nameEn": "Mines",
+      "grid": "5x5 Grid · 1-20 Mines",
+      "verifiedRtpPct": 97.0,
+      "rtpDisplay": "97.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 10000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7102-mines",
+        "id": "https://c.luna0.com/id/game/7102-mines",
+        "vi": "https://c.luna0.com/vi/game/7102-mines",
+        "es": "https://c.luna0.com/es/game/7102-mines",
+        "en": "https://c.luna0.com/en/game/7102-mines"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Mines by Spribe is a fast 5x5 grid logic simulator where players choose between 1 and 20 hidden mines. Each safe star revealed raises the step multiplier dynamically, demonstrating risk-versus-probability curves interactively.",
+        "pt": "Mines (Spribe) é um simulador lógico 5x5 com escolha de 1 a 20 minas. Cada estrela segura aumenta o multiplicador passo a passo.",
+        "es": "Mines (Spribe) es un simulador lógico 5x5 con 1 a 20 minas configurables. Cada estrella segura eleva el multiplicador paso a paso.",
+        "id": "Mines (Spribe) adalah simulator logika 5x5 dengan pilihan 1-20 ranjau. Tiap bintang aman menaikkan pengali langkah demi langkah.",
+        "vi": "Mines (Spribe) là mô phỏng lưới 5x5 với tùy chọn 1-20 mìn. Mỗi ngôi sao an toàn mở ra nâng dần hệ số theo từng bước.",
+        "zh-cn": "《极速扫雷 Mines》为 Spribe 5x5 网格概率模拟器，支持自定义 1-20 颗地雷密度，每翻开一颗星星实时递增乘数。",
+        "zh-tw": "《極速掃雷 Mines》採 5x5 網格機率模擬，支援 1-20 顆地雷密度自訂與即時乘數。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Grid Size",
+            "25 selectable tiles",
+            "5x5 instant HTML5 grid"
+          ],
+          [
+            "Mine Density",
+            "1 to 20 mines",
+            "Directly scales step multiplier growth"
+          ],
+          [
+            "Step Exit Option",
+            "Stop after any star",
+            "Compare early exit vs deep grid runs"
+          ],
+          [
+            "Max Multiplier Cap",
+            "10,000x cap",
+            "High-density multi-star simulations"
+          ]
+        ],
+        "pt": [
+          [
+            "Tamanho da grade",
+            "25 blocos selecionáveis",
+            "Grade HTML5 instantânea 5x5"
+          ],
+          [
+            "Densidade de minas",
+            "1 a 20 minas",
+            "Ajusta diretamente a escala do multiplicador"
+          ],
+          [
+            "Saída por etapa",
+            "Parar após qualquer estrela",
+            "Compare saídas curtas vs sequências longas"
+          ],
+          [
+            "Teto multiplicador",
+            "Limite 10.000x",
+            "Simulações com alta densidade de minas"
+          ]
+        ],
+        "es": [
+          [
+            "Tamaño de tablero",
+            "25 casillas elegibles",
+            "Cuadrícula HTML5 instantánea 5x5"
+          ],
+          [
+            "Densidad de minas",
+            "1 a 20 minas",
+            "Escala directamente el multiplicador por paso"
+          ],
+          [
+            "Salida por paso",
+            "Detener tras cada estrella",
+            "Compara cierres tempranos vs rachas largas"
+          ],
+          [
+            "Tope multiplicador",
+            "Límite 10.000x",
+            "Simulaciones de alta densidad"
+          ]
+        ],
+        "id": [
+          [
+            "Ukuran grid",
+            "25 ubin interaktif",
+            "Grid HTML5 instan 5x5"
+          ],
+          [
+            "Jumlah ranjau",
+            "1 hingga 20 ranjau",
+            "Mengatur laju kenaikan pengali langkah"
+          ],
+          [
+            "Opsi berhenti",
+            "Keluar tiap bintang",
+            "Bandingkan target cepat vs dalam"
+          ],
+          [
+            "Batas pengali",
+            "Maks 10.000x",
+            "Simulasi kepadatan ranjau tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "Kích thước lưới",
+            "25 ô lựa chọn",
+            "Lưới HTML5 tức thì 5x5"
+          ],
+          [
+            "Mật độ mìn",
+            "1 đến 20 mìn",
+            "Tác động trực tiếp tốc độ tăng hệ số"
+          ],
+          [
+            "Dừng theo bước",
+            "Dừng sau bất kỳ sao nào",
+            "So sánh dừng sớm và mở sâu"
+          ],
+          [
+            "Giới hạn hệ số",
+            "Trần 10.000x",
+            "Mô phỏng mật độ mìn cao"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 24,
+      "gameId": "7902",
+      "provider": "LUNA0",
+      "nameEn": "LUNA Mines",
+      "grid": "5x5 Provably-Fair Grid · 99% RTP",
+      "verifiedRtpPct": 99.0,
+      "rtpDisplay": "99.00%",
+      "rtpVerificationStatus": "luna0_provably_fair_spec",
+      "maxWinX": 10000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7902-luna-mines",
+        "id": "https://c.luna0.com/id/game/7902-luna-mines",
+        "vi": "https://c.luna0.com/vi/game/7902-luna-mines",
+        "es": "https://c.luna0.com/es/game/7902-luna-mines",
+        "en": "https://c.luna0.com/en/game/7902-luna-mines"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "LUNA Mines is a LUNA0 Originals 5x5 grid simulator engineered with a 99.00% RTP (1.00% margin), offering configurable mine counts and instant virtual-credit resets for testing probability curves.",
+        "pt": "LUNA Mines (LUNA0 Originals) traz grade 5x5 com RTP de 99,00% (margem 1,00%) e minas ajustáveis para testar curvas de probabilidade.",
+        "es": "LUNA Mines (LUNA0 Originals) ofrece tablero 5x5 con RTP del 99,00% (margen 1,00%) y minas ajustables en modo virtual.",
+        "id": "LUNA Mines (LUNA0 Originals) memakai grid 5x5 dengan RTP 99.00% (margin 1.00%) serta jumlah ranjau fleksibel.",
+        "vi": "LUNA Mines (LUNA0 Originals) dùng lưới 5x5 RTP 99.00% (biên 1.00%) cho phép tùy chỉnh số mìn để thử nghiệm xác suất.",
+        "zh-cn": "《LUNA Mines》为自研 99.00% RTP（1.00% 边际）5x5 网格模拟器，支持自由设定地雷数快速验证概率曲线。",
+        "zh-tw": "《LUNA Mines》為自研 99.00% RTP 5x5 網格模擬器，支援地雷數自訂驗證機率分佈。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Studio Spec RTP",
+            "99.00% (1.00% margin)",
+            "Low-margin virtual probability simulator"
+          ],
+          [
+            "Board Matrix",
+            "5x5 (25 tiles)",
+            "Instant reset with unlimited virtual credits"
+          ],
+          [
+            "Custom Mines",
+            "Selectable count",
+            "Visualizes exact combinatorics per click"
+          ],
+          [
+            "Max Multiplier Cap",
+            "10,000x cap",
+            "Available in browser with zero sign-up"
+          ]
+        ],
+        "pt": [
+          [
+            "RTP de especificação",
+            "99,00% (margem 1,00%)",
+            "Simulador virtual de margem mínima"
+          ],
+          [
+            "Matriz",
+            "5x5 (25 blocos)",
+            "Reinício instantâneo com créditos virtuais"
+          ],
+          [
+            "Minas personalizadas",
+            "Quantidade ajustável",
+            "Mostra combinatória a cada clique"
+          ],
+          [
+            "Teto máximo",
+            "Limite 10.000x",
+            "Acesso direto no navegador sem cadastro"
+          ]
+        ],
+        "es": [
+          [
+            "RTP oficial interno",
+            "99,00% (margen 1,00%)",
+            "Simulador virtual de margen mínimo"
+          ],
+          [
+            "Matriz",
+            "5x5 (25 casillas)",
+            "Reinicio instantáneo con créditos virtuales"
+          ],
+          [
+            "Minas configurables",
+            "Cantidad elegible",
+            "Muestra combinatoria exacta por paso"
+          ],
+          [
+            "Tope máximo",
+            "Límite 10.000x",
+            "Acceso en navegador sin registro"
+          ]
+        ],
+        "id": [
+          [
+            "RTP spesifikasi",
+            "99.00% (margin 1.00%)",
+            "Simulator probabilitas virtual margin rendah"
+          ],
+          [
+            "Matriks",
+            "5x5 (25 ubin)",
+            "Reset instan dengan kredit virtual tak terbatas"
+          ],
+          [
+            "Ranjau kustom",
+            "Jumlah dapat dipilih",
+            "Tampilkan rasio kombinasi tiap langkah"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 10.000x",
+            "Langsung di browser tanpa daftar"
+          ]
+        ],
+        "vi": [
+          [
+            "RTP thiết kế",
+            "99.00% (biên 1.00%)",
+            "Mô phỏng xác suất ảo biên độ thấp"
+          ],
+          [
+            "Ma trận",
+            "5x5 (25 ô)",
+            "Đặt lại nhanh với xu ảo miễn phí"
+          ],
+          [
+            "Tùy chỉnh mìn",
+            "Chọn số lượng",
+            "Minh họa tổ hợp chính xác mỗi lần mở"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 10.000x",
+            "Chơi trên trình duyệt không đăng ký"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 25,
+      "gameId": "7103",
+      "provider": "Spribe",
+      "nameEn": "Plinko",
+      "grid": "12/14/16 Pins · 3 Risk Rows",
+      "verifiedRtpPct": 97.0,
+      "rtpDisplay": "97.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 555,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7103-plinko",
+        "id": "https://c.luna0.com/id/game/7103-plinko",
+        "vi": "https://c.luna0.com/vi/game/7103-plinko",
+        "es": "https://c.luna0.com/es/game/7103-plinko",
+        "en": "https://c.luna0.com/en/game/7103-plinko"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Plinko by Spribe simulates a cascading ball pyramid with selectable 12, 14, or 16 pin rows and three color-coded volatility lanes (Green, Yellow, Red), peaking at 555x on the outer Red buckets.",
+        "pt": "Plinko (Spribe) simula uma pirâmide de pinos (12, 14 ou 16 linhas) com três níveis de cor (Verde, Amarelo, Vermelho) chegando até 555x.",
+        "es": "Plinko (Spribe) simula una pirámide de 12, 14 o 16 filas de pines con tres niveles (Verde, Amarillo, Rojo) hasta 555x.",
+        "id": "Plinko (Spribe) mensimulasikan piramida 12, 14, atau 16 baris pin dengan tiga jalur warna (Hijau, Kuning, Merah) hingga 555x.",
+        "vi": "Plinko (Spribe) mô phỏng tháp 12, 14 hoặc 16 hàng chốt với ba mức màu (Xanh, Vàng, Đỏ) đạt tối đa 555x.",
+        "zh-cn": "《幸运弹珠 Plinko》是 Spribe 弹球概率模拟器，可选 12/14/16 层钉阵与绿/黄/红三档波动轨道，红轨边缘可达 555x。",
+        "zh-tw": "《幸運彈珠 Plinko》採 12/14/16 層釘陣與綠黃紅三檔軌道，紅軌邊緣最高 555x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Pin Row Settings",
+            "12 / 14 / 16 rows",
+            "Controls binomial bucket spread"
+          ],
+          [
+            "3 Volatility Lanes",
+            "Green / Yellow / Red",
+            "Lower to higher outer bucket multipliers"
+          ],
+          [
+            "Rapid Multi-Drop",
+            "Continuous balls",
+            "Great for visualizing bell-curve distributions"
+          ],
+          [
+            "Max Multiplier Cap",
+            "555x edge bucket",
+            "Red lane on 16-row pyramid"
+          ]
+        ],
+        "pt": [
+          [
+            "Linhas de pinos",
+            "12 / 14 / 16 linhas",
+            "Ajusta a distribuição binomial dos cestos"
+          ],
+          [
+            "3 faixas de volatilidade",
+            "Verde / Amarelo / Vermelho",
+            "Do perfil suave ao pico lateral"
+          ],
+          [
+            "Queda contínua",
+            "Múltiplas esferas",
+            "Ótimo para visualizar curvas em sino"
+          ],
+          [
+            "Teto máximo",
+            "555x nas bordas",
+            "Faixa vermelha com 16 linhas"
+          ]
+        ],
+        "es": [
+          [
+            "Filas de pines",
+            "12 / 14 / 16 filas",
+            "Define la dispersión binomial inferior"
+          ],
+          [
+            "3 carriles de color",
+            "Verde / Amarillo / Rojo",
+            "De perfil suave a extremos altos"
+          ],
+          [
+            "Lanzamiento continuo",
+            "Múltiples bolas",
+            "Ideal para ver la campana estadística"
+          ],
+          [
+            "Tope máximo",
+            "555x en bordes",
+            "Carril rojo con 16 filas"
+          ]
+        ],
+        "id": [
+          [
+            "Baris pin",
+            "12 / 14 / 16 baris",
+            "Mengatur sebaran binomial ember bawah"
+          ],
+          [
+            "3 jalur warna",
+            "Hijau / Kuning / Merah",
+            "Dari halus hingga pengali tepi tinggi"
+          ],
+          [
+            "Jatuh beruntun",
+            "Banyak bola",
+            "Ideal untuk mengamati kurva lonceng"
+          ],
+          [
+            "Batas maksimal",
+            "555x di tepi",
+            "Jalur merah dengan 16 baris"
+          ]
+        ],
+        "vi": [
+          [
+            "Số hàng chốt",
+            "12 / 14 / 16 hàng",
+            "Điều chỉnh phân bố nhị thức các ô đích"
+          ],
+          [
+            "3 dải độ biến động",
+            "Xanh / Vàng / Đỏ",
+            "Từ êm ái tới hệ số biên cao"
+          ],
+          [
+            "Thả liên tục",
+            "Nhiều bóng cùng lúc",
+            "Trực quan hóa đường cong chuẩn"
+          ],
+          [
+            "Giới hạn tối đa",
+            "555x ô biên",
+            "Dải Đỏ trên tháp 16 hàng"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 26,
+      "gameId": "7903",
+      "provider": "LUNA0",
+      "nameEn": "LUNA Plinko",
+      "grid": "8-16 Rows · Low/Med/High Risk",
+      "verifiedRtpPct": 99.0,
+      "rtpDisplay": "99.00%",
+      "rtpVerificationStatus": "luna0_provably_fair_spec",
+      "maxWinX": 1000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7903-luna-plinko",
+        "id": "https://c.luna0.com/id/game/7903-luna-plinko",
+        "vi": "https://c.luna0.com/vi/game/7903-luna-plinko",
+        "es": "https://c.luna0.com/es/game/7903-luna-plinko",
+        "en": "https://c.luna0.com/en/game/7903-luna-plinko"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "LUNA Plinko (LUNA0 Originals) runs a smooth HTML5 physics pin pyramid with 8 to 16 configurable rows, three variance tiers, and a transparent 99.00% RTP peaking at 1,000x.",
+        "pt": "LUNA Plinko (LUNA0 Originals) traz pirâmide de física HTML5 de 8 a 16 linhas, três perfis e RTP de 99,00% com teto de 1.000x.",
+        "es": "LUNA Plinko (LUNA0 Originals) ofrece pirámide física de 8 a 16 filas, tres perfiles y RTP del 99,00% con tope de 1.000x.",
+        "id": "LUNA Plinko (LUNA0 Originals) menghadirkan piramida 8-16 baris, tiga profil, dan RTP 99.00% hingga 1.000x.",
+        "vi": "LUNA Plinko (LUNA0 Originals) có tháp vật lý 8-16 hàng, ba mức biến động và RTP 99.00% lên tới 1.000x.",
+        "zh-cn": "《LUNA Plinko》为自研 99.00% RTP 物理弹珠塔，支持 8-16 层自由切换与低/中/高三档波动，边缘最高 1,000x。",
+        "zh-tw": "《LUNA Plinko》為自研 99.00% RTP 物理彈珠塔，支援 8-16 層與三檔波動，最高 1,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Studio Spec RTP",
+            "99.00% (1.00% margin)",
+            "Transparent virtual binomial simulator"
+          ],
+          [
+            "Row Depth",
+            "8 to 16 rows",
+            "Expands outer bucket range dynamically"
+          ],
+          [
+            "Variance Selector",
+            "Low / Medium / High",
+            "Side-by-side distribution comparisons"
+          ],
+          [
+            "Max Multiplier Cap",
+            "1,000x cap",
+            "High-risk 16-row edge bucket"
+          ]
+        ],
+        "pt": [
+          [
+            "RTP de especificação",
+            "99,00% (margem 1,00%)",
+            "Simulador binomial virtual transparente"
+          ],
+          [
+            "Profundidade",
+            "8 a 16 linhas",
+            "Expande o alcance dos cestos laterais"
+          ],
+          [
+            "Seletor de variância",
+            "Baixo / Médio / Alto",
+            "Comparação direta de distribuição"
+          ],
+          [
+            "Teto máximo",
+            "Limite 1.000x",
+            "Borda de 16 linhas no modo alto"
+          ]
+        ],
+        "es": [
+          [
+            "RTP oficial interno",
+            "99,00% (margen 1,00%)",
+            "Simulador binomial virtual transparente"
+          ],
+          [
+            "Profundidad",
+            "8 a 16 filas",
+            "Amplía el rango de casillas extremas"
+          ],
+          [
+            "Selector de varianza",
+            "Bajo / Medio / Alto",
+            "Comparación clara de distribuciones"
+          ],
+          [
+            "Tope máximo",
+            "Límite 1.000x",
+            "Borde de 16 filas en modo alto"
+          ]
+        ],
+        "id": [
+          [
+            "RTP spesifikasi",
+            "99.00% (margin 1.00%)",
+            "Simulator binomial virtual transparan"
+          ],
+          [
+            "Kedalaman baris",
+            "8 hingga 16 baris",
+            "Memperluas rentang ember luar"
+          ],
+          [
+            "Pemilih variansi",
+            "Rendah / Sedang / Tinggi",
+            "Perbandingan distribusi berdampingan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 1.000x",
+            "Ujung 16 baris mode tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "RTP thiết kế",
+            "99.00% (biên 1.00%)",
+            "Mô phỏng nhị thức ảo minh bạch"
+          ],
+          [
+            "Độ sâu hàng",
+            "8 đến 16 hàng",
+            "Mở rộng biên độ ô rìa linh hoạt"
+          ],
+          [
+            "Chọn độ biến động",
+            "Thấp / Trung / Cao",
+            "So sánh trực tiếp phân bố"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 1.000x",
+            "Ô biên 16 hàng chế độ cao"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 27,
+      "gameId": "7202",
+      "provider": "Hacksaw",
+      "nameEn": "Le Bandit",
+      "grid": "6x5 · Cluster Pays (5+)",
+      "verifiedRtpPct": 96.34,
+      "rtpDisplay": "96.34%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 10000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7202-le-bandit",
+        "id": "https://c.luna0.com/id/game/7202-le-bandit",
+        "vi": "https://c.luna0.com/vi/game/7202-le-bandit",
+        "es": "https://c.luna0.com/es/game/7202-le-bandit",
+        "en": "https://c.luna0.com/en/game/7202-le-bandit"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Le Bandit pairs a 6x5 cluster-pays grid with Golden Squares: winning positions turn gold, and any Rainbow symbol reveals Bronze, Silver, or Gold coins (0.2x-500x) boosted by Four-Leaf Clovers (2x-10x).",
+        "pt": "Le Bandit une 6x5 cluster a Quadrados Dourados revelados pelo Arco-Íris em moedas (0,2x-500x) e Trevos (2x-10x).",
+        "es": "Le Bandit combina 6x5 cluster con Casillas Doradas que el Arcoíris convierte en monedas (0,2x-500x) y Tréboles (2x-10x).",
+        "id": "Le Bandit memadukan grid 6x5 cluster dengan Kotak Emas yang dibuka simbol Pelangi menjadi koin (0.2x-500x) & Semanggi (2x-10x).",
+        "vi": "Le Bandit kết hợp 6x5 cụm với Ô Vàng được Cầu Vồng mở thành xu (0.2x-500x) và Cỏ Bốn Lá (2x-10x).",
+        "zh-cn": "《Le Bandit》在 6x5 集群消除盘面引入黄金方格机制，彩虹触发翻开铜/银/金币（0.2x-500x）并叠加四叶草 2x-10x 倍率。",
+        "zh-tw": "《Le Bandit》於 6x5 集群盤面導入黃金方格，彩虹觸發翻開 0.2x-500x 硬幣與四葉草乘數。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Golden Squares + Rainbow",
+            "0.2x - 500x coins",
+            "Bronze/Silver/Gold values revealed in batch"
+          ],
+          [
+            "Four-Leaf Clover",
+            "2x - 10x adjacent",
+            "Multiplies all neighboring coins and pots"
+          ],
+          [
+            "Pot of Gold",
+            "Sums entire board",
+            "Triggers re-reveal of remaining squares"
+          ],
+          [
+            "Max Win Ceiling",
+            "10,000x cap",
+            "Layered reveal mechanics on 6x5 grid"
+          ]
+        ],
+        "pt": [
+          [
+            "Quadrados + Arco-Íris",
+            "Moedas 0,2x - 500x",
+            "Revela valores bronze, prata e ouro"
+          ],
+          [
+            "Trevo de quatro folhas",
+            "2x - 10x adjacente",
+            "Multiplica moedas e potes vizinhos"
+          ],
+          [
+            "Pote de Ouro",
+            "Soma todo o tabuleiro",
+            "Ativa nova revelação das áreas douradas"
+          ],
+          [
+            "Teto máximo",
+            "Limite 10.000x",
+            "Mecânica em camadas na grade 6x5"
+          ]
+        ],
+        "es": [
+          [
+            "Casillas + Arcoíris",
+            "Monedas 0,2x - 500x",
+            "Revela valores bronce, plata y oro"
+          ],
+          [
+            "Trébol de cuatro hojas",
+            "2x - 10x adyacente",
+            "Multiplica monedas y ollas vecinas"
+          ],
+          [
+            "Olla de Oro",
+            "Suma todo el tablero",
+            "Activa nueva revelación de casillas"
+          ],
+          [
+            "Tope máximo",
+            "Límite 10.000x",
+            "Mecánica por capas en cuadrícula 6x5"
+          ]
+        ],
+        "id": [
+          [
+            "Kotak Emas + Pelangi",
+            "Koin 0.2x - 500x",
+            "Buka nilai perunggu, perak, dan emas"
+          ],
+          [
+            "Semanggi empat daun",
+            "2x - 10x sekitar",
+            "Mengalikan koin dan pot berdekatan"
+          ],
+          [
+            "Pot Emas",
+            "Jumlahkan papan",
+            "Picu pembukaan ulang kotak tersisa"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 10.000x",
+            "Mekanika berlapis pada grid 6x5"
+          ]
+        ],
+        "vi": [
+          [
+            "Ô Vàng + Cầu Vồng",
+            "Xu 0.2x - 500x",
+            "Mở giá trị đồng, bạc, vàng hàng loạt"
+          ],
+          [
+            "Cỏ bốn lá",
+            "2x - 10x liền kề",
+            "Nhân toàn bộ xu và hũ xung quanh"
+          ],
+          [
+            "Hũ Vàng",
+            "Cộng toàn bảng",
+            "Kích hoạt mở lại các ô vàng còn lại"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 10.000x",
+            "Cơ chế nhiều lớp trên lưới 6x5"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 28,
+      "gameId": "7301",
+      "provider": "PlaynGO",
+      "nameEn": "Book of Dead",
+      "grid": "5x3 · 10 Paylines",
+      "verifiedRtpPct": 96.21,
+      "rtpDisplay": "96.21%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 5000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7301-book-of-dead",
+        "id": "https://c.luna0.com/id/game/7301-book-of-dead",
+        "vi": "https://c.luna0.com/vi/game/7301-book-of-dead",
+        "es": "https://c.luna0.com/es/game/7301-book-of-dead",
+        "en": "https://c.luna0.com/en/game/7301-book-of-dead"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Book of Dead by Play'n GO defines the classic 5x3, 10-payline expanding-symbol slot. The Book acts as both Wild and Scatter, triggering 10 Free Spins with one randomly chosen Special Expanding Symbol covering full reels.",
+        "pt": "Book of Dead (Play'n GO) define o clássico 5x3 (10 linhas) de símbolo expansível. O Livro atua como Wild e Scatter, ativando 10 giros grátis.",
+        "es": "Book of Dead (Play'n GO) consagra el formato 5x3 (10 líneas) de símbolo expansible. El Libro es Wild y Scatter y otorga 10 giros gratis.",
+        "id": "Book of Dead (Play'n GO) menghadirkan format klasik 5x3 (10 garis) dengan Buku sebagai Wild/Scatter dan 10 putaran simbol meluas.",
+        "vi": "Book of Dead (Play'n GO) định hình dòng 5x3 (10 đường) với biểu tượng mở rộng đặc biệt trong 10 lượt quay miễn phí.",
+        "zh-cn": "《亡灵之书 Book of Dead》是 Play'n GO 经典 5x3 / 10 线作品，书本同时充当百搭与夺宝，触发 10 轮含随机全列扩展符号的免费回合。",
+        "zh-tw": "《亡靈之書 Book of Dead》為 Play'n GO 經典 5x3 / 10 線作品，10 輪免費回合附帶隨機全列擴展符號。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Book Symbol",
+            "Wild + Scatter",
+            "3+ Books trigger 10 Free Spins"
+          ],
+          [
+            "Top Symbol (Explorer)",
+            "5-of-a-kind = 500x",
+            "Full 5-reel expansion reaches 5,000x"
+          ],
+          [
+            "Expanding Feature",
+            "Random chosen symbol",
+            "Expands vertically regardless of gaps"
+          ],
+          [
+            "Max Win Ceiling",
+            "5,000x cap",
+            "Timeless high-variance 10-line model"
+          ]
+        ],
+        "pt": [
+          [
+            "Símbolo do Livro",
+            "Wild + Scatter",
+            "3+ Livros ativam 10 giros grátis"
+          ],
+          [
+            "Símbolo topo (Explorador)",
+            "5 iguais = 500x",
+            "Expansão em 5 rolos alcança 5.000x"
+          ],
+          [
+            "Símbolo expansível",
+            "Escolha aleatória",
+            "Expande verticalmente mesmo sem adjacência"
+          ],
+          [
+            "Teto máximo",
+            "Limite 5.000x",
+            "Modelo clássico de 10 linhas e alta variância"
+          ]
+        ],
+        "es": [
+          [
+            "Símbolo del Libro",
+            "Wild + Scatter",
+            "3+ Libros activan 10 giros gratis"
+          ],
+          [
+            "Símbolo top (Explorador)",
+            "5 iguales = 500x",
+            "Expansión en 5 rodillos alcanza 5.000x"
+          ],
+          [
+            "Símbolo expansible",
+            "Selección aleatoria",
+            "Se expande verticalmente sin importar huecos"
+          ],
+          [
+            "Tope máximo",
+            "Límite 5.000x",
+            "Clásico de 10 líneas de alta volatilidad"
+          ]
+        ],
+        "id": [
+          [
+            "Simbol Buku",
+            "Wild + Scatter",
+            "3+ Buku memicu 10 putaran gratis"
+          ],
+          [
+            "Simbol teratas (Penjelajah)",
+            "5 sama = 500x",
+            "Ekspansi penuh 5 gulungan capai 5.000x"
+          ],
+          [
+            "Fitur meluas",
+            "Simbol acak",
+            "Meluas vertikal meski tidak berdekatan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 5.000x",
+            "Model klasik 10 garis variansi tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "Biểu tượng Sách",
+            "Wild + Scatter",
+            "3+ Sách mở 10 lượt miễn phí"
+          ],
+          [
+            "Biểu tượng Nhà Thám Hiểm",
+            "5 giống = 500x",
+            "Mở rộng cả 5 cột chạm trần 5.000x"
+          ],
+          [
+            "Tính năng mở rộng",
+            "Chọn ngẫu nhiên",
+            "Phủ dọc toàn cột không cần liền kề"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 5.000x",
+            "Mô hình 10 đường cổ điển biến động cao"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 29,
+      "gameId": "5867",
+      "provider": "PG",
+      "nameEn": "Fortune Mouse",
+      "grid": "3x3 · 5 Paylines",
+      "verifiedRtpPct": 96.96,
+      "rtpDisplay": "96.96%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 1000,
+      "volatility": "Low",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/5867-fortune-mouse",
+        "id": "https://c.luna0.com/id/game/5867-fortune-mouse",
+        "vi": "https://c.luna0.com/vi/game/5867-fortune-mouse",
+        "es": "https://c.luna0.com/es/game/5867-fortune-mouse",
+        "en": "https://c.luna0.com/en/game/5867-fortune-mouse"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Fortune Mouse delivers low-volatility, high-hit-frequency 3x3 action across 5 paylines. Its random Fortune Mouse Feature fills the entire center reel with Wilds while outer reels respin until a win lands (up to 1,000x).",
+        "pt": "Fortune Mouse traz ritmo suave em grade 3x3 (5 linhas) com volatilidade baixa. O recurso enche o rolo central com Wilds enquanto os externos giram até acertar (até 1.000x).",
+        "es": "Fortune Mouse ofrece 3x3 (5 líneas) de baja volatilidad. Su función llena el rodillo central de Wilds mientras los extremos giran hasta acertar (hasta 1.000x).",
+        "id": "Fortune Mouse hadir dengan 3x3 (5 garis) volatilitas rendah. Fitur acak mengisi gulungan tengah dengan Wild sementara luar respin hingga kena (maks 1.000x).",
+        "vi": "Fortune Mouse có nhịp êm trên lưới 3x3 (5 đường) biến động thấp. Tính năng khóa cả cột giữa thành Wild và quay hai biên tới khi trúng (tới 1.000x).",
+        "zh-cn": "《鼠鼠福福》为 PG 电子经典低波动 3x3 五线作品，随机触发整列中轴百搭并重转两侧直到连线，满屏百搭可达 1,000x。",
+        "zh-tw": "《鼠鼠福福》採低波動 3x3 五線架構，隨機整列中軸百搭並重轉兩側直到中獎，上限 1,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Volatility Tier",
+            "Low (steady cadence)",
+            "High hit frequency for relaxed virtual play"
+          ],
+          [
+            "Center-Reel Wild Feature",
+            "3 stacked Wilds",
+            "Outer reels respin until a payline lands"
+          ],
+          [
+            "Full-Grid Wilds",
+            "1,000x cap",
+            "All 9 positions matched with Mouse Wilds"
+          ],
+          [
+            "Payline Matrix",
+            "3x3 · 5 fixed lines",
+            "Clean portrait single-hand readability"
+          ]
+        ],
+        "pt": [
+          [
+            "Nível de volatilidade",
+            "Baixo (ritmo constante)",
+            "Alta frequência de acertos para jogo leve"
+          ],
+          [
+            "Centro cheio de Wilds",
+            "3 Wilds empilhados",
+            "Rolos externos giram até formar linha"
+          ],
+          [
+            "Tela cheia Wild",
+            "Limite 1.000x",
+            "Todas as 9 células preenchidas com Wilds"
+          ],
+          [
+            "Matriz de linhas",
+            "3x3 · 5 linhas fixas",
+            "Leitura clara em modo vertical"
+          ]
+        ],
+        "es": [
+          [
+            "Nivel de volatilidad",
+            "Bajo (ritmo constante)",
+            "Alta frecuencia de aciertos para juego ligero"
+          ],
+          [
+            "Centro lleno de Wilds",
+            "3 Wilds apilados",
+            "Rodillos exteriores giran hasta premiar"
+          ],
+          [
+            "Pantalla completa Wild",
+            "Límite 1.000x",
+            "Las 9 casillas ocupadas por Wilds"
+          ],
+          [
+            "Matriz de líneas",
+            "3x3 · 5 líneas fijas",
+            "Lectura vertical ágil con una mano"
+          ]
+        ],
+        "id": [
+          [
+            "Tingkat variansi",
+            "Rendah (ritme stabil)",
+            "Frekuensi kena tinggi untuk main santai"
+          ],
+          [
+            "Wild penuh tengah",
+            "3 Wild bertumpuk",
+            "Gulungan luar respin hingga terbentuk garis"
+          ],
+          [
+            "Layar penuh Wild",
+            "Maks 1.000x",
+            "Semua 9 kotak terisi simbol Wild"
+          ],
+          [
+            "Matriks garis",
+            "3x3 · 5 garis tetap",
+            "Mudah dibaca di layar potret"
+          ]
+        ],
+        "vi": [
+          [
+            "Mức biến động",
+            "Thấp (nhịp đều)",
+            "Tần suất trúng cao phù hợp giải trí nhẹ"
+          ],
+          [
+            "Cột giữa full Wild",
+            "3 Wild xếp chồng",
+            "Hai cột biên respin tới khi trúng"
+          ],
+          [
+            "Đầy bảng Wild",
+            "Trần 1.000x",
+            "Toàn bộ 9 ô đều là biểu tượng Wild"
+          ],
+          [
+            "Ma trận đường",
+            "3x3 · 5 đường cố định",
+            "Dễ quan sát trên màn hình dọc"
+          ]
+        ]
+      }
+    },
+    {
+      "rank": 30,
+      "gameId": "3158",
+      "provider": "PP",
+      "nameEn": "Gates of Olympus 1000",
+      "grid": "6x5 · Pay Anywhere (8+)",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 15000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/3158-gates-of-olympus-1000",
+        "id": "https://c.luna0.com/id/game/3158-gates-of-olympus-1000",
+        "vi": "https://c.luna0.com/vi/game/3158-gates-of-olympus-1000",
+        "es": "https://c.luna0.com/es/game/3158-gates-of-olympus-1000",
+        "en": "https://c.luna0.com/en/game/3158-gates-of-olympus-1000"
+      },
+      "batch16VisualIds": [],
+      "summary": {
+        "en": "Gates of Olympus 1000 doubles the orb ceiling to 1,000x across a 6x5 Pay-Anywhere (8+) tumble grid, raising the cap to 15,000x while keeping the persistent Free Spins multiplier meter.",
+        "pt": "Gates of Olympus 1000 dobra o teto dos orbes para 1.000x na grade 6x5 (8+), elevando o limite para 15.000x nos giros grátis.",
+        "es": "Gates of Olympus 1000 eleva los orbes hasta 1.000x en 6x5 (8+), con tope de 15.000x y contador global en giros gratis.",
+        "id": "Gates of Olympus 1000 menggandakan batas bola menjadi 1.000x pada 6x5 (8+), menaikkan max cap ke 15.000x.",
+        "vi": "Gates of Olympus 1000 nâng quả cầu lên 1.000x trên 6x5 (8+), tăng giới hạn tối đa lên 15.000x.",
+        "zh-cn": "《奥林匹斯之门 1000》将 6x5 任意消除闪电球上限翻倍至 1,000x，理论上限提升至 15,000x，免费回合乘数池全程不归零。",
+        "zh-tw": "《奧林匹斯之門 1000》將閃電球上限翻倍至 1,000x，上限 15,000x，免費回合累積乘數不歸零。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Pay-Anywhere Rule",
+            "8+ matching tiles",
+            "Cascades chain continuously without paylines"
+          ],
+          [
+            "Multiplier Orbs",
+            "2x up to 1,000x",
+            "Summed together after tumble chain ends"
+          ],
+          [
+            "Free Spins Meter (4+ Zeus)",
+            "15 Free Spins",
+            "Winning orbs accumulate globally without reset"
+          ],
+          [
+            "Max Win Ceiling",
+            "15,000x cap",
+            "High-variance sequel to #3405"
+          ]
+        ],
+        "pt": [
+          [
+            "Regra Pague Livre",
+            "8+ peças iguais",
+            "Cascatas contínuas sem linhas fixas"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x até 1.000x",
+            "Somados juntos ao final da cascata"
+          ],
+          [
+            "Medidor grátis (4+ Zeus)",
+            "15 giros grátis",
+            "Orbes acumulam sem zerar"
+          ],
+          [
+            "Teto máximo",
+            "Limite 15.000x",
+            "Sequência de alta variância do #3405"
+          ]
+        ],
+        "es": [
+          [
+            "Regla libre",
+            "8+ fichas iguales",
+            "Cascadas continuas sin líneas fijas"
+          ],
+          [
+            "Orbes multiplicadores",
+            "2x hasta 1.000x",
+            "Se suman juntos al terminar la cascada"
+          ],
+          [
+            "Contador gratis (4+ Zeus)",
+            "15 giros gratis",
+            "Orbes acumulados sin reinicio"
+          ],
+          [
+            "Tope máximo",
+            "Límite 15.000x",
+            "Secuela de alta volatilidad del #3405"
+          ]
+        ],
+        "id": [
+          [
+            "Aturan Pay Anywhere",
+            "8+ simbol sama",
+            "Runtuhan berlanjut tanpa garis tetap"
+          ],
+          [
+            "Bola pengali",
+            "2x hingga 1.000x",
+            "Dijumlahkan di akhir rantai runtuhan"
+          ],
+          [
+            "Meter gratis (4+ Zeus)",
+            "15 putaran gratis",
+            "Bola aktif terakumulasi tanpa reset"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 15.000x",
+            "Sekuel variansi tinggi dari #3405"
+          ]
+        ],
+        "vi": [
+          [
+            "Quy tắc mọi vị trí",
+            "8+ biểu tượng giống",
+            "Nổ liên tục không cần đường cố định"
+          ],
+          [
+            "Quả cầu hệ số",
+            "2x tới 1.000x",
+            "Cộng dồn cuối mỗi chuỗi nổ"
+          ],
+          [
+            "Thanh miễn phí (4+ Zeus)",
+            "15 lượt miễn phí",
+            "Hệ số lưu trữ xuyên suốt không đặt lại"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 15.000x",
+            "Phần tiếp biến động cao của #3405"
+          ]
+        ]
+      }
+    }
+  ]
+}
