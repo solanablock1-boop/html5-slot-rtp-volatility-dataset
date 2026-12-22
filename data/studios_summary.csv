@@ -1,8 +1,8 @@
 provider,games_count,with_verified_rtp,avg_rtp_pct,peak_multiplier_x,hub_url_en,hub_url_zh
 KA,945,0,,,https://c.luna0.com/en/provider/ka,https://c.luna0.com/provider/ka
-PP,592,64,96.43,1000000,https://c.luna0.com/en/provider/pp,https://c.luna0.com/provider/pp
+PP,598,74,96.43,1000000,https://c.luna0.com/en/provider/pp,https://c.luna0.com/provider/pp
 HB,207,0,,,https://c.luna0.com/en/provider/hb,https://c.luna0.com/provider/hb
-PG,146,59,96.71,100000,https://c.luna0.com/en/provider/pg,https://c.luna0.com/provider/pg
+PG,154,81,96.7,100000,https://c.luna0.com/en/provider/pg,https://c.luna0.com/provider/pg
 CG,143,0,,,https://c.luna0.com/en/provider/cg,https://c.luna0.com/provider/cg
 MG,115,5,96.42,15000,https://c.luna0.com/en/provider/mg,https://c.luna0.com/provider/mg
 WG,85,0,,,https://c.luna0.com/en/provider/wg,https://c.luna0.com/provider/wg
@@ -10,10 +10,12 @@ CQ9,76,2,96.0,1000,https://c.luna0.com/en/provider/cq9,https://c.luna0.com/provi
 AP,57,0,,,https://c.luna0.com/en/provider/ap,https://c.luna0.com/provider/ap
 瓦利,48,0,,,https://c.luna0.com/en/provider/wl,https://c.luna0.com/provider/wl
 LG,32,0,,,https://c.luna0.com/en/provider/lg,https://c.luna0.com/provider/lg
+BGaming,31,31,96.86,15000,https://c.luna0.com/en/provider/bgaming,https://c.luna0.com/provider/bgaming
 Hacksaw,14,14,96.42,20000,https://c.luna0.com/en/provider/hacksaw,https://c.luna0.com/provider/hacksaw
+Spribe,11,11,97.0,1000000,https://c.luna0.com/en/provider/spribe,https://c.luna0.com/provider/spribe
 PlaynGO,11,11,96.38,15000,https://c.luna0.com/en/provider/playngo,https://c.luna0.com/provider/playngo
-Spribe,8,8,97.0,10000,https://c.luna0.com/en/provider/spribe,https://c.luna0.com/provider/spribe
 Relax,8,8,96.22,150000,https://c.luna0.com/en/provider/relax,https://c.luna0.com/provider/relax
+Turbo,8,8,95.5,999999,https://c.luna0.com/en/provider/turbo,https://c.luna0.com/provider/turbo
+SmartSoft,8,8,96.85,100000,https://c.luna0.com/en/provider/smartsoft,https://c.luna0.com/provider/smartsoft
 LUNA0,6,6,98.92,10000,https://c.luna0.com/en/provider/luna0,https://c.luna0.com/provider/luna0
-Turbo,5,5,95.4,10000,https://c.luna0.com/en/provider/turbo,https://c.luna0.com/provider/turbo
 Betsoft,3,3,95.86,2520,https://c.luna0.com/en/provider/betsoft,https://c.luna0.com/provider/betsoft

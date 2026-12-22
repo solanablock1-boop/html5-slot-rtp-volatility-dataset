@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchId": "BATCH3_HOLIDAY_AND_ROUND3_8x5",
+  "ruleVersion": "v2026.12.22-0845",
+  "generatedAt": "2026-12-22T10:31:09+08:00",
+  "maintainer": "LUNA0 Demo Lab",
+  "license": "CC-BY-4.0",
+  "notes": "Batch-18 holiday cards (#3362, #2996, #7205) plus Round-3 BGaming/SmartSoft/PP highlights (#8204, #8205, #8123, #8207, #7012). Zero fake RTPs, canonical path URLs only, zero wagering terms.",
+  "totalGames": 8,
+  "targetLanguages": [
+    "pt",
+    "id",
+    "vi",
+    "es",
+    "en"
+  ],
+  "totalCanonicalPages": 40,
+  "games": [
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 1,
+      "gameId": "3362",
+      "provider": "PP",
+      "nameEn": "Christmas Big Bass Bonanza",
+      "grid": "5x3 · 10 Paylines",
+      "verifiedRtpPct": 96.71,
+      "rtpDisplay": "96.71%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 2100,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/3362-christmas-big-bass-bonanza",
+        "id": "https://c.luna0.com/id/game/3362-christmas-big-bass-bonanza",
+        "vi": "https://c.luna0.com/vi/game/3362-christmas-big-bass-bonanza",
+        "es": "https://c.luna0.com/es/game/3362-christmas-big-bass-bonanza",
+        "en": "https://c.luna0.com/en/game/3362-christmas-big-bass-bonanza"
+      },
+      "summary": {
+        "en": "Christmas Big Bass Bonanza (Pragmatic Play) refreshes the classic 5x3, 10-line collector engine with a festive theme. Santa Fisherman Wilds collect fish money symbols during Free Spins and climb a 2x/3x/10x multiplier trail.",
+        "pt": "Christmas Big Bass Bonanza (Pragmatic Play) traz o clássico 5x3 (10 linhas) natalino com Wild Papai Noel coletando valores e trilha 2x/3x/10x.",
+        "es": "Christmas Big Bass Bonanza (Pragmatic Play) ofrece 5x3 (10 líneas) con temática navideña y recolecta valores con multiplicadores 2x/3x/10x.",
+        "id": "Christmas Big Bass Bonanza (Pragmatic Play) hadir dengan grid 5x3 (10 garis) bertema Natal dan jalur pengali 2x/3x/10x di putaran gratis.",
+        "vi": "Christmas Big Bass Bonanza (Pragmatic Play) dùng lưới 5x3 (10 đường) chủ đề Giáng sinh kèm chuỗi hệ số 2x/3x/10x.",
+        "zh-cn": "《圣诞大鲈鱼》沿用经典 5x3 / 10 线收集玩法，免费回合圣诞渔夫百搭收集鱼群并按 2x/3x/10x 逐级进阶。",
+        "zh-tw": "《聖誕大鱸魚》採 5x3 / 10 線收集機制，免費回合按 2x/3x/10x 逐級提升。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Paylines",
+            "5x3 · 10 fixed lines",
+            "Classic crisp seasonal reel layout"
+          ],
+          [
+            "Free Spins (3-5 Scatters)",
+            "10 / 15 / 20 spins",
+            "Santa Wild collects all visible fish values"
+          ],
+          [
+            "Retrigger Trail",
+            "2x → 3x → 10x",
+            "Every 4th Santa adds +10 spins & multiplier"
+          ],
+          [
+            "Max Win Ceiling",
+            "2,100x cap",
+            "Published studio RTP 96.71%"
+          ]
+        ],
+        "pt": [
+          [
+            "Linhas",
+            "5x3 · 10 linhas fixas",
+            "Grade sazonal clássica de leitura limpa"
+          ],
+          [
+            "Giros grátis (3-5 Scatter)",
+            "10 / 15 / 20 giros",
+            "Wild coleta todos os peixes visíveis"
+          ],
+          [
+            "Trilha de reativação",
+            "2x → 3x → 10x",
+            "A cada 4 Wilds soma +10 giros e multiplicador"
+          ],
+          [
+            "Teto máximo",
+            "Limite 2.100x",
+            "RTP publicado 96,71%"
+          ]
+        ],
+        "es": [
+          [
+            "Líneas",
+            "5x3 · 10 líneas fijas",
+            "Cuadrícula clásica festiva de lectura rápida"
+          ],
+          [
+            "Giros gratis (3-5 Scatter)",
+            "10 / 15 / 20 giros",
+            "Wild recoge todos los peces visibles"
+          ],
+          [
+            "Ruta de reactivación",
+            "2x → 3x → 10x",
+            "Cada 4 Wilds añade +10 giros y nivel"
+          ],
+          [
+            "Tope máximo",
+            "Límite 2.100x",
+            "RTP publicado 96,71%"
+          ]
+        ],
+        "id": [
+          [
+            "Garis bayar",
+            "5x3 · 10 garis tetap",
+            "Format musiman klasik mudah dibaca"
+          ],
+          [
+            "Putaran gratis (3-5 Scatter)",
+            "10 / 15 / 20 spin",
+            "Wild mengumpulkan seluruh nilai ikan"
+          ],
+          [
+            "Jalur pemicu ulang",
+            "2x → 3x → 10x",
+            "Tiap 4 Wild menambah +10 spin & pengali"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 2.100x",
+            "RTP publikasi 96.71%"
+          ]
+        ],
+        "vi": [
+          [
+            "Đường trả thưởng",
+            "5x3 · 10 đường cố định",
+            "Lưới cổ điển chủ đề lễ hội"
+          ],
+          [
+            "Vòng miễn phí (3-5 Scatter)",
+            "10 / 15 / 20 lượt",
+            "Wild thu thập toàn bộ cá xuất hiện"
+          ],
+          [
+            "Chuỗi kích hoạt lại",
+            "2x → 3x → 10x",
+            "Mỗi 4 Wild cộng +10 lượt và hệ số"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 2.100x",
+            "RTP công bố 96.71%"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 2,
+      "gameId": "2996",
+      "provider": "PP",
+      "nameEn": "Starlight Princess Super Scatter",
+      "grid": "6x5 · Pay Anywhere + Super Scatter",
+      "verifiedRtpPct": 96.5,
+      "rtpDisplay": "96.50%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 50000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/2996-starlight-princess-super-scatter",
+        "id": "https://c.luna0.com/id/game/2996-starlight-princess-super-scatter",
+        "vi": "https://c.luna0.com/vi/game/2996-starlight-princess-super-scatter",
+        "es": "https://c.luna0.com/es/game/2996-starlight-princess-super-scatter",
+        "en": "https://c.luna0.com/en/game/2996-starlight-princess-super-scatter"
+      },
+      "summary": {
+        "en": "Starlight Princess Super Scatter (Pragmatic Play) upgrades the 6x5 Pay-Anywhere tumble engine with Super Scatter instant milestones up to 50,000x alongside classic 2x-500x winged multiplier hearts.",
+        "pt": "Starlight Princess Super Scatter (Pragmatic Play) eleva a grade 6x5 com Super Scatters de até 50.000x e corações de 2x-500x.",
+        "es": "Starlight Princess Super Scatter (Pragmatic Play) amplía el 6x5 con Super Scatters hasta 50.000x junto a corazones de 2x-500x.",
+        "id": "Starlight Princess Super Scatter (Pragmatic Play) meningkatkan grid 6x5 dengan Super Scatter hingga 50.000x dan pengali hati 2x-500x.",
+        "vi": "Starlight Princess Super Scatter (Pragmatic Play) nâng cấp lưới 6x5 với Super Scatter tới 50.000x cùng tim hệ số 2x-500x.",
+        "zh-cn": "《星光公主超级闪耀》在 6x5 任意消除与 2x-500x 乘数心基础上加入 Super Scatter，上限跃升至 50,000x。",
+        "zh-tw": "《星光公主超級閃耀》於 6x5 任意消除外新增 Super Scatter，上限達 50,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Pay-Anywhere Grid",
+            "6x5 · 8+ matching",
+            "Continuous tumble cascades on hits"
+          ],
+          [
+            "Super Scatter Feature",
+            "1 to 4 Super Scatters",
+            "Instant milestone rewards up to 50,000x"
+          ],
+          [
+            "Multiplier Hearts",
+            "2x to 500x",
+            "Accumulate globally during 15 Free Spins"
+          ],
+          [
+            "Max Win Ceiling",
+            "50,000x cap",
+            "Published studio RTP 96.50%"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade Pague Livre",
+            "6x5 · 8+ iguais",
+            "Cascatas contínuas a cada combinação"
+          ],
+          [
+            "Recurso Super Scatter",
+            "1 a 4 Super Scatters",
+            "Marcos instantâneos até 50.000x"
+          ],
+          [
+            "Corações multiplicadores",
+            "2x até 500x",
+            "Acumulam nos 15 giros grátis"
+          ],
+          [
+            "Teto máximo",
+            "Limite 50.000x",
+            "RTP publicado 96,50%"
+          ]
+        ],
+        "es": [
+          [
+            "Tablero libre",
+            "6x5 · 8+ iguales",
+            "Cascadas continuas con cada acierto"
+          ],
+          [
+            "Función Super Scatter",
+            "1 a 4 Super Scatters",
+            "Hitos instantáneos hasta 50.000x"
+          ],
+          [
+            "Corazones multiplicadores",
+            "2x hasta 500x",
+            "Se acumulan en 15 giros gratis"
+          ],
+          [
+            "Tope máximo",
+            "Límite 50.000x",
+            "RTP publicado 96,50%"
+          ]
+        ],
+        "id": [
+          [
+            "Grid Pay Anywhere",
+            "6x5 · 8+ sama",
+            "Runtuhan beruntun saat cocok"
+          ],
+          [
+            "Fitur Super Scatter",
+            "1 hingga 4 simbol",
+            "Nilai instan hingga 50.000x"
+          ],
+          [
+            "Hati pengali",
+            "2x hingga 500x",
+            "Terkumpul global di 15 putaran gratis"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 50.000x",
+            "RTP publikasi 96.50%"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới mọi vị trí",
+            "6x5 · 8+ giống",
+            "Nổ liên hoàn sau mỗi tổ hợp"
+          ],
+          [
+            "Tính năng Super Scatter",
+            "1 đến 4 biểu tượng",
+            "Mốc tức thì lên tới 50.000x"
+          ],
+          [
+            "Tim hệ số",
+            "2x tới 500x",
+            "Cộng dồn trong 15 lượt miễn phí"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 50.000x",
+            "RTP công bố 96.50%"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 3,
+      "gameId": "7205",
+      "provider": "Hacksaw",
+      "nameEn": "RIP City",
+      "grid": "5x5 · 19 Paylines",
+      "verifiedRtpPct": 96.22,
+      "rtpDisplay": "96.22%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 12500,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7205-rip-city",
+        "id": "https://c.luna0.com/id/game/7205-rip-city",
+        "vi": "https://c.luna0.com/vi/game/7205-rip-city",
+        "es": "https://c.luna0.com/es/game/7205-rip-city",
+        "en": "https://c.luna0.com/en/game/7205-rip-city"
+      },
+      "summary": {
+        "en": "RIP City (Hacksaw Gaming) runs a stylized 5x5, 19-payline grid featuring expanding Wild Cat symbols that turn into full-reel Wilds carrying 2x-200x multipliers whenever they expand through a regular Wild.",
+        "pt": "RIP City (Hacksaw Gaming) traz grade 5x5 (19 linhas) com Wild Cat expansível e multiplicadores de 2x até 200x (teto 12.500x).",
+        "es": "RIP City (Hacksaw Gaming) presenta 5x5 (19 líneas) con Wild Cat expansible y multiplicadores de 2x hasta 200x (tope 12.500x).",
+        "id": "RIP City (Hacksaw Gaming) memakai 5x5 (19 garis) dengan Wild Cat meluas bermultiplier 2x-200x (maks 12.500x).",
+        "vi": "RIP City (Hacksaw Gaming) dùng lưới 5x5 (19 đường) với Wild Cat mở rộng kèm hệ số 2x-200x (trần 12.500x).",
+        "zh-cn": "《猫鼠安魂城 RIP City》为 Hacksaw 5x5 / 19 线作品，扩展野猫百搭穿过普通百搭时触发 2x-200x 乘数，上限 12,500x。",
+        "zh-tw": "《貓鼠安魂城 RIP City》採 5x5 / 19 線架構，擴展野貓百搭最高 200x，上限 12,500x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Wild Cat Expansion",
+            "Up to full reel",
+            "Expands downward whenever a win forms"
+          ],
+          [
+            "Multiplier Reveal",
+            "2x - 200x",
+            "Activates when Cat passes over regular Wild"
+          ],
+          [
+            "Two Feature Modes",
+            "Ro$$ & Maxx spins",
+            "Activated Wild reels stay open in Maxx"
+          ],
+          [
+            "Max Win Ceiling",
+            "12,500x cap",
+            "Published studio RTP 96.22%"
+          ]
+        ],
+        "pt": [
+          [
+            "Expansão Wild Cat",
+            "Até o rolo inteiro",
+            "Expande para baixo quando forma linha"
+          ],
+          [
+            "Multiplicador",
+            "2x - 200x",
+            "Ativa ao cruzar um Wild regular"
+          ],
+          [
+            "Dois modos",
+            "Ro$$ e Maxx",
+            "Rolos ativos permanecem abertos no Maxx"
+          ],
+          [
+            "Teto máximo",
+            "Limite 12.500x",
+            "RTP publicado 96,22%"
+          ]
+        ],
+        "es": [
+          [
+            "Expansión Wild Cat",
+            "Rodillo completo",
+            "Se extiende hacia abajo si forma acierto"
+          ],
+          [
+            "Multiplicador",
+            "2x - 200x",
+            "Se activa al pasar sobre un Wild normal"
+          ],
+          [
+            "Dos modos",
+            "Ro$$ y Maxx",
+            "Los rodillos activos persisten en Maxx"
+          ],
+          [
+            "Tope máximo",
+            "Límite 12.500x",
+            "RTP publicado 96,22%"
+          ]
+        ],
+        "id": [
+          [
+            "Ekspansi Wild Cat",
+            "Satu gulungan penuh",
+            "Meluas ke bawah saat membentuk garis"
+          ],
+          [
+            "Pengali",
+            "2x - 200x",
+            "Aktif saat melewati Wild reguler"
+          ],
+          [
+            "Dua mode fitur",
+            "Ro$$ & Maxx",
+            "Gulungan aktif bertahan di mode Maxx"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 12.500x",
+            "RTP publikasi 96.22%"
+          ]
+        ],
+        "vi": [
+          [
+            "Mở rộng Wild Cat",
+            "Trọn cả cột",
+            "Kéo dài xuống dưới khi tạo đường thắng"
+          ],
+          [
+            "Hệ số",
+            "2x - 200x",
+            "Kích hoạt khi đi qua Wild thường"
+          ],
+          [
+            "Hai chế độ",
+            "Ro$$ & Maxx",
+            "Cột kích hoạt duy trì suốt Maxx"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 12.500x",
+            "RTP công bố 96.22%"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 4,
+      "gameId": "8204",
+      "provider": "SmartSoft",
+      "nameEn": "FootballX",
+      "grid": "Arcade Tap Curve · 1.01x-100x",
+      "verifiedRtpPct": 96.0,
+      "rtpDisplay": "96.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 100,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/8204-footballx",
+        "id": "https://c.luna0.com/id/game/8204-footballx",
+        "vi": "https://c.luna0.com/vi/game/8204-footballx",
+        "es": "https://c.luna0.com/es/game/8204-footballx",
+        "en": "https://c.luna0.com/en/game/8204-footballx"
+      },
+      "summary": {
+        "en": "FootballX by SmartSoft Gaming is a brisk soccer-juggling arcade multiplier simulator where each bounce raises the live curve up to 100x. Choose player style and hold or release to test timing vs variance.",
+        "pt": "FootballX (SmartSoft Gaming) é um simulador arcade de embaixadinhas em que cada toque sobe a curva até 100x.",
+        "es": "FootballX (SmartSoft Gaming) es un simulador arcade de toques donde cada bote eleva la curva hasta 100x.",
+        "id": "FootballX (SmartSoft Gaming) adalah simulator arcade juggling sepak bola dengan kurva naik hingga 100x.",
+        "vi": "FootballX (SmartSoft Gaming) là mô phỏng tâng bóng tốc độ với đường cong hệ số tăng tới 100x.",
+        "zh-cn": "《足球颠球极速 FootballX》为 SmartSoft 颠球节奏曲线模拟器，每次触球实时抬升乘数，上限 100x。",
+        "zh-tw": "《足球顛球極速 FootballX》為 SmartSoft 節奏曲線模擬器，上限 100x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Core Loop",
+            "Soccer juggling curve",
+            "Hold to climb, release to lock virtual score"
+          ],
+          [
+            "Studio Spec RTP",
+            "96.00%",
+            "Verified official SmartSoft specification"
+          ],
+          [
+            "Player Styles",
+            "Selectable avatars",
+            "Adjusts visual feel and jump cadence"
+          ],
+          [
+            "Max Multiplier Cap",
+            "100x cap",
+            "Short-cycle arcade variance profile"
+          ]
+        ],
+        "pt": [
+          [
+            "Ciclo principal",
+            "Curva de embaixadinhas",
+            "Segure para subir e solte para travar"
+          ],
+          [
+            "RTP oficial",
+            "96,00%",
+            "Especificação oficial SmartSoft"
+          ],
+          [
+            "Avatares",
+            "Estilos selecionáveis",
+            "Varia ritmo visual das jogadas"
+          ],
+          [
+            "Teto máximo",
+            "Limite 100x",
+            "Perfil arcade de ciclos curtos"
+          ]
+        ],
+        "es": [
+          [
+            "Dinámica",
+            "Curva de toques",
+            "Mantén para subir y suelta para fijar"
+          ],
+          [
+            "RTP oficial",
+            "96,00%",
+            "Especificación oficial SmartSoft"
+          ],
+          [
+            "Estilos",
+            "Jugadores elegibles",
+            "Cambia la cadencia visual"
+          ],
+          [
+            "Tope máximo",
+            "Límite 100x",
+            "Volatilidad arcade de ciclos cortos"
+          ]
+        ],
+        "id": [
+          [
+            "Mekanik utama",
+            "Kurva juggling",
+            "Tahan untuk naik, lepas untuk berhenti"
+          ],
+          [
+            "RTP resmi",
+            "96.00%",
+            "Spesifikasi resmi SmartSoft"
+          ],
+          [
+            "Gaya pemain",
+            "Avatar pilihan",
+            "Mengubah tempo visual permainan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 100x",
+            "Profil arcade siklus singkat"
+          ]
+        ],
+        "vi": [
+          [
+            "Cơ chế chính",
+            "Đường cong tâng bóng",
+            "Giữ để tăng và thả để khóa điểm ảo"
+          ],
+          [
+            "RTP công bố",
+            "96.00%",
+            "Thông số chính thức từ SmartSoft"
+          ],
+          [
+            "Nhân vật",
+            "Chọn cầu thủ",
+            "Thay đổi nhịp độ hiển thị"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 100x",
+            "Biến động arcade chu kỳ ngắn"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 5,
+      "gameId": "8205",
+      "provider": "SmartSoft",
+      "nameEn": "JetX3",
+      "grid": "Triple-Jet Crash · 1.00x-2,000x",
+      "verifiedRtpPct": 97.0,
+      "rtpDisplay": "97.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 2000,
+      "volatility": "Standard",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/8205-jetx3",
+        "id": "https://c.luna0.com/id/game/8205-jetx3",
+        "vi": "https://c.luna0.com/vi/game/8205-jetx3",
+        "es": "https://c.luna0.com/es/game/8205-jetx3",
+        "en": "https://c.luna0.com/en/game/8205-jetx3"
+      },
+      "summary": {
+        "en": "JetX3 by SmartSoft Gaming upgrades classic Crash into a synchronized three-jet flight deck (97.00% RTP), allowing players to manage three independent virtual auto-exit targets in one launch.",
+        "pt": "JetX3 (SmartSoft Gaming) eleva o Crash para três jatos simultâneos (RTP 97,00%) com três metas virtuais independentes.",
+        "es": "JetX3 (SmartSoft Gaming) evoluciona el formato Crash a tres jets simultáneos (RTP 97,00%) con tres objetivos independientes.",
+        "id": "JetX3 (SmartSoft Gaming) menghadirkan tiga jet simultan (RTP 97.00%) untuk mengatur tiga target keluar virtual terpisah.",
+        "vi": "JetX3 (SmartSoft Gaming) nâng cấp Crash thành ba chiến cơ song song (RTP 97.00%) với ba mốc dừng độc lập.",
+        "zh-cn": "《三舰喷气战机 JetX3》将经典飞行曲线升级为三机同飞架构（97.00% RTP），支持单轮并行设置 3 组退出节点。",
+        "zh-tw": "《三艦噴氣戰機 JetX3》支援三機同步飛行（97.00% RTP），可設 3 組退出目標。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Triple Flight Deck",
+            "3 parallel jets",
+            "Independent crash curve outcome per jet"
+          ],
+          [
+            "Studio Spec RTP",
+            "97.00%",
+            "Verified official SmartSoft specification"
+          ],
+          [
+            "Auto Exit Controls",
+            "3 configurable targets",
+            "Side-by-side low/mid/high strategy test"
+          ],
+          [
+            "Max Multiplier Cap",
+            "2,000x cap",
+            "Multi-lane arcade crash simulation"
+          ]
+        ],
+        "pt": [
+          [
+            "Plataforma tripla",
+            "3 jatos paralelos",
+            "Resultado independente por nave"
+          ],
+          [
+            "RTP oficial",
+            "97,00%",
+            "Especificação oficial SmartSoft"
+          ],
+          [
+            "Saída automática",
+            "3 metas configuráveis",
+            "Teste estratégias em paralelo"
+          ],
+          [
+            "Teto máximo",
+            "Limite 2.000x",
+            "Simulação multi-faixa ágil"
+          ]
+        ],
+        "es": [
+          [
+            "Triple cabina",
+            "3 jets paralelos",
+            "Curva independiente para cada aeronave"
+          ],
+          [
+            "RTP oficial",
+            "97,00%",
+            "Especificación oficial SmartSoft"
+          ],
+          [
+            "Salida automática",
+            "3 objetivos ajustables",
+            "Compara estrategias en paralelo"
+          ],
+          [
+            "Tope máximo",
+            "Límite 2.000x",
+            "Simulación Crash multicarril"
+          ]
+        ],
+        "id": [
+          [
+            "Dek tiga jet",
+            "3 jet paralel",
+            "Hasil kurva terpisah tiap pesawat"
+          ],
+          [
+            "RTP resmi",
+            "97.00%",
+            "Spesifikasi resmi SmartSoft"
+          ],
+          [
+            "Keluar otomatis",
+            "3 target fleksibel",
+            "Uji strategi rendah/sedang/tinggi"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 2.000x",
+            "Simulasi crash multi-jalur"
+          ]
+        ],
+        "vi": [
+          [
+            "Ba làn bay",
+            "3 chiến cơ song song",
+            "Kết quả độc lập cho từng máy bay"
+          ],
+          [
+            "RTP công bố",
+            "97.00%",
+            "Thông số chính thức từ SmartSoft"
+          ],
+          [
+            "Tự động dừng",
+            "3 mốc tùy chỉnh",
+            "So sánh chiến thuật đồng thời"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 2.000x",
+            "Mô phỏng crash đa luồng"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 6,
+      "gameId": "8123",
+      "provider": "BGaming",
+      "nameEn": "Aztec Clusters",
+      "grid": "6x6 · Cluster Pays (5+)",
+      "verifiedRtpPct": 97.0,
+      "rtpDisplay": "97.00%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 10000,
+      "volatility": "Extreme",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/8123-aztec-clusters",
+        "id": "https://c.luna0.com/id/game/8123-aztec-clusters",
+        "vi": "https://c.luna0.com/vi/game/8123-aztec-clusters",
+        "es": "https://c.luna0.com/es/game/8123-aztec-clusters",
+        "en": "https://c.luna0.com/en/game/8123-aztec-clusters"
+      },
+      "summary": {
+        "en": "Aztec Clusters (BGaming) runs on an extreme-volatility 6x6 cluster-pays grid (97.00% RTP) where marked cells grow multipliers up to 10x per tile (or 100x with boosters) across cascading wins and Free Spins.",
+        "pt": "Aztec Clusters (BGaming) combina grade 6x6 cluster com RTP de 97,00% e células multiplicadoras crescentes até 10.000x.",
+        "es": "Aztec Clusters (BGaming) combina 6x6 cluster con RTP del 97,00% y casillas multiplicadoras progresivas hasta 10.000x.",
+        "id": "Aztec Clusters (BGaming) memadukan grid 6x6 cluster ber-RTP 97.00% dengan kotak pengali progresif hingga 10.000x.",
+        "vi": "Aztec Clusters (BGaming) kết hợp lưới 6x6 cụm RTP 97.00% với ô hệ số tăng tiến tới 10.000x.",
+        "zh-cn": "《阿兹特克簇消》是 BGaming 高 RTP（97.00%）6x6 集群消除力作，叠加格位乘数与四种充能强化道具，上限 10,000x。",
+        "zh-tw": "《阿茲特克簇消》為 BGaming 97.00% RTP 6x6 集群消除作品，上限 10,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Studio Spec RTP",
+            "97.00%",
+            "Verified official BGaming specification"
+          ],
+          [
+            "Cluster Engine",
+            "6x6 · 5+ connected",
+            "Marked tiles increment on repeat hits"
+          ],
+          [
+            "Booster Symbols",
+            "Dig-up / Wild / Destroyer",
+            "Add sticky Wilds, upgrades, or clears"
+          ],
+          [
+            "Max Win Ceiling",
+            "10,000x cap",
+            "Extreme-volatility cluster model"
+          ]
+        ],
+        "pt": [
+          [
+            "RTP oficial",
+            "97,00%",
+            "Especificação oficial BGaming"
+          ],
+          [
+            "Motor cluster",
+            "6x6 · 5+ conectados",
+            "Células marcadas sobem em acertos repetidos"
+          ],
+          [
+            "Boosters",
+            "Wild / Destruidor / Upgrade",
+            "Adicionam Wilds fixos e limpezas"
+          ],
+          [
+            "Teto máximo",
+            "Limite 10.000x",
+            "Modelo cluster de volatilidade extrema"
+          ]
+        ],
+        "es": [
+          [
+            "RTP oficial",
+            "97,00%",
+            "Especificación oficial BGaming"
+          ],
+          [
+            "Motor cluster",
+            "6x6 · 5+ conectados",
+            "Casillas marcadas suben con cada acierto"
+          ],
+          [
+            "Potenciadores",
+            "Wild / Destructor / Mejora",
+            "Añaden Wilds fijos y mejoras"
+          ],
+          [
+            "Tope máximo",
+            "Límite 10.000x",
+            "Modelo cluster de volatilidad extrema"
+          ]
+        ],
+        "id": [
+          [
+            "RTP resmi",
+            "97.00%",
+            "Spesifikasi resmi BGaming"
+          ],
+          [
+            "Mesin cluster",
+            "6x6 · 5+ terhubung",
+            "Kotak bertanda naik di tiap ledakan"
+          ],
+          [
+            "Simbol booster",
+            "Wild / Penghancur / Upgrade",
+            "Tambah Wild lengket dan pembersihan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 10.000x",
+            "Model klaster variansi ekstrem"
+          ]
+        ],
+        "vi": [
+          [
+            "RTP công bố",
+            "97.00%",
+            "Thông số chính thức từ BGaming"
+          ],
+          [
+            "Cơ chế cụm",
+            "6x6 · 5+ nối liền",
+            "Ô đánh dấu tăng hệ số qua mỗi lần nổ"
+          ],
+          [
+            "Đạo cụ hỗ trợ",
+            "Wild / Phá hủy / Nâng cấp",
+            "Thêm Wild dính và làm mới bảng"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 10.000x",
+            "Mô hình cụm biến động cực cao"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 7,
+      "gameId": "8207",
+      "provider": "SmartSoft",
+      "nameEn": "CricketX",
+      "grid": "Arcade Crash · 1.00x-25,000x",
+      "verifiedRtpPct": 98.8,
+      "rtpDisplay": "98.80%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 25000,
+      "volatility": "High",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/8207-cricketx",
+        "id": "https://c.luna0.com/id/game/8207-cricketx",
+        "vi": "https://c.luna0.com/vi/game/8207-cricketx",
+        "es": "https://c.luna0.com/es/game/8207-cricketx",
+        "en": "https://c.luna0.com/en/game/8207-cricketx"
+      },
+      "summary": {
+        "en": "CricketX by SmartSoft Gaming delivers an ultra-high 98.80% RTP arcade crash flight curve inspired by cricket six-hits, soaring from 1.00x up to 25,000x with auto-collect controls.",
+        "pt": "CricketX (SmartSoft Gaming) oferece RTP de 98,80% em curva arcade inspirada no críquete, subindo de 1,00x até 25.000x.",
+        "es": "CricketX (SmartSoft Gaming) ofrece RTP del 98,80% en curva arcade de críquet desde 1,00x hasta 25.000x.",
+        "id": "CricketX (SmartSoft Gaming) menghadirkan RTP 98.80% pada kurva arcade kriket dari 1.00x hingga 25.000x.",
+        "vi": "CricketX (SmartSoft Gaming) có RTP cao 98.80% với đường bay arcade cricket từ 1.00x tới 25.000x.",
+        "zh-cn": "《板球冲天极速 CricketX》拥有惊人的 98.80% 官方 RTP，以板球击球飞行模拟 1.00x-25,000x 实时曲线。",
+        "zh-tw": "《板球沖天極速 CricketX》具 98.80% 官方 RTP，上限 25,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Studio Spec RTP",
+            "98.80% (1.20% margin)",
+            "Among the highest non-original catalog RTPs"
+          ],
+          [
+            "Flight Curve",
+            "1.00x upward",
+            "Independent burst point each delivery"
+          ],
+          [
+            "Auto-Collect",
+            "Preset target exit",
+            "Test low vs long-tail thresholds easily"
+          ],
+          [
+            "Max Multiplier Cap",
+            "25,000x cap",
+            "High-ceiling arcade crash simulator"
+          ]
+        ],
+        "pt": [
+          [
+            "RTP oficial",
+            "98,80% (margem 1,20%)",
+            "Entre os maiores RTPs do catálogo"
+          ],
+          [
+            "Curva de voo",
+            "Sobe desde 1,00x",
+            "Ponto de parada independente por jogada"
+          ],
+          [
+            "Coleta automática",
+            "Meta pré-definida",
+            "Compare limites curtos e longos"
+          ],
+          [
+            "Teto máximo",
+            "Limite 25.000x",
+            "Simulador arcade de alto teto"
+          ]
+        ],
+        "es": [
+          [
+            "RTP oficial",
+            "98,80% (margen 1,20%)",
+            "De los RTP más altos del catálogo"
+          ],
+          [
+            "Curva de vuelo",
+            "Desde 1,00x",
+            "Punto de parada aleatorio en cada turno"
+          ],
+          [
+            "Cobro automático",
+            "Meta predefinida",
+            "Compara umbrales bajos y extremos"
+          ],
+          [
+            "Tope máximo",
+            "Límite 25.000x",
+            "Simulador arcade de techo alto"
+          ]
+        ],
+        "id": [
+          [
+            "RTP resmi",
+            "98.80% (margin 1.20%)",
+            "Salah satu RTP tertinggi di katalog"
+          ],
+          [
+            "Kurva terbang",
+            "Mulai dari 1.00x",
+            "Titik berhenti acak tiap lemparan"
+          ],
+          [
+            "Ambil otomatis",
+            "Target prasetel",
+            "Uji ambang rendah vs ekstrem"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 25.000x",
+            "Simulator crash berplafon tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "RTP công bố",
+            "98.80% (biên 1.20%)",
+            "Thuộc nhóm RTP cao nhất danh mục"
+          ],
+          [
+            "Đường bay",
+            "Tăng từ 1.00x",
+            "Điểm dừng ngẫu nhiên mỗi lượt"
+          ],
+          [
+            "Tự động chốt",
+            "Đặt mốc sẵn",
+            "Dễ so sánh ngưỡng ngắn và dài"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 25.000x",
+            "Mô phỏng crash trần cao"
+          ]
+        ]
+      }
+    },
+    {
+      "batch": "batch3_holiday_and_round3_new",
+      "rankInBatch": 8,
+      "gameId": "7012",
+      "provider": "PP",
+      "nameEn": "Sweet Bonanza Xmas 2500",
+      "grid": "6x5 · Pay Anywhere (8+)",
+      "verifiedRtpPct": 96.52,
+      "rtpDisplay": "96.52%",
+      "rtpVerificationStatus": "official_studio_spec",
+      "maxWinX": 25000,
+      "volatility": "Medium",
+      "canonicalUrls": {
+        "pt": "https://c.luna0.com/pt/game/7012-sweet-bonanza-xmas-2500",
+        "id": "https://c.luna0.com/id/game/7012-sweet-bonanza-xmas-2500",
+        "vi": "https://c.luna0.com/vi/game/7012-sweet-bonanza-xmas-2500",
+        "es": "https://c.luna0.com/es/game/7012-sweet-bonanza-xmas-2500",
+        "en": "https://c.luna0.com/en/game/7012-sweet-bonanza-xmas-2500"
+      },
+      "summary": {
+        "en": "Sweet Bonanza Xmas 2500 (Pragmatic Play) refreshes the 6x5 Pay-Anywhere tumble formula with holiday visuals, 96.52% RTP, and bomb multipliers pushing the max win cap to 25,000x.",
+        "pt": "Sweet Bonanza Xmas 2500 (Pragmatic Play) une visual natalino ao motor 6x5 com RTP de 96,52% e teto de 25.000x.",
+        "es": "Sweet Bonanza Xmas 2500 (Pragmatic Play) combina estética navideña 6x5 con RTP del 96,52% y tope de 25.000x.",
+        "id": "Sweet Bonanza Xmas 2500 (Pragmatic Play) memadukan tema Natal 6x5 ber-RTP 96.52% dengan batas 25.000x.",
+        "vi": "Sweet Bonanza Xmas 2500 (Pragmatic Play) kết hợp giao diện Giáng sinh 6x5 RTP 96.52% và trần 25.000x.",
+        "zh-cn": "《甜入心扉圣诞 2500》为 6x5 任意消除圣诞加强版（96.52% RTP），免费回合高倍炸弹推升上限至 25,000x。",
+        "zh-tw": "《甜入心扉聖誕 2500》為 6x5 任意消除聖誕版（96.52% RTP），上限 25,000x。"
+      },
+      "rowsByLang": {
+        "en": [
+          [
+            "Pay-Anywhere Grid",
+            "6x5 · 8+ matching",
+            "Continuous seasonal tumble cascades"
+          ],
+          [
+            "Studio Spec RTP",
+            "96.52%",
+            "Verified official catalog specification"
+          ],
+          [
+            "Holiday Bomb Multipliers",
+            "Free Spins additive sum",
+            "Applies across complete tumble sequence"
+          ],
+          [
+            "Max Win Ceiling",
+            "25,000x cap",
+            "Festive high-ceiling Sweet Bonanza edition"
+          ]
+        ],
+        "pt": [
+          [
+            "Grade Pague Livre",
+            "6x5 · 8+ iguais",
+            "Cascatas sazonais contínuas"
+          ],
+          [
+            "RTP oficial",
+            "96,52%",
+            "Especificação oficial do catálogo"
+          ],
+          [
+            "Bombas multiplicadoras",
+            "Soma nos giros grátis",
+            "Aplica sobre toda a sequência"
+          ],
+          [
+            "Teto máximo",
+            "Limite 25.000x",
+            "Edição festiva de teto elevado"
+          ]
+        ],
+        "es": [
+          [
+            "Tablero libre",
+            "6x5 · 8+ iguales",
+            "Cascadas continuas festivas"
+          ],
+          [
+            "RTP oficial",
+            "96,52%",
+            "Especificación oficial del catálogo"
+          ],
+          [
+            "Bombas multiplicadoras",
+            "Suma en giros gratis",
+            "Se aplica a toda la cadena"
+          ],
+          [
+            "Tope máximo",
+            "Límite 25.000x",
+            "Edición navideña de techo elevado"
+          ]
+        ],
+        "id": [
+          [
+            "Grid Pay Anywhere",
+            "6x5 · 8+ sama",
+            "Runtuhan beruntun bertema Natal"
+          ],
+          [
+            "RTP resmi",
+            "96.52%",
+            "Spesifikasi resmi katalog"
+          ],
+          [
+            "Bom pengali",
+            "Dijumlahkan di FS",
+            "Diterapkan ke seluruh rantai runtuhan"
+          ],
+          [
+            "Batas maksimal",
+            "Maks 25.000x",
+            "Edisi liburan berplafon tinggi"
+          ]
+        ],
+        "vi": [
+          [
+            "Lưới mọi vị trí",
+            "6x5 · 8+ giống",
+            "Chuỗi nổ liên hoàn chủ đề lễ hội"
+          ],
+          [
+            "RTP công bố",
+            "96.52%",
+            "Thông số chính thức trong danh mục"
+          ],
+          [
+            "Bom hệ số",
+            "Cộng dồn vòng miễn phí",
+            "Áp dụng cho toàn bộ chuỗi nổ"
+          ],
+          [
+            "Giới hạn tối đa",
+            "Trần 25.000x",
+            "Phiên bản lễ hội trần cao"
+          ]
+        ]
+      }
+    }
+  ]
+}
