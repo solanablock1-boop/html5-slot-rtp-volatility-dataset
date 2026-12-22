@@ -1,6 +1,6 @@
 # luna0-opendata
 
-Zero-dependency Python helper package and installable **stdio MCP server** (`luna0-mcp`) for querying LUNA0's **CC-BY-4.0** HTML5 game mechanics RTP/volatility CSV dataset (20 studios, 2,560 titles; 2,548+ verified baseline) and computing pure bivariate independent **Poisson expected-goals (xG)** scoreline probabilities.
+Zero-dependency Python helper package and installable **stdio MCP server** (`luna0-mcp`) for querying LUNA0's **CC-BY-4.0** HTML5 game mechanics RTP/volatility CSV dataset (20 studios, 2,566 titles; 2,548+ verified baseline) and computing pure bivariate independent **Poisson expected-goals (xG)** scoreline probabilities.
 
 Strictly for software engineering, game math research, and sports analytics. Zero real-money wagering or account requirements.
 
