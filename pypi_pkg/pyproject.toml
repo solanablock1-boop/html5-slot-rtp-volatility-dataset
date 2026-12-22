@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luna0-opendata"
+version = "0.3.0"
+description = "Lightweight Python helpers and stdio MCP server for LUNA0's CC-BY-4.0 HTML5 game mechanics RTP dataset and pure Poisson xG match analytics."
+readme = "README.md"
+license = { text = "CC-BY-4.0" }
+requires-python = ">=3.9"
+authors = [{ name = "LUNA0 Demo Lab & Sports Analytics" }]
+keywords = ["html5-games", "rtp", "volatility", "football-xg", "poisson", "open-data"]
+
+[project.urls]
+Homepage = "https://c.luna0.com/en/provider/pg"
+SportsXG = "https://s.luna0.com/xg"
+Repository = "https://github.com/solanablock1-boop/html5-slot-rtp-volatility-dataset"
+
+[project.scripts]
+luna0-mcp = "luna0_opendata.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
