@@ -1,27 +1,40 @@
-# HTML5 Game Mechanics, RTP & Volatility Open Dataset (18 Studios, 2,501 Titles)
+# HTML5 Game Mechanics, RTP & Volatility Open Dataset (20 Studios, 2,560 Titles; 2,548+ Verified Baseline)
 
-Open, structured **RTP, maximum multiplier, volatility, and 7-language title dataset** covering **18 studios and 2,501 browser-native HTML5 simulators** (100% free virtual credits, zero sign-up, zero real-money transactions). Games without studio-published RTP are marked `null` / `Unpublished` (zero estimated or hash RTPs).
+Open, structured **RTP, maximum multiplier, volatility, and 7-language title dataset** covering **20 studios and 2,560 browser-native HTML5 simulators** (2,548+ verified baseline; 100% free virtual credits, zero sign-up, zero real-money transactions). Games without studio-published RTP are marked `null` / `Unpublished` (zero estimated or hash RTPs).
 
 Maintained by **LUNA0 Demo Lab**. *No matter what happens tomorrow, be happy today.*
 
 - LUNA0 Demo Lab (EN): https://c.luna0.com/en/provider/pg
 - LUNA0 Demo Lab (ZH): https://c.luna0.com/provider/pg
 - LUNA0 Mechanics Wiki: https://wiki.luna0.com/
+- LUNA0 Remote MCP Server: https://c.luna0.com/mcp
 - Interactive Explorer (GitHub Pages): https://solanablock1-boop.github.io/html5-slot-rtp-volatility-dataset/
 
-## 1. Verified Top-30 x 5-Language Paytable Dossier (`pt / id / vi / es / en`)
+## 1. Verified 5-Language Paytable Dossiers (`53` Titles x `5` Languages = `265` Canonical Pages)
 
-- Structured dossier: `data/top30_verified_paytables_5lang.json` (**30 flagship titles x 5 languages = 150 canonical review pages**)
+- `data/top30_verified_paytables_5lang.json`: Batch 1 (**30 flagship titles x 5 languages = 150 canonical review pages**)
+- `data/batch2_verified_paytables_5lang.json`: Batch 2 (**15 additional titles x 5 languages = 75 canonical review pages**)
+- `data/batch3_verified_paytables_5lang.json`: Batch 3 (**8 additional titles x 5 languages = 40 canonical review pages**)
 - Includes verified grid specs, studio-reported RTP (`null` when unpublished), max win caps, volatility, 7-language summaries, and localized 4-row feature tables (`rowsByLang`).
 
-## 2. Studio Breakdown (18 Studios · 2,501 Titles)
+## MCP Server & Glama Online Inspector
+
+Official MCP Registry ID: **`com.luna0.c/simulators-and-sports`** (`v1.0.0`)
+
+- **Remote Streamable HTTP Endpoint**: `https://c.luna0.com/mcp`
+- **Local Installable stdio Bridge**: `pip install ./pypi_pkg` and run `luna0-mcp` (zero-dependency Python 3 stdlib; optional `LUNA0_CATALOG_CSV` offline fallback for `get_game_rtp_and_mechanics`)
+- **Glama MCP Listing**: [html5-slot-rtp-volatility-dataset on Glama](https://glama.ai/mcp/servers/solanablock1-boop/html5-slot-rtp-volatility-dataset)
+  - Browse the server's 3 public read-only tools (`search_html5_simulators`, `get_game_rtp_and_mechanics`, `list_verified_upcoming_fixtures`) and check its quality score.
+  - Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector).
+
+## 2. Studio Breakdown (20 Studios · 2,560 Titles)
 
 | Studio | Titles | Verified RTP Count | Avg Studio RTP (%) | Peak Multiplier | Canonical Hub URL |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **KA** | 945 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/ka |
-| **PP** | 592 | 64 | 96.43 | 1,000,000x | https://c.luna0.com/en/provider/pp |
+| **PP** | 598 | 74 | 96.43 | 1,000,000x | https://c.luna0.com/en/provider/pp |
 | **HB** | 207 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/hb |
-| **PG** | 146 | 59 | 96.71 | 100,000x | https://c.luna0.com/en/provider/pg |
+| **PG** | 154 | 81 | 96.7 | 100,000x | https://c.luna0.com/en/provider/pg |
 | **CG** | 143 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/cg |
 | **MG** | 115 | 5 | 96.42 | 15,000x | https://c.luna0.com/en/provider/mg |
 | **WG** | 85 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/wg |
@@ -29,15 +42,17 @@ Maintained by **LUNA0 Demo Lab**. *No matter what happens tomorrow, be happy tod
 | **AP** | 57 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/ap |
 | **瓦利** | 48 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/wl |
 | **LG** | 32 | 0 | Unpublished | N/A | https://c.luna0.com/en/provider/lg |
+| **BGaming** | 31 | 31 | 96.86 | 15,000x | https://c.luna0.com/en/provider/bgaming |
 | **Hacksaw** | 14 | 14 | 96.42 | 20,000x | https://c.luna0.com/en/provider/hacksaw |
+| **Spribe** | 11 | 11 | 97.0 | 1,000,000x | https://c.luna0.com/en/provider/spribe |
 | **PlaynGO** | 11 | 11 | 96.38 | 15,000x | https://c.luna0.com/en/provider/playngo |
-| **Spribe** | 8 | 8 | 97.0 | 10,000x | https://c.luna0.com/en/provider/spribe |
 | **Relax** | 8 | 8 | 96.22 | 150,000x | https://c.luna0.com/en/provider/relax |
+| **Turbo** | 8 | 8 | 95.5 | 999,999x | https://c.luna0.com/en/provider/turbo |
+| **SmartSoft** | 8 | 8 | 96.85 | 100,000x | https://c.luna0.com/en/provider/smartsoft |
 | **LUNA0** | 6 | 6 | 98.92 | 10,000x | https://c.luna0.com/en/provider/luna0 |
-| **Turbo** | 5 | 5 | 95.4 | 10,000x | https://c.luna0.com/en/provider/turbo |
 | **Betsoft** | 3 | 3 | 95.86 | 2,520x | https://c.luna0.com/en/provider/betsoft |
 
-## 3. Sample Flagship Titles (2026-12-21)
+## 3. Sample Flagship Titles (2026-12-22)
 
 | ID | Studio | Title | RTP | Max Multiplier | Volatility | Canonical URL (EN) |
 | :-: | :-: | :--- | :---: | :---: | :---: | :--- |
@@ -66,10 +81,15 @@ Maintained by **LUNA0 Demo Lab**. *No matter what happens tomorrow, be happy tod
 
 ## 5. Files in This Repository
 
-- `data/top30_verified_paytables_5lang.json`: Verified Top-30 flagship paytables and mechanics localized across `pt`, `id`, `vi`, `es`, `en` (150 canonical URLs).
-- `data/games_rtp_volatility_full.csv`: Complete 2,501-row CSV with 7-language names, studio-reported RTP, max multiplier, volatility, and canonical URLs.
-- `data/studios_summary.csv`: Aggregated metrics per studio (18 studios).
+- `data/top30_verified_paytables_5lang.json`: Verified Batch 1 Top-30 flagship paytables (`pt`, `id`, `vi`, `es`, `en`, 150 canonical URLs).
+- `data/batch2_verified_paytables_5lang.json`: Verified Batch 2 paytables (15 titles x 5 languages, 75 canonical URLs).
+- `data/batch3_verified_paytables_5lang.json`: Verified Batch 3 paytables (8 titles x 5 languages, 40 canonical URLs).
+- `data/games_rtp_volatility_full.csv`: Complete 2,560-row CSV with 7-language names, studio-reported RTP, max multiplier, volatility, and canonical URLs.
+- `data/studios_summary.csv`: Aggregated metrics per studio (20 studios).
 - `data/featured_games_7lang.json`: Machine-readable JSON feed for researchers and developers.
+- `hf_dataset/`: Hugging Face Dataset packaging (`README.md` + `games_rtp_volatility_full.csv`).
+- `skills/luna0-simulators-and-sports-mcp/SKILL.md`: Agent Skill specification for querying `https://c.luna0.com/mcp`.
+- `pypi_pkg/`: Installable zero-dependency Python helper package and `luna0-mcp` stdio MCP server (`pip install ./pypi_pkg`).
 - `docs/index.html`: Static GitHub Pages explorer with `schema.org/Dataset` JSON-LD metadata.
 
 ## 6. License & Compliance Statement

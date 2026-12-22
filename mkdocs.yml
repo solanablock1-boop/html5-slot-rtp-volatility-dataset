@@ -1,0 +1,7 @@
+site_name: LUNA0 HTML5 Game Mechanics & RTP Open Dataset
+site_description: Open 7-language RTP, volatility, and maximum multiplier dataset covering 20 studios and 2,540 free virtual-credit HTML5 simulators.
+site_url: https://solanablock1-boop.github.io/html5-slot-rtp-volatility-dataset/
+repo_url: https://github.com/solanablock1-boop/html5-slot-rtp-volatility-dataset
+docs_dir: docs
+nav:
+  - Overview: index.md
