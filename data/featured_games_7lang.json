@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T12:14:19+08:00",
-  "total_games": 2560,
+  "updated_at": "2026-12-22T13:12:34+08:00",
+  "total_games": 2566,
   "total_studios": 20,
   "license": "CC-BY-4.0",
   "note": "100% free virtual-credit HTML5 game mechanics research dataset. Zero real-money transactions.",
@@ -96,6 +96,15 @@
       "hub_url_zh": "https://c.luna0.com/provider/wl"
     },
     {
+      "provider": "BGaming",
+      "games_count": 37,
+      "with_verified_rtp": 37,
+      "avg_rtp_pct": 96.89,
+      "peak_multiplier_x": 15000,
+      "hub_url_en": "https://c.luna0.com/en/provider/bgaming",
+      "hub_url_zh": "https://c.luna0.com/provider/bgaming"
+    },
+    {
       "provider": "LG",
       "games_count": 32,
       "with_verified_rtp": 0,
@@ -103,15 +112,6 @@
       "peak_multiplier_x": null,
       "hub_url_en": "https://c.luna0.com/en/provider/lg",
       "hub_url_zh": "https://c.luna0.com/provider/lg"
-    },
-    {
-      "provider": "BGaming",
-      "games_count": 31,
-      "with_verified_rtp": 31,
-      "avg_rtp_pct": 96.86,
-      "peak_multiplier_x": 15000,
-      "hub_url_en": "https://c.luna0.com/en/provider/bgaming",
-      "hub_url_zh": "https://c.luna0.com/provider/bgaming"
     },
     {
       "provider": "Hacksaw",
@@ -625,6 +625,25 @@
       "short_url": "https://0.luna0.com/7213"
     },
     {
+      "game_id": "8132",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8132-merge-up-2",
+      "name_en": "Merge Up 2",
+      "name_zh_cn": "合成升级 2 Merge Up 2",
+      "name_zh_tw": "合成升級 2 Merge Up 2",
+      "name_pt": "Merge Up 2",
+      "name_es": "Merge Up 2",
+      "name_id": "Merge Up 2",
+      "name_vi": "Merge Up 2",
+      "rtp_pct": 98.0,
+      "max_win_x": 10000,
+      "volatility": "High",
+      "demo_url_en": "https://c.luna0.com/en/game/8132-merge-up-2",
+      "demo_url_zh": "https://c.luna0.com/game/8132-merge-up-2",
+      "short_url": "https://0.luna0.com/8132"
+    },
+    {
       "game_id": "5865",
       "provider": "PG",
       "provider_slug": "pg",
@@ -701,6 +720,25 @@
       "short_url": "https://0.luna0.com/8108"
     },
     {
+      "game_id": "8133",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8133-kraken-s-hunger",
+      "name_en": "Kraken's Hunger",
+      "name_zh_cn": "海怪之饥 Kraken's Hunger",
+      "name_zh_tw": "海怪之飢 Kraken's Hunger",
+      "name_pt": "Kraken's Hunger",
+      "name_es": "Kraken's Hunger",
+      "name_id": "Kraken's Hunger",
+      "name_vi": "Kraken's Hunger",
+      "rtp_pct": 97.2,
+      "max_win_x": 5000,
+      "volatility": "High",
+      "demo_url_en": "https://c.luna0.com/en/game/8133-kraken-s-hunger",
+      "demo_url_zh": "https://c.luna0.com/game/8133-kraken-s-hunger",
+      "short_url": "https://0.luna0.com/8133"
+    },
+    {
       "game_id": "8117",
       "provider": "BGaming",
       "provider_slug": "bgaming",
@@ -737,6 +775,25 @@
       "demo_url_en": "https://c.luna0.com/en/game/8127-gemhalla",
       "demo_url_zh": "https://c.luna0.com/game/8127-gemhalla",
       "short_url": "https://0.luna0.com/8127"
+    },
+    {
+      "game_id": "8134",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8134-tramp-day",
+      "name_en": "Tramp Day",
+      "name_zh_cn": "流浪汉日 Tramp Day",
+      "name_zh_tw": "流浪漢日 Tramp Day",
+      "name_pt": "Tramp Day",
+      "name_es": "Tramp Day",
+      "name_id": "Tramp Day",
+      "name_vi": "Tramp Day",
+      "rtp_pct": 97.17,
+      "max_win_x": 5000,
+      "volatility": "High",
+      "demo_url_en": "https://c.luna0.com/en/game/8134-tramp-day",
+      "demo_url_zh": "https://c.luna0.com/game/8134-tramp-day",
+      "short_url": "https://0.luna0.com/8134"
     },
     {
       "game_id": "8118",
@@ -1117,63 +1174,6 @@
       "demo_url_en": "https://c.luna0.com/en/game/7103-plinko",
       "demo_url_zh": "https://c.luna0.com/game/7103-plinko",
       "short_url": "https://0.luna0.com/7103"
-    },
-    {
-      "game_id": "8115",
-      "provider": "BGaming",
-      "provider_slug": "bgaming",
-      "slug": "8115-aviamasters",
-      "name_en": "Aviamasters",
-      "name_zh_cn": "航空大师 Aviamasters",
-      "name_zh_tw": "航空大師 Aviamasters",
-      "name_pt": "Aviamasters",
-      "name_es": "Aviamasters",
-      "name_id": "Aviamasters",
-      "name_vi": "Aviamasters",
-      "rtp_pct": 97.0,
-      "max_win_x": 250,
-      "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/en/game/8115-aviamasters",
-      "demo_url_zh": "https://c.luna0.com/game/8115-aviamasters",
-      "short_url": "https://0.luna0.com/8115"
-    },
-    {
-      "game_id": "8120",
-      "provider": "BGaming",
-      "provider_slug": "bgaming",
-      "slug": "8120-aviamasters-x-mas",
-      "name_en": "Aviamasters X-mas",
-      "name_zh_cn": "航空大师圣诞 Aviamasters X-mas",
-      "name_zh_tw": "航空大師聖誕 Aviamasters X-mas",
-      "name_pt": "Aviamasters X-mas",
-      "name_es": "Aviamasters X-mas",
-      "name_id": "Aviamasters X-mas",
-      "name_vi": "Aviamasters X-mas",
-      "rtp_pct": 97.0,
-      "max_win_x": 250,
-      "volatility": "Low",
-      "demo_url_en": "https://c.luna0.com/en/game/8120-aviamasters-x-mas",
-      "demo_url_zh": "https://c.luna0.com/game/8120-aviamasters-x-mas",
-      "short_url": "https://0.luna0.com/8120"
-    },
-    {
-      "game_id": "8125",
-      "provider": "BGaming",
-      "provider_slug": "bgaming",
-      "slug": "8125-book-of-cats",
-      "name_en": "Book of Cats",
-      "name_zh_cn": "猫神之书 Book of Cats",
-      "name_zh_tw": "猫神之书 Book of Cats",
-      "name_pt": "Book of Cats",
-      "name_es": "Book of Cats",
-      "name_id": "Book of Cats",
-      "name_vi": "Book of Cats",
-      "rtp_pct": 96.99,
-      "max_win_x": 8202,
-      "volatility": "Extreme",
-      "demo_url_en": "https://c.luna0.com/en/game/8125-book-of-cats",
-      "demo_url_zh": "https://c.luna0.com/game/8125-book-of-cats",
-      "short_url": "https://0.luna0.com/8125"
     }
   ]
 }
