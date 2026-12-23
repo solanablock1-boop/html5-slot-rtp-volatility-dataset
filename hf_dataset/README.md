@@ -10,7 +10,7 @@ language:
   - es
   - id
   - vi
-pretty_name: HTML5 Game Mechanics, RTP & Volatility Open Dataset (20 Studios, 2,560 Titles)
+pretty_name: HTML5 Game Mechanics, RTP & Volatility Open Dataset (20 Studios, 2,633 Titles)
 tags:
   - html5-games
   - game-mechanics
@@ -29,7 +29,7 @@ configs:
 
 # HTML5 Game Mechanics, RTP & Volatility Open Dataset
 
-Open, structured **7-language metadata dataset** covering **20 studios and 2,560 browser-native HTML5 simulators** (2,548+ verified baseline; 100% free virtual credits, zero sign-up, zero real-money transactions).
+Open, structured **7-language metadata dataset** covering **20 studios and 2,633 browser-native HTML5 simulators** (2,548+ verified baseline; 100% free virtual credits, zero sign-up, zero real-money transactions).
 
 - **Canonical Demo Lab**: <https://c.luna0.com/en/provider/pg>
 - **Remote MCP Server**: <https://c.luna0.com/mcp>
