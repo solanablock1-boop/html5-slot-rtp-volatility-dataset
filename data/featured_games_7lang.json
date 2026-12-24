@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T13:37:40+08:00",
-  "total_games": 2633,
+  "updated_at": "2026-12-24T13:12:42+08:00",
+  "total_games": 2701,
   "total_studios": 20,
   "license": "CC-BY-4.0",
   "note": "100% free virtual-credit HTML5 game mechanics research dataset. Zero real-money transactions.",
@@ -42,6 +42,15 @@
       "hub_url_zh": "https://c.luna0.com/provider/pg"
     },
     {
+      "provider": "BGaming",
+      "games_count": 145,
+      "with_verified_rtp": 116,
+      "avg_rtp_pct": 96.4,
+      "peak_multiplier_x": 250000,
+      "hub_url_en": "https://c.luna0.com/en/provider/bgaming",
+      "hub_url_zh": "https://c.luna0.com/provider/bgaming"
+    },
+    {
       "provider": "CG",
       "games_count": 143,
       "with_verified_rtp": 0,
@@ -58,15 +67,6 @@
       "peak_multiplier_x": 15000,
       "hub_url_en": "https://c.luna0.com/en/provider/mg",
       "hub_url_zh": "https://c.luna0.com/provider/mg"
-    },
-    {
-      "provider": "BGaming",
-      "games_count": 100,
-      "with_verified_rtp": 100,
-      "avg_rtp_pct": 96.56,
-      "peak_multiplier_x": 100000,
-      "hub_url_en": "https://c.luna0.com/en/provider/bgaming",
-      "hub_url_zh": "https://c.luna0.com/provider/bgaming"
     },
     {
       "provider": "WG",
@@ -105,6 +105,15 @@
       "hub_url_zh": "https://c.luna0.com/provider/wl"
     },
     {
+      "provider": "Turbo",
+      "games_count": 34,
+      "with_verified_rtp": 34,
+      "avg_rtp_pct": 95.97,
+      "peak_multiplier_x": 1000000,
+      "hub_url_en": "https://c.luna0.com/en/provider/turbo",
+      "hub_url_zh": "https://c.luna0.com/provider/turbo"
+    },
+    {
       "provider": "LG",
       "games_count": 32,
       "with_verified_rtp": 0,
@@ -139,15 +148,6 @@
       "peak_multiplier_x": 15000,
       "hub_url_en": "https://c.luna0.com/en/provider/playngo",
       "hub_url_zh": "https://c.luna0.com/provider/playngo"
-    },
-    {
-      "provider": "Turbo",
-      "games_count": 11,
-      "with_verified_rtp": 11,
-      "avg_rtp_pct": 95.82,
-      "peak_multiplier_x": 999999,
-      "hub_url_en": "https://c.luna0.com/en/provider/turbo",
-      "hub_url_zh": "https://c.luna0.com/provider/turbo"
     },
     {
       "provider": "Relax",
@@ -547,6 +547,25 @@
       "demo_url_en": "https://c.luna0.com/en/game/8105-plinko-xy",
       "demo_url_zh": "https://c.luna0.com/game/8105-plinko-xy",
       "short_url": "https://0.luna0.com/8105"
+    },
+    {
+      "game_id": "8235",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8235-easter-plinko",
+      "name_en": "Easter Plinko",
+      "name_zh_cn": "彩蛋弹珠 Easter Plinko",
+      "name_zh_tw": "彩蛋彈珠 Easter Plinko",
+      "name_pt": "Easter Plinko",
+      "name_es": "Easter Plinko",
+      "name_id": "Easter Plinko",
+      "name_vi": "Easter Plinko",
+      "rtp_pct": 99.0,
+      "max_win_x": 1000,
+      "volatility": "Low",
+      "demo_url_en": "https://c.luna0.com/en/game/8235-easter-plinko",
+      "demo_url_zh": "https://c.luna0.com/game/8235-easter-plinko",
+      "short_url": "https://0.luna0.com/8235"
     },
     {
       "game_id": "7901",
@@ -986,6 +1005,25 @@
       "short_url": "https://0.luna0.com/8134"
     },
     {
+      "game_id": "8209",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8209-alien-fruits-2",
+      "name_en": "Alien Fruits 2",
+      "name_zh_cn": "外星水果2 Alien Fruits 2",
+      "name_zh_tw": "外星水果2 Alien Fruits 2",
+      "name_pt": "Alien Fruits 2",
+      "name_es": "Alien Fruits 2",
+      "name_id": "Alien Fruits 2",
+      "name_vi": "Alien Fruits 2",
+      "rtp_pct": 97.17,
+      "max_win_x": 5000,
+      "volatility": "High",
+      "demo_url_en": "https://c.luna0.com/en/game/8209-alien-fruits-2",
+      "demo_url_zh": "https://c.luna0.com/game/8209-alien-fruits-2",
+      "short_url": "https://0.luna0.com/8209"
+    },
+    {
       "game_id": "8118",
       "provider": "BGaming",
       "provider_slug": "bgaming",
@@ -1003,6 +1041,25 @@
       "demo_url_en": "https://c.luna0.com/en/game/8118-burning-chilli-x",
       "demo_url_zh": "https://c.luna0.com/game/8118-burning-chilli-x",
       "short_url": "https://0.luna0.com/8118"
+    },
+    {
+      "game_id": "8220",
+      "provider": "BGaming",
+      "provider_slug": "bgaming",
+      "slug": "8220-fishing-club-2",
+      "name_en": "Fishing Club 2",
+      "name_zh_cn": "垂钓俱乐部2",
+      "name_zh_tw": "垂釣俱樂部2",
+      "name_pt": "Fishing Club 2",
+      "name_es": "Fishing Club 2",
+      "name_id": "Fishing Club 2",
+      "name_vi": "Fishing Club 2",
+      "rtp_pct": 97.16,
+      "max_win_x": 3000,
+      "volatility": "Low",
+      "demo_url_en": "https://c.luna0.com/en/game/8220-fishing-club-2",
+      "demo_url_zh": "https://c.luna0.com/game/8220-fishing-club-2",
+      "short_url": "https://0.luna0.com/8220"
     },
     {
       "game_id": "8145",
@@ -1117,63 +1174,6 @@
       "demo_url_en": "https://c.luna0.com/en/game/8199-book-of-cats-megaways",
       "demo_url_zh": "https://c.luna0.com/game/8199-book-of-cats-megaways",
       "short_url": "https://0.luna0.com/8199"
-    },
-    {
-      "game_id": "8130",
-      "provider": "BGaming",
-      "provider_slug": "bgaming",
-      "slug": "8130-diamond-of-jungle",
-      "name_en": "Diamond of Jungle",
-      "name_zh_cn": "丛林钻石 Diamond of Jungle",
-      "name_zh_tw": "叢林鑽石 Diamond of Jungle",
-      "name_pt": "Diamond of Jungle",
-      "name_es": "Diamond of Jungle",
-      "name_id": "Diamond of Jungle",
-      "name_vi": "Diamond of Jungle",
-      "rtp_pct": 97.01,
-      "max_win_x": 1500,
-      "volatility": "Standard",
-      "demo_url_en": "https://c.luna0.com/en/game/8130-diamond-of-jungle",
-      "demo_url_zh": "https://c.luna0.com/game/8130-diamond-of-jungle",
-      "short_url": "https://0.luna0.com/8130"
-    },
-    {
-      "game_id": "7003",
-      "provider": "PP",
-      "provider_slug": "pp",
-      "slug": "7003-high-flyer",
-      "name_en": "High Flyer",
-      "name_zh_cn": "高空飞人 High Flyer",
-      "name_zh_tw": "高空飛人 High Flyer",
-      "name_pt": "Alto Flyer",
-      "name_es": "Alto Volador",
-      "name_id": "Selebaran Tinggi",
-      "name_vi": "Người Bay Cao",
-      "rtp_pct": 97.0,
-      "max_win_x": 1000000,
-      "volatility": "Medium",
-      "demo_url_en": "https://c.luna0.com/en/game/7003-high-flyer",
-      "demo_url_zh": "https://c.luna0.com/game/7003-high-flyer",
-      "short_url": "https://0.luna0.com/7003"
-    },
-    {
-      "game_id": "7110",
-      "provider": "Spribe",
-      "provider_slug": "spribe",
-      "slug": "7110-pilot-chicken",
-      "name_en": "Pilot Chicken",
-      "name_zh_cn": "小鸡飞行员 Pilot Chicken",
-      "name_zh_tw": "小雞飛行員 Pilot Chicken",
-      "name_pt": "Pilot Chicken",
-      "name_es": "Pilot Chicken",
-      "name_id": "Pilot Chicken",
-      "name_vi": "Pilot Chicken",
-      "rtp_pct": 97.0,
-      "max_win_x": 1000000,
-      "volatility": "Standard",
-      "demo_url_en": "https://c.luna0.com/en/game/7110-pilot-chicken",
-      "demo_url_zh": "https://c.luna0.com/game/7110-pilot-chicken",
-      "short_url": "https://0.luna0.com/7110"
     }
   ]
 }
