@@ -1,6 +1,6 @@
 ---
 name: luna0-simulators-and-sports-mcp
-description: Query LUNA0's free virtual-credit HTML5 game mechanics dataset (2,633 titles, 20 studios, 191 verified dossiers) and official ESPN upcoming sports fixtures (NBA, Premier League, NFL, Primeira Liga, EFL Championship, Scottish Premiership) via the remote Streamable HTTP MCP server at https://c.luna0.com/mcp.
+description: Query LUNA0's free virtual-credit HTML5 game mechanics dataset (2,701 titles, 20 studios, 191 verified dossiers) and official ESPN upcoming sports fixtures (NBA, Premier League, NFL, Primeira Liga, EFL Championship, Scottish Premiership) via the remote Streamable HTTP MCP server at https://c.luna0.com/mcp.
 ---
 
 # LUNA0 Simulators & Sports Analytics MCP
@@ -29,7 +29,7 @@ Read-only remote Model Context Protocol (MCP) server for **software engineering,
 
 ## Available Tools
 
-- Search and inspect HTML5 game mechanics metadata (studio-reported RTP, peak multiplier, volatility, grid layout, 7-language canonical demo URLs across 2,633+ titles, 20 studios, and 191 verified dossiers; `null` when unpublished).
+- Search and inspect HTML5 game mechanics metadata (studio-reported RTP, peak multiplier, volatility, grid layout, 7-language canonical demo URLs across 2,701+ titles, 20 studios, and 191 verified dossiers; `null` when unpublished).
 - `list_verified_upcoming_fixtures`: Retrieve verified official ESPN upcoming fixtures across `nba`, `premier-league`, `nfl`, `primeira-liga`, `championship`, and `scottish-premiership`, `pro-league` (28 upcoming fixtures, 56 canonical bilingual URLs).
 
 ## Reference Open Data & Analytics Hubs
